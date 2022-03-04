@@ -1,7 +1,7 @@
 # Name Surname
 
 
-<img align="left" src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Profile_avatar_placeholder_large.png" width="120" height="120"> 
+<img align="left" src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Profile_avatar_placeholder_large.png" width="125" height="125"> 
 Enim eu turpis egestas pretium aenean pharetra. Nunc sed augue lacus viverra vitae congue. Lobortis feugiat vivamus at augue eget arcu dictum. Fermentum et sollicitudin ac orci phasellus. Eu turpis egestas pretium aenean pharetra. Id volutpat lacus laoreet non. Sed id semper risus in hendrerit gravida. Vitae ultricies leo integer malesuada nunc. Eget arcu dictum varius duis at consectetur lorem. Volutpat blandit aliquam etiam erat velit scelerisque.
 
 ***
