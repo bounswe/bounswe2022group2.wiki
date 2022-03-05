@@ -2,9 +2,12 @@
 
 **🏡 [Home](https://github.com/bounswe/bounswe2022group2/wiki)**
 
-**Templates**
+<details><summary>💭 Templates</summary>
+
+
 * [Personal Information Page Template](https://github.com/bounswe/bounswe2022group2/wiki/Personal-Information-Page-Template)
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template)
+</details>
 
 <details><summary>🎓 Group Members</summary>
 
