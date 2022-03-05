@@ -18,5 +18,5 @@ Hi there! We are junior software developers and computer engineering students at
 - Onur Kömürcü
 - Ahmet Yiğit Özdoğan
 - Ecenur Sezer
-- Muhammed Enes Sürmeli
+- [Muhammed Enes Sürmeli](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)
 - [Bahrican Yesil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
