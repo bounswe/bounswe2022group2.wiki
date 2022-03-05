@@ -9,6 +9,7 @@ What I really like to do to make better use of my limited free time is to try le
 
 ***
 
+## Skills and Interests
 
 <details><summary>Skills</summary>
 
