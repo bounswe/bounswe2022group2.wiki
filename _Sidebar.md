@@ -8,10 +8,6 @@
 * [🙋 Team Members](https://github.com/bounswe/bounswe2022group2/wiki#-team-members)
 </details>
 
-
-
-**📭 Communication Plan**
-
 <details><summary>💭 Templates</summary>
 
 
@@ -63,4 +59,6 @@
 
 </details>
 
+
+**📭 Communication Plan**
 
