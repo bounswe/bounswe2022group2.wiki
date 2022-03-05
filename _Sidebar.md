@@ -37,7 +37,7 @@
 
 
 * Table of Commands
-* General Summary
+* Summary
 * History
 </details>
 
