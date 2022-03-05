@@ -1,6 +1,6 @@
 # CMPE 352 Group 2 - 2022 Spring
 
-## About
+## ℹ️ About
 Hi there! We are junior software developers and computer engineering students at Bogazici University. You can find the members of our team below the screenshot.
 
 <p align="center">
@@ -8,7 +8,7 @@ Hi there! We are junior software developers and computer engineering students at
 </p>
 
 
-## Team Members
+## 🙋 Team Members
 
 - [Bahrican Yesil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
 - Onur Kömürcü
