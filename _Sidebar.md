@@ -25,7 +25,7 @@
 <details><summary>✍️ Meeting Notes</summary>
 
 
-* [Meeting #1](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
+* [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
 </details>
 
 <details><summary>👍 Favourite Repos</summary>
