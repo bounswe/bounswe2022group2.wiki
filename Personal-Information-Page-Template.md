@@ -36,10 +36,10 @@ Enim eu turpis egestas pretium aenean pharetra. Nunc sed augue lacus viverra vit
 
 <!---Note the **double enter** or else Markdown won't work--->
 
-|Task|Duration|Type|
-|-----|:--------:|------:|
-|Valuable contribution|1 hours| Research|
-|Debugging Stuff|3 hours | Debugging|
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Valuable contribution|1 hours| Research | Ref|
+|Debugging Stuff|3 hours | Debugging | Ref|
 
 You can give more information here!
 
@@ -49,10 +49,10 @@ You can give more information here!
 
 <!---Note the **double enter** or else Markdown won't work--->
 
-|Task|Duration|Type|
-|-----|:--------:|------:|
-|Valuable contribution|1 hours| Research|
-|Debugging Stuff|3 hours | Debugging|
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Valuable contribution|1 hours| Research | Ref|
+|Debugging Stuff|3 hours | Debugging | Ref|
 
 You can give more information here!
 
