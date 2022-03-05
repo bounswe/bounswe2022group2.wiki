@@ -57,4 +57,6 @@
 |Created the personal wiki page|2 hours|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)|
 |Created an issue and checklist to track the personal wiki page creation|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/5)|
 |Created the home wiki page|1 hour|Documentation|[Home Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki)|
+|Researched about less-used but so practical git commands and generally git usage|1 hour|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
+|Researched some GitHub repositories and selected my favorites|1 hour|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
 </details>
