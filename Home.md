@@ -13,7 +13,7 @@ Hi there! We are junior software developers and computer engineering students at
 - [Bahrican Yesil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
 - Onur Kömürcü
 - Altay Acar
-- Egemen Atik
+- [Egemen Atik](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)
 - [Ezgi Aysel Batı](https://github.com/bounswe/bounswe2022group2/wiki/Ezgi-Aysel-Batı)
 - Mehmet Batuhan Çelik
 - Hasan Can Erol
