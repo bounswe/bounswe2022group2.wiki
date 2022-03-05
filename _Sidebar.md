@@ -1,6 +1,14 @@
 **👋 Welcome to the Wiki of Group #2**
 
-**🏡 [Home](https://github.com/bounswe/bounswe2022group2/wiki)**
+<details><summary>🏡 Home</summary>
+
+
+* [CMPE 352 Group 2 - 2022 Spring](https://github.com/bounswe/bounswe2022group2/wiki#cmpe-352-group-2---2022-spring)
+* [ℹ️ About](https://github.com/bounswe/bounswe2022group2/wiki#%E2%84%B9%EF%B8%8F-about)
+* [🙋 Team Members](https://github.com/bounswe/bounswe2022group2/wiki#-team-members)
+</details>
+
+
 
 **📭 Communication Plan**
 
