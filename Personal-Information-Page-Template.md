@@ -27,8 +27,9 @@ Enim eu turpis egestas pretium aenean pharetra. Nunc sed augue lacus viverra vit
 
 ***
 ## Contact Information
-* 📧the.great@boun.edu.tr
-* [Github](https://github.com)
+<a href="https://github.com" target="_blank" rel="nofollow"><img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com" target="_blank" rel="nofollow"><img alt="Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:awesome.guy@boun.edu.tr" target="_blank" rel="nofollow"><img alt="Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 ## Contributions
 <details><summary>Week 1</summary>
