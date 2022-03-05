@@ -43,7 +43,9 @@
 <details><summary>🕵 About Git</summary>
 
 
-
+* Table of Commands
+* General Summary
+* History
 </details>
 
 
