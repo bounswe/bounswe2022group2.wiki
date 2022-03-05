@@ -21,6 +21,8 @@
 * <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white"></img>
 * <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"></img>
 * <img src="https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase"></img>
+* <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white"></img>
 
 </details>
 
@@ -52,8 +54,7 @@
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Attended to the first meeting with the team|1h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
-|Created the personal wiki page|2 hours|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yeşil)|
-
-Can be given more information here.
-
+|Created the personal wiki page|2 hours|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)|
+|Created an issue and checklist to track the personal wiki page creation|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/5)|
+|Created the home wiki page|1h 30m|Documentation|[Home Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki)|
 </details>
