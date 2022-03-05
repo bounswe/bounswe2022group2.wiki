@@ -11,15 +11,15 @@
 
 <details><summary>🎓 Group Members</summary>
 
-* Member 1
+* Altay Acar
 * [Egemen Atik](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)
 * [Ezgi Aysel Batı](https://github.com/bounswe/bounswe2022group2/wiki/Ezgi-Aysel-Bat%C4%B1)
-* Member 4
-* Member 5
-* Member 6
-* Member 7
-* Member 8
-* Member 9
+* Mehmet Batuhan Çelik
+* Hasan Can Erol
+* Onur Kömürcü
+* Ahmet Yiğit Özdoğan
+* Ecenur Sezer
+* Muhammed Enes Sürmeli
 * [Bahrican Yeşil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
 
 </details>
