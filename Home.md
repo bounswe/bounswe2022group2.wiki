@@ -14,7 +14,7 @@ Hi there! We are junior software developers and computer engineering students at
 - Onur Kömürcü
 - Altay Acar
 - Egemen Atik
-- Ezgi Aysel Batı
+- [Ezgi Aysel Batı](https://github.com/bounswe/bounswe2022group2/wiki/Ezgi-Aysel-Batı)
 - Mehmet Batuhan Çelik
 - Hasan Can Erol
 - Ahmet Yiğit Özdoğan
