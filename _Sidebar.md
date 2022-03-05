@@ -4,6 +4,7 @@
 
 **Templates**
 * [Personal Information Page Template](https://github.com/bounswe/bounswe2022group2/wiki/Personal-Information-Page-Template)
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template)
 
 <details><summary>🎓 Group Members</summary>
 
@@ -22,6 +23,26 @@
 
 
 <details><summary>✍️ Meeting Notes</summary>
+
+
+
+</details>
+
+<details><summary>👍 Favourite Repos</summary>
+
+
+
+</details>
+
+
+<details><summary>🕵 About Git</summary>
+
+
+
+</details>
+
+
+<details><summary>🤷 About GitHub</summary>
 
 
 
