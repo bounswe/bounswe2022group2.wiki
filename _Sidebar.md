@@ -9,7 +9,7 @@
 <details><summary>🎓 Group Members</summary>
 
 * Member 1
-* Member 2
+* [Egemen Atik](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)
 * [Ezgi Aysel Batı](https://github.com/bounswe/bounswe2022group2/wiki/Ezgi-Aysel-Bat%C4%B1)
 * Member 4
 * Member 5
