@@ -52,7 +52,7 @@ What I really like to do to make better use of my limited free time is to try le
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Met with the team members|1h 15m|Communication|[Meeting Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
-|Created the personal wiki page|1 hour 30 minutes|Documentation|[My Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-Sürmeli)|
+|Created the personal wiki page|1 hour 30 minutes|Documentation|[My Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)|
 |Created the issue for exploring the git commands|20 minutes|Documentation|[Git Command Issue, will be created soon](https://github.com/bounswe/bounswe2022group2/issues)|
 |Researched about useful git commands to share them with others|1 hour 45 minutes|Research|[Will be shared soon](https://github.com/bounswe/bounswe2022group2/wiki)|
 |Explored GitHub to choose repositories I found interesting|1 hour 15 minutes|Research|[Will be shared soon](https://github.com/bounswe/bounswe2022group2/wiki)|
