@@ -2,7 +2,7 @@
 
 
 <img align="left" src="https://avatars.githubusercontent.com/egemenatikk" width="125" height="125"> 
-Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 course. I am a junior computer engineering student in Bogazici University. I have a small experience in Web Development from my internship I have completed this semester and an enthusiasm in Game Development. 
+Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 course. I am a junior computer engineering student in Bogazici University. I have a small experience in Web Development from the internship I have completed this semester break and an enthusiasm in Game Development. 
 <br/><br/> 
 
 ***
