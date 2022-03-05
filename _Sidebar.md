@@ -1,12 +1,8 @@
 **👋 Welcome to the Wiki of Group #2**
 
-<details><summary>🏡 Home</summary>
+**[🏡 Home](https://github.com/bounswe/bounswe2022group2/wiki)**
 
-
-* [CMPE 352 Group 2 - 2022 Spring](https://github.com/bounswe/bounswe2022group2/wiki#cmpe-352-group-2---2022-spring)
-* [ℹ️ About](https://github.com/bounswe/bounswe2022group2/wiki#%E2%84%B9%EF%B8%8F-about)
-* [🙋 Team Members](https://github.com/bounswe/bounswe2022group2/wiki#-team-members)
-</details>
+**📭 Communication Plan**
 
 <details><summary>💭 Templates</summary>
 
@@ -37,13 +33,6 @@
 * [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
 </details>
 
-<details><summary>👍 Favourite Repos</summary>
-
-
-
-</details>
-
-
 <details><summary>🕵 About Git</summary>
 
 
@@ -52,13 +41,9 @@
 * History
 </details>
 
+**🤷 About GitHub**
 
-<details><summary>🤷 About GitHub</summary>
-
-
-
-</details>
+**👍 Favourite Repos**
 
 
-**📭 Communication Plan**
 
