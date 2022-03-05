@@ -28,6 +28,6 @@ DD/MM/YYYY
 
 ## Action Items 
 
-| # | Details | Assignee(s) | Due |
-|:-:|:--------|:-----------:|:---:|
-| 1 | Create/Research/Do ... | Jane Doe, John Doe | DD/MM @ [Time] |
+| # | Details | Assignee(s) | Due | Issue |
+|:-:|:--------|:-----------:|:---:|-- |
+| 1 | Create/Research/Do ... | Jane Doe, John Doe | DD/MM @ [Time] |#link|
