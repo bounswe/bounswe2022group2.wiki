@@ -1,1 +1,22 @@
-# Welcome to the bounswe2022group2 wiki!
+# CMPE 352 Group 2 - 2022 Spring
+
+## About
+Hi there! We are junior software developers and computer engineering students at Bogazici University. You can find the members of our team below the screenshot.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/60237280/156875994-bf95ca92-67c0-400e-96d7-f99b3ad16b86.png" width="80%">
+</p>
+
+
+## Team Members
+
+- [Bahrican Yesil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
+- Onur Kömürcü
+- Altay Acar
+- Egemen Atik
+- Ezgi Aysel Batı
+- Mehmet Batuhan Çelik
+- Hasan Can Erol
+- Ahmet Yiğit Özdoğan
+- Muhammed Enes Sürmeli
+- Ecenur Sezer
