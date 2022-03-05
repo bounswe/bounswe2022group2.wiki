@@ -14,7 +14,7 @@
 * Altay Acar
 * [Egemen Atik](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)
 * [Ezgi Aysel Batı](https://github.com/bounswe/bounswe2022group2/wiki/Ezgi-Aysel-Bat%C4%B1)
-* Mehmet Batuhan Çelik
+* [Mehmet Batuhan Çelik](https://github.com/bounswe/bounswe2022group2/wiki/Mehmet-Batuhan-%C3%87elik)
 * Hasan Can Erol
 * Onur Kömürcü
 * Ahmet Yiğit Özdoğan
