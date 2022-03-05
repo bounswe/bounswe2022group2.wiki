@@ -7,7 +7,7 @@ Enim eu turpis egestas pretium aenean pharetra. Nunc sed augue lacus viverra vit
 ***
 
 
-<details><summary>Skills</summary>
+<details open><summary>Skills</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 * your
