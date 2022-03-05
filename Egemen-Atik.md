@@ -29,9 +29,9 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 
 ***
 ## Contact Information
-<a href="https://github.com/egemenatikk" target="_blank" rel="nofollow"><img alt="Egemen's GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/egemen-atik-7aa4761bb/" target="_blank" rel="nofollow"><img alt="Egemen's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:egemenatikk@gmail.com" target="_blank" rel="nofollow"><img alt="Egemen's Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+* <a href="https://github.com/egemenatikk" target="_blank" rel="nofollow"><img alt="Egemen's GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
+* <a href="https://www.linkedin.com/in/egemen-atik-7aa4761bb/" target="_blank" rel="nofollow"><img alt="Egemen's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+* <a href="mailto:egemenatikk@gmail.com" target="_blank" rel="nofollow"><img alt="Egemen's Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 ## Contributions
 <details><summary>Week 1</summary>
