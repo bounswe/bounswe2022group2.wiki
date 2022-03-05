@@ -16,7 +16,7 @@
 * Member 7
 * Member 8
 * Member 9
-* Member 10
+* [Bahrican Yeşil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
 
 </details>
 
