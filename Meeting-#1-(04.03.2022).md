@@ -61,7 +61,7 @@ Action items are listed in the order they were discussed during the meeting.
 | 8 | Learn about git and share your findings in relevant discord channel | Everyone | 06/03 Sunday @ 23.59 | |
 | 9 | Document the git research on the wiki page - commands | Muhammed Enes Sürmeli | 07/03 Monday @ 23.59  | |
 | 10 | Document the git research on the wiki page - summary | Ecenur Sezer, Egemen Atik | 07/03 Monday @ 23.59  | |
-| 11 | Document the git research on the wiki page - history | Onur Kömürcü | 07/03 Monday @ 23.59  | |
+| 11 | Document the git research on the wiki page - history | Onur Kömürcü | 07/03 Monday @ 23.59  |[#9](https://github.com/bounswe/bounswe2022group2/issues/9)|
 | 12 | Document the communication plan on the wiki page | Onur Kömürcü | 07/03 Monday @ 23.59 | [#8](https://github.com/bounswe/bounswe2022group2/issues/8)|
 | 13 | Create and moderate discord channel | Onur Kömürcü | 04/03 Friday @ 19.00 - Ongoing |-|
 | 14 | Create a template for personal wiki pages | Mehmet Batuhan Çelik | 04/03 Friday @ 23.59 |[#1](https://github.com/bounswe/bounswe2022group2/issues/1) |
