@@ -2,7 +2,7 @@
 
 **[🏡 Home](https://github.com/bounswe/bounswe2022group2/wiki)**
 
-**📭 Communication Plan**
+**[📭 Communication Plan](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)**
 
 <details><summary>💭 Templates</summary>
 
