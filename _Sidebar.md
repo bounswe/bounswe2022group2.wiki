@@ -29,21 +29,18 @@
 
 <details><summary>✍️ Meeting Notes</summary>
 
-
 * [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
 </details>
 
-<details><summary>🕵 About Git</summary>
+<details><summary>🕵 Researches</summary>
 
+* ℹ️ About Git
 
-* Table of Commands
-* Summary
-* History
+* ℹ️ About GitHub
+
+* 👍 Favourite Repos
+
 </details>
-
-**🤷 About GitHub**
-
-**👍 Favourite Repos**
 
 
 
