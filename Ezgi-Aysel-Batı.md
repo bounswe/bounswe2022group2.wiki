@@ -36,16 +36,18 @@ Feel free to contact me for any help you need or even just to chat!
 * [Linkedin](https://www.linkedin.com/in/ezgi-aysel-bati/)
 
 ## Contributions
-<details><summary>Week 1</summary>
+<details open><summary>Week 1</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 
 |Task|Duration|Type|
-|-----|:--------:|------:|
+|-----|:--------:|:------:|
 |Attended weekly meeting |1  hr 15 min | Communication |
 |Designed meeting notes template | 1 hr | Documentation |
-|Created personal wiki page | 1 hr | Documentation |  
-|Documented my notes from the meeting on the wiki |  | Documentation|
+|Created personal wiki page | 2 hrs | Documentation |  
+|Documented my notes from the meeting on the wiki | 1 hr | Documentation|
+|Looked for repos I like on github | 1.5 hours | Research |
+|Found a good git commands cheatsheet and interesting information about git | 1hr | Research|
 
 _Note:_ It was nice to meet everyone this week, hopefully we'll make a good team =) 
 
