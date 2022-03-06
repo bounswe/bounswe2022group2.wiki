@@ -33,7 +33,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 
 ***
 ## Contact Information
-* <a href="https://github.com/onurkmr" target="_blank" rel="nofollow"><img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
+* <a href="https://github.com/onurkomurcu" target="_blank" rel="nofollow"><img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
 * <a href="https://www.linkedin.com/in/onur-kömürcü-407692168/" target="_blank" rel="nofollow"><img alt="Bahrican's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 * <a href="mailto:konur2727@gmail.com" target="_blank" rel="nofollow"><img alt="Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
