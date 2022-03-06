@@ -3,8 +3,8 @@
 
 <img align="left" src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Profile_avatar_placeholder_large.png" width="125" height="125"> 
 Hello, my name is Ahmet Yiğit Özdoğan and I am a Computer Engineering student at Bogazici University. This is my personal page for 2022 Spring CmPE352 course. 
+<br/><br/><br/><br/><br/><br/>
 
-***
 
 
 <details><summary>Skills</summary>
