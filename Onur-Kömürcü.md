@@ -1,0 +1,46 @@
+# Onur Kömürcü
+
+
+<img align="left" src="" width="125" height="125">
+Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi University. Welcome to my personal page for CMPE 352! I don't participate any internship yet. So I don' have any practical knowledge. However, I'm eager to learn and experience. I think this course will meet this attention.
+
+<br />
+<br />
+
+## Skills and Interests
+
+<details open>
+<summary>Skills</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
+
+![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+
+
+</details>
+
+<details><summary>Interests</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+* New technological features and devices 
+* Cars
+
+</details>
+
+***
+## Contact Information
+* <a href="https://github.com/onurkmr" target="_blank" rel="nofollow"><img alt="GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
+* <a href="https://www.linkedin.com/in/onur-kömürcü-407692168/" target="_blank" rel="nofollow"><img alt="Bahrican's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+* <a href="mailto:konur2727@gmail.com" target="_blank" rel="nofollow"><img alt="Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+
+## CMPE 352 Weekly Work
+<details><summary>Week 1</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+
+</details>
