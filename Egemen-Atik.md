@@ -36,13 +36,13 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 ## Contributions
 <details><summary>Week 1</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
-
 |Task|Duration|Type|Link (optional)|
-|:-----:|:--------:|:------:|:--------:|
-|Valuable contribution|1 hours| Research | Ref|
-|Debugging Stuff|3 hours | Debugging | Ref|
-
-You can give more information here!
+|-----|:--------:|------:|--------:|
+|Attended to the first meeting with the team|1h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
+|Created the personal wiki page|1 hour|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)|
+|Edited README file|30m|Documentation|[README File](https://github.com/bounswe/bounswe2022group2#readme)|
+|Created Wiki Sidebar|1 hour|Documentation|[Wiki Sidebar](https://github.com/bounswe/bounswe2022group2/wiki)|
+|Researched about less-used but so practical git commands and generally git usage|2 hours|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
+|Researched some GitHub repositories and selected my favorites|1 hour|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
 
 </details>
