@@ -44,5 +44,6 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Created Wiki Sidebar|1 hour|Documentation|[Wiki Sidebar](https://github.com/bounswe/bounswe2022group2/wiki)|
 |Researched about less-used but so practical git commands and generally git usage|2 hours|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
 |Researched some GitHub repositories and selected my favorites|1 hour|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
+|Created a summary page for Git|1 hour|Documentation|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
 
 </details>
