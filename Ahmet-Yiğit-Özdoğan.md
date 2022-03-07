@@ -35,23 +35,13 @@ Hello, my name is Ahmet Yiğit Özdoğan and I am a Computer Engineering student
 
 <!---Note the **double enter** or else Markdown won't work--->
 
-|Task|Duration|Type|Link (optional)|
-|:-----:|:--------:|:------:|:--------:|
-|Valuable contribution|1 hours| Research | Ref|
-|Debugging Stuff|3 hours | Debugging | Ref|
-
-
-
-</details>
-
-<details><summary>Week 2</summary>
-
-<!---Note the **double enter** or else Markdown won't work--->
-
-|Task|Duration|Type|Link (optional)|
-|:-----:|:--------:|:------:|:--------:|
-|Valuable contribution|1 hours| Research | Ref|
-|Debugging Stuff|3 hours | Debugging | Ref|
+|Task|Duration|Type|
+|:-----:|:--------:|:------:|
+|Attended Weekly Meeting|1 hour 15 minutes| Communication |
+|Created personal wiki page| 1 hour | Documentation |
+|Made research about repos that was well managed| 1 hour| Research |
+|Made contributions to the liked repos page| 2 hours| Documentation |
+|Researched about git| 30 minutes| Research |
 
 
 
