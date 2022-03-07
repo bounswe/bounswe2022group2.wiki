@@ -42,5 +42,11 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 <details><summary>Week 1</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|:--------:|
+|Attended to the first meeting with the team|1h 15m|Communication|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
+|Created and arranged discord channel|30 minutes|Communication| -
+|Created the personal wiki page|30 minutes|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Onur-Kömürcü)|
+|Created the communication plan on wiki page|1h 30m|Documentation|[Communication Plan Page](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
 
 </details>
