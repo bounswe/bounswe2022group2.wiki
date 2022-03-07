@@ -35,6 +35,8 @@
 <details><summary>🕵 Researches</summary>
 
 * ℹ️ About Git
+  
+  * [Git Commands](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands)
 
 * ℹ️ About GitHub
 
