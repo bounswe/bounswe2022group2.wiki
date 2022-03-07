@@ -65,8 +65,8 @@ You can give more information here!
 
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
-|Valuable contribution|1 hours| Research | Ref|
-|Debugging Stuff|3 hours | Debugging | Ref|
+|Attended the first meeting with the team|1h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
+|Created new labels for the issues|30m|Customization|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/11)|
 
 You can give more information here!
 
