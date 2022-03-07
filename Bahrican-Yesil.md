@@ -58,7 +58,7 @@
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Attended to the first meeting with the team|1h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
-|Created the personal wiki page|2 hours|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)|
+|Created the personal wiki page, found helpful badges for the team|2 hours|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)|
 |Created an issue and checklist to track the personal wiki page creation|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/5)|
 |Created the home wiki page|1 hour|Documentation|[Home Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki)|
 |Researched about less-used but so practical git commands and generally git usage|1 hour|Research|[Git and GitHub Research](#report-about-git-research)|
