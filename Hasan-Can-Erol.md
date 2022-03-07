@@ -39,5 +39,7 @@
 |Attended weekly meeting |1  hr 15 min | Communication |
 |Created personal wiki page | 2 hrs | Documentation |  
 |Created repos we liked wiki page | 2 hrs | Documentation |
+|Research some repos on github | 1.5 hours | Research |
+|Research about git | 1hr | Research|
 
 </details>
