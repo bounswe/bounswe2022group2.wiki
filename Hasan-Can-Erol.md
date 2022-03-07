@@ -37,7 +37,6 @@
 |Task|Duration|Type|
 |-----|:--------:|:------:|
 |Attended weekly meeting |1  hr 15 min | Communication |
-|Designed meeting notes template | 1 hr | Documentation |
 |Created personal wiki page | 2 hrs | Documentation |  
 |Created repos we liked wiki page | 2 hrs | Documentation |
 
