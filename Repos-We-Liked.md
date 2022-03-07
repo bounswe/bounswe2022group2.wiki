@@ -50,7 +50,7 @@ Pytorch is a powerful open-source deep learning library for python based on torc
 
 ## Where does it lack?
 
-* The labels used in issue tracking are not well maintained although they they address the issue and efforts in the wiki.
+* The labels used in issue tracking are not well maintained although they address this issue and efforts in the wiki.
 
 
 ### You can check the PyTorch repo [here](https://github.com/pytorch/pytorch).
