@@ -41,7 +41,7 @@
 
 * ℹ️ About GitHub
 
-* 👍 Favourite Repos
+* [👍 Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
 
 </details>
 
