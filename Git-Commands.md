@@ -115,7 +115,6 @@
 <br />
 
 ### Temporary Commit Commands
-
 * Temporarily storing modified, tracked files in order to change branches
 
 |Git Task|Explanation|Git Command|
