@@ -1,4 +1,25 @@
-## Some Useful Git Commands Grouped Under Categories
+## Some Helpful - Less Known Git Commands
+
+|Command Number|Explanation|Git Command|
+|:-----:|:--------:|:------:|
+|1|We all have pressed the miss key while trying to run a command instantly at least one time before. To save our life, we can enable git autocorrection to directly fix the typos with the help of following command:|git config --global help.autocorrect 1|
+|2|We can count the number of commits in our branch-project with the command:|git rev-list --count|
+|3|We can clear unreachable or orphaned git objects from the repository to optimize the use of git repositories, the following command does the job:|git gc --prune=now --aggressive|
+|4|We may want to view a file of another branch while working on the current branch. Git has a super easy and practical command for this purpose. Example usage:|git show main:README.md|
+|5|We can quickly search anything we want to find in a repo with the following example command:|git rev-list --all | xargs git grep -F 'Write the search keys here'|
+|6|If you want to test “commit” command without really committing something (for example to test the flow), you can use empty committing:|git commit --allow empty -m 'it works!'|
+|7|You can compare commits with a simple command: git diff|git diff $start_commit..$end_commit -- path/to/file|
+
+* The information in this table is credited to the Git Research done by [Bahrican Yeşil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil).
+* The sources used in this research are listed below:
+  * https://opensource.com/article/20/10/advanced-git-tips
+  * https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration#_code_help_autocorrect_code
+  * https://www.honeybadger.io/blog/git-tricks/
+  * https://about.gitlab.com/blog/2020/04/07/15-git-tips-improve-workflow/
+
+<br />
+
+## Other Useful Git Commands Grouped Under Categories
 
 ### Setup Commands
 
@@ -115,6 +136,7 @@
 <br />
 
 ### Temporary Commit Commands
+
 * Temporarily storing modified, tracked files in order to change branches
 
 |Git Task|Explanation|Git Command|
@@ -123,3 +145,9 @@
 |Temporary Commits|Lists stack-order of stashed file changes|git stash list|
 |Temporary Commits|Writes working from top of stash stack|git stash pop|
 |Temporary Commits|Discards the changes from top of stash stack|git stash drop|
+
+<br />
+
+* The information in this part is credited to the Git Research done by [Ezgi Aysel Batı](https://github.com/bounswe/bounswe2022group2/wiki/Ezgi-Aysel-Bat%C4%B1).
+* The source used in this research is given below:
+  * https://education.github.com/git-cheat-sheet-education.pdf
