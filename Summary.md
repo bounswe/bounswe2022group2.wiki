@@ -1,4 +1,4 @@
-# About Git
+# Summary
 Git is an open-source version control system (VCS). VCS is a useful tool for collaborating with software engineers and storing the history of their work.
 VCS can have two different approach, VCS that has been de-entrilized (DVCS) and that has been centralized (CVCS)
 Git is simple to understand and use, with a small footprint and lightning-quick performance. With capabilities like cheap local branching, convenient staging areas, and numerous workflows, it outperforms SCM solutions like Subversion, CVS, Perforce, and ClearCase.
