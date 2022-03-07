@@ -31,4 +31,28 @@ Flutter is an open-source SDK especially useful for multi-platform mobile applic
 ***
 
 
+# PyTorch
 
+<br/><br/>
+
+## About
+
+Pytorch is a powerful open-source deep learning library for python based on torch used in research, industry, and teaching.
+
+
+## Why we did choose this repo?
+
+* It has a very good documented and structured README.md including introduction, installation guide and build status.
+* It has an even better documented wiki which includes instructions for wannabe contributors.
+* It has a best practices wiki page to standardize wiki pages.
+* It has linting rules in the wiki to further standardize the codebase.
+* Wiki page also covers the design plan and library usage in a well structured manner.
+
+## Where does it lack?
+
+* The labels used in issue tracking are not well maintained although they they address the issue and efforts in the wiki.
+
+
+### You can check the PyTorch repo [here](https://github.com/pytorch/pytorch).
+
+***
