@@ -65,7 +65,7 @@ You can give more information here!
 
 <details><summary>React Native</summary>
 
-<img align="left" src="https://miro.medium.com/max/1400/1*safAvjgR68qpQCreDTOcYA.png" width="360">
+<img src="https://miro.medium.com/max/1400/1*safAvjgR68qpQCreDTOcYA.png" width="360">
 
 [React Native's GitHub Repository](https://github.com/facebook/react-native)
 
