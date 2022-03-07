@@ -46,6 +46,10 @@
 * <a href="mailto:bahricanyesil@gmail.com" target="_blank" rel="nofollow"><img alt="Bahrican's Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 * <a href="https://www.instagram.com/bahricanyesil/" target="_blank" rel="nofollow"><img alt="Bahrican's Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
+
+***
+
+
 ## CMPE 352 Weekly Work
 <details><summary>Week 1</summary>
 
@@ -58,5 +62,113 @@
 |Created an issue and checklist to track the personal wiki page creation|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/5)|
 |Created the home wiki page|1 hour|Documentation|[Home Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki)|
 |Researched about less-used but so practical git commands and generally git usage|1 hour|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
-|Researched some GitHub repositories and selected my favorites|1 hour|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
+|Researched some GitHub repositories and selected my favorites|1h 15m|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
+|Researched about Git and GitHub in general|1h 15m|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
+</details>
+
+
+***
+
+
+## Report About Git Research
+<details><summary>General Git&GitHub Research</summary>
+I can define what Git and GitHub are with simple but effective sentences as follows:
+
+Git is a free and open-source version control system that enable developers to work collaboratively on big software projects.  
+GitHub is the hosting of git on the internet to enable communication, data sharing between developers easier.
+\
+**Why Git?**
+1. Branching:\
+Branching is so easy with Git. Instead of developing a project with a single center branch, we need extra branches for features, bugs and so on. We can do this with Git like shelling peas and well-organized.
+
+2. Distributed Development\
+Since every developer in a project has his/her own copy of the project, git enables developers to implement their own code without conflicting with the others but also in harmony with them. You also have access to full history so that you can make comparison with the previous versions of your code without needing to connect to internet.
+
+3. Pull Requests\
+With the help of pull requests, you can track the changes in a more comfortable way. Without affecting by them instantly, you can merge some code pieces into your branches when required. Besides this advantage, it also provide many different features like discussing about the changes, requiring code changes, giving suggestions, reviewing and so on.
+
+4. Security\
+Git provides secured cryptographically for the code, changes, commit history, and so on by using an algorithm called SHA1. Instead of storing files in your local storage and distributing to your collaborators with other ways, using Git is more a more secure way. 
+
+5. Community\
+Since now it is used by large communities all around the world, it will most probably the best and only solution that you will use. Every junior and senior developer should have at least basic information about Git, GitHub and how to use them nowadays.
+
+***
+
+Sources:
+- https://happygitwithr.com/big-picture.html
+- https://www.atlassian.com/git/tutorials/why-git
+- https://guide.quickscrum.com/git-guide/
+
+</details>
+<details><summary>Useful Git Commands</summary>
+I selected my favorites among the ones I've found. These list of commands are my favorites but most of the other commands in the websites I found are also very useful.
+
+1. We all have pressed the miss key while trying to run a command instantly at least one time before. To save our life, we can enable git autocorrection to directly fix the typos with the help of following command:\
+`$ git config --global help.autocorrect 1`
+
+2. We can count the number of commits in our branch-project with the command:\
+`$ git rev-list --count`
+
+3. We can clear unreachable or orphaned git objects from the repository to optimize the use of git repositories, the following command does the job:\
+`$ git gc --prune=now --aggressive`
+
+4. We may want to view a file of another branch while working on the current branch. Git has a super easy and practical command for this purpose. Example usage:\
+`$ git show main:README.md`
+
+5. We can quickly search anything we want to find in a repo with the following example command:\
+`$ git rev-list --all | xargs git grep -F 'Write the search keys here'`
+
+6. If you want to test “commit” command without really committing something (for example to test the flow), you can use empty committing:\
+`$ git commit --allow empty -m 'it works!'`
+
+7. You can compare commits with a simple command:\
+`$ git diff`\
+Example:\
+`$ git diff $start_commit..$end_commit -- path/to/file`
+
+***
+
+Sources:
+- https://opensource.com/article/20/10/advanced-git-tips
+- https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration#_code_help_autocorrect_code
+- https://www.honeybadger.io/blog/git-tricks/
+- https://about.gitlab.com/blog/2020/04/07/15-git-tips-improve-workflow/
+
+</details>
+
+
+## Favorite GitHub Repostitories
+<details><summary>Flutter</summary>
+
+[GitHub Repo Link](https://github.com/flutter/flutter)  
+
+Flutter is an open-source and free cross-platform app development framework powered by Google. I thought that their GitHub repository can be a good example for us because:
+
+1. They have a short but well-summarized readme file that they support with visualizations. In my opinion, too long readme files that do not contain any examples/images don't help to the users a lot. 
+
+2. They have a good issue management system in the community. Since it is an open-source project, even though sometimes people create issues by missing some steps, they immediately require those steps and update the issues accordingly. They also use link, refer to other issues when required. 
+
+3. They have a good issue template and they have well defined the points that should be written in the description of the issues step by step. In this way, most of the issues have an ordinary structure with required information 
+
+4. They have 400 different labels, even though this is a big number, they might need them while proceeding the features/bugs. They used these labels to group and classify the issues. With the help of these labels, finding a searched issue to work on become more easier for those who want to solve some problems. 
+
+5. They also well-prepared the wiki page. They have created separate titles in the sidebar and written most of the required information for the developers. They also have good resources such as "popular issues", "what should I work on?" and so on.  
+
+</details>
+
+<details><summary>Express</summary>
+
+[GitHub Repo Link](https://github.com/expressjs/express) 
+
+Express is a Node.js web app framework that provides a set of features that ease the development progress of a project for web and mobile applications.
+
+1. They have a good-structured readme file with most basic code example, features, communities, installation guides and so on. 
+
+2. They have reasonable number of labels (37). Not too much and it might be quite enough for their purposes. 
+
+3. They're trying to use labels as much as possible in the issues actively. 
+
+4. They have a good wiki page that contains separate titles about migrations between the versions, helpful resources (like boilerplates).
+
 </details>
