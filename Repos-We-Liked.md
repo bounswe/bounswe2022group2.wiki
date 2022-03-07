@@ -52,7 +52,29 @@ Pytorch is a powerful open-source deep learning library for python based on torc
 
 * The labels used in issue tracking are not well maintained although they address this issue and efforts in the wiki.
 
-
 ### You can check the PyTorch repo [here](https://github.com/pytorch/pytorch).
 
 ***
+
+
+# Parse Server 
+
+<br/><br/>
+
+## About
+
+Parse Server is an backend package runnable on Node.js enabled enviorments based on express.js
+
+## Why we did choose this repo?
+
+* It has wonderful issue management with well documented issues
+* It finds the right balance about the count of the labels. Not too many, but many enough to be descriptive.
+* It uses intuitive color coding for labels.
+* It has a detailed readme which contains information about build status, compatibile technologies and possible use cases with external links.
+* It has well written implementation details and contribution guide in the wiki
+
+### You can check the Parse Server repo [here](https://github.com/parse-community/parse-server).
+
+***
+
+
