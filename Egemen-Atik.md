@@ -42,8 +42,8 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Created the personal wiki page|1 hour|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)|
 |Edited README file|30m|Documentation|[README File](https://github.com/bounswe/bounswe2022group2#readme)|
 |Created Wiki Sidebar|1 hour|Documentation|[Wiki Sidebar](https://github.com/bounswe/bounswe2022group2/wiki)|
-|Researched about less-used but so practical git commands and generally git usage|2 hours|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
-|Researched some GitHub repositories and selected my favorites|1 hour|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
-|Created a summary page for Git|1 hour|Documentation|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
+|Researched about less-used but so practical git commands and generally git usage|2 hours|Research|[Corresponding Issue #1](https://github.com/bounswe/bounswe2022group2/issues/10) [Corresponding Issue #2](https://github.com/bounswe/bounswe2022group2/issues/12)|
+|Researched some GitHub repositories and selected my favorites|1 hour|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/13)|
+|Created a summary page for Git|1 hour|Documentation|[Git Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)|
 
 </details>
