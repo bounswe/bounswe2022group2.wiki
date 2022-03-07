@@ -67,6 +67,7 @@ You can give more information here!
 <br/>
 <img src="https://miro.medium.com/max/1400/1*safAvjgR68qpQCreDTOcYA.png" width="360">
 <br/>
+
 [React Native's GitHub Repository](https://github.com/facebook/react-native)
 
 About: React Native is an open-source UI software framework for developing applications for various platforms such as iOS, macOS, Windows, or Android combining the React framework with the native platform’s features.
