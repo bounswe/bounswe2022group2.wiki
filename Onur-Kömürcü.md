@@ -49,6 +49,6 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Created the personal wiki page|30 minutes|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Onur-Kömürcü)|
 |Created the communication plan on wiki page|1h 30m|Documentation|[Communication Plan Page](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
 |Documented the Research of Git History|30 minutes|Documentation|[Git History Page](https://github.com/bounswe/bounswe2022group2/wiki/Git-History)
-|Overall research about Git and Github|1h30m|Research|-
+|Overall research about Git and Github|1h 30m|Research|-
 
 </details>
