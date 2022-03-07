@@ -61,9 +61,9 @@
 |Created the personal wiki page|2 hours|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)|
 |Created an issue and checklist to track the personal wiki page creation|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/5)|
 |Created the home wiki page|1 hour|Documentation|[Home Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki)|
-|Researched about less-used but so practical git commands and generally git usage|1 hour|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
-|Researched some GitHub repositories and selected my favorites|1h 15m|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
-|Researched about Git and GitHub in general|1h 15m|Research|[Will be added after corresponding section created by team members](https://github.com/bounswe/bounswe2022group2/wiki)|
+|Researched about less-used but so practical git commands and generally git usage|1 hour|Research|[Git and GitHub Research](#report-about-git-research)|
+|Researched some GitHub repositories and selected my favorites|1h 15m|Research|[Favorite GitHub Repositories](#favorite-gitHub-repositories)|
+|Researched about Git and GitHub in general|1h 15m|Research|[Git and GitHub Research](#report-about-git-research)|
 </details>
 
 
@@ -138,7 +138,7 @@ Sources:
 </details>
 
 
-## Favorite GitHub Repostitories
+## Favorite GitHub Repositories
 <details><summary>Flutter</summary>
 
 [GitHub Repo Link](https://github.com/flutter/flutter)  
