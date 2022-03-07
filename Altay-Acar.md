@@ -54,7 +54,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |:-----:|:--------:|:------:|:--------:|
 |Attended the first meeting with the team|1h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
 |Created new labels for the issues|30m|Customization|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/11)|
-|Created my personal wiki page|45m|Documentation|[My Personal Wiki Page] (https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)|
+|Created my personal wiki page|45m|Documentation|[My Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)|
 
 You can give more information here!
 
