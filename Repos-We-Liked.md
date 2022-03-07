@@ -78,3 +78,22 @@ Parse Server is an backend package runnable on Node.js enabled enviorments based
 ***
 
 
+
+# Go
+
+<br/><br/>
+
+## About
+
+Go is a low-level general purpose programming language designed by Google. It's creation's motivation is designers' shared dislike of C++.
+
+## Why we did choose this repo?
+
+* It's maintainers use github's features extensively including wiki, milestones and projects.
+* It's labeling standerds makes it eaiser to trace the issues in the codebase
+* It's wiki page has a good architecture which makes it easier to navigate
+
+### You can check the Parse Server repo [here](https://github.com/parse-community/parse-server).
+* The README.md file is rather nondescriptive, at least wiki page could have been linked in it.
+
+***
