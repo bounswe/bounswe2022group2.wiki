@@ -30,6 +30,7 @@ Flutter is an open-source SDK especially useful for multi-platform mobile applic
 
 ***
 
+<img align="right" src="https://avatars.githubusercontent.com/u/21003710?s=200&v=4" width="125" height="125">
 
 # PyTorch
 
@@ -56,6 +57,7 @@ Pytorch is a powerful open-source deep learning library for python based on torc
 
 ***
 
+<img align="right" src="https://avatars.githubusercontent.com/u/26932219?s=200&v=4" width="125" height="125">
 
 # Parse Server 
 
@@ -77,7 +79,7 @@ Parse Server is an backend package runnable on Node.js enabled enviorments based
 
 ***
 
-
+<img align="right" src="https://avatars.githubusercontent.com/u/4314092?s=200&v=4" width="125" height="125">
 
 # Go
 
@@ -93,7 +95,78 @@ Go is a low-level general purpose programming language designed by Google. It's 
 * It's labeling standerds makes it eaiser to trace the issues in the codebase
 * It's wiki page has a good architecture which makes it easier to navigate
 
-### You can check the Parse Server repo [here](https://github.com/parse-community/parse-server).
+### You can check the Parse Server repo [here](https://github.com/golang/go).
 * The README.md file is rather nondescriptive, at least wiki page could have been linked in it.
 
 ***
+
+<img align="right" src="https://avatars.githubusercontent.com/u/5658226?s=200&v=4" width="125" height="125">
+
+# Express 
+
+<br/><br/>
+
+## About
+
+Express is a minimal and flexible [Node.js](https://nodejs.org/en/) web application framework that provides a robust set of features for web and mobile applications.
+
+## Why we did choose this repo?
+
+* It has a good-structured readme file with most basic code examples, features, communities, installation guides, and so on. 
+* It has a reasonable number of labels (37). Not too much and it might be quite enough for their purposes. 
+* Contributors are trying to use labels as much as possible in the issues actively. 
+* It has a good wiki page that contains separate titles about migrations between the versions, helpful resources (like boilerplates).
+
+### You can check the Express repo [here](https://github.com/expressjs/express/wiki).
+
+***
+
+<img align="right" src="https://raw.githubusercontent.com/sindresorhus/awesome/main/media/logo.svg" width="125" height="125">
+
+# Best-websites-a-programmer-should-visit
+
+<br/><br/>
+
+## About 
+
+As the name suggests, this repository is all about useful websites that a programmer would love to visit. If you are interested in computer science and if you:
+
+* want to practice your coding,
+* want to start a project but can't find the ideas,
+* want to prepare for interviews,
+* want to read books about computer science,
+* want to learn new programming languages,
+* want to improve your English,
+* look for a job or an internship,
+* bored from computer science-related stuff,
+
+this repository includes websites for all of these situations and much more.
+
+## Why we did choose this repo?
+
+* Readme file of this repository is very illustrative and well-written, you can find what you are looking for, easily.
+* All close-related websites are accumulated under a corresponding title.
+
+### You can check the repo [here](https://github.com/sdmg15/Best-websites-a-programmer-should-visit#when-you-get-bored-from-cs-related-stuff).
+
+***
+
+# Awesome Data Science
+
+<br/><br/>
+
+## About
+
+An open-source Data Science repository where you can learn about data science and apply it to real-world challenges. For anyone interested in learning the fundamentals of data science and machine learning, this repository can be very beneficial in many ways. It can take you from answering simple questions like "what is data science," "why do we need to utilize it," and "what are its applications" to being proficient in the fundamentals of data science.
+
+
+## Why we did choose this repo?
+
+* It has a curated list of massive open online courses(MOOC), which is one of the finest methods to learn about Data Science.
+* It includes a number of free lectures and courses to help you get started with Data Science.
+* It includes a list of deep learning, machine learning, TensorFlow, and Keras libraries that are widely used in data science programs.
+* You may come across top data science and Big Data journals, periodicals, and magazines, which are extremely useful for staying current with the field's latest advances.
+* Those who prefer listening to reading will be happy to know that it includes an exclusive selection of podcasts and YouTube Channels on a variety of data science topics, including AI, Big Data, and data engineering.
+* You may keep up with the latest data science trends by reading the most popular books and following the most influential blogs.
+
+### You can check the repo [here](https://github.com/academic/awesome-datascience).
