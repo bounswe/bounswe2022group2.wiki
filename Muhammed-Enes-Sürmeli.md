@@ -11,7 +11,7 @@ What I really like to do to make better use of my limited free time is to try le
 
 ## Skills and Interests
 
-<details><summary>Skills</summary>
+<details open><summary>Skills</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 * <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"></img>
