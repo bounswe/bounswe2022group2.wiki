@@ -50,12 +50,14 @@ Hello! I am Batuhan Çelik, a computer engineering junior at Boğaziçi Universi
 
 <!---Note the **double enter** or else Markdown won't work--->
 |Task|Duration|Type|Link (optional)|
-|-----|:--------:|------:|:--------:|
+|-----|:--------:|:------:|:--------:|
 |Attended to the first meeting with the team|1h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
 |Created the personal wiki page|30 minutes|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Mehmet-Batuhan-Çelik)|
 |Created the template for personal wiki pages| 45 minutes|Documentation|[Personal Information Template](https://github.com/bounswe/bounswe2022group2/wiki/Personal-Information-Page-Template)|
-|Researched about how to use git and how git works internally|4 hours|Research|TBA|
-|Researched some GitHub repos|1.5 hour|Research|TBA|
+|Researched about how to use git and how git works internally|4 hours|Research|[Git Research Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)|
+|Researched some GitHub repos|1.5 hour|Research|[Git Repos Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)|
+
+You can find a summary of what I presented to my group last week.
 
 <details><summary><h2>Report About Git Research</h2></summary>
 
