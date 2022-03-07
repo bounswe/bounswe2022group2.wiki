@@ -44,10 +44,10 @@ Feel free to contact me for any help you need or even just to chat!
 |-----|:--------:|:------:|
 |Attended weekly meeting |1  hr 15 min | Communication |
 |Designed meeting notes template | 1 hr | Documentation |
-|Created personal wiki page | 2 hrs | Documentation |  
+|Created personal wiki page | 1 hrs | Documentation |  
 |Documented my notes from the meeting on the wiki | 1 hr | Documentation|
 |Looked for repos I like on github | 1.5 hours | Research |
-|Found a good git commands cheatsheet and interesting information about git | 1hr | Research|
+|Research about git | 1hr | Research|
 
 _Note:_ It was nice to meet everyone this week, hopefully we'll make a good team =) 
 
