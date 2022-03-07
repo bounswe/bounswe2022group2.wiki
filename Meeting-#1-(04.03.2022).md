@@ -52,7 +52,7 @@ Action items are listed in the order they were discussed during the meeting.
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-------|
 | 1 | Document meeting notes on the wiki | Ezgi Aysel Batı | 07/03 Monday @ 23.59 | [#2](https://github.com/bounswe/bounswe2022group2/issues/2)|
-| 2 | Create relevant labels for issues | Altay Acar | 04/03 Friday @ 23.59 | - |
+| 2 | Create relevant labels for issues | Altay Acar | 04/03 Friday @ 23.59 | [#11](https://github.com/bounswe/bounswe2022group2/issues/11) |
 | 3 | Create a personal wiki page | Everyone | 06/03 Sunday @ 23.59 | [#5](https://github.com/bounswe/bounswe2022group2/issues/5) |
 | 4 | Edit the readme file and the wiki sidebar | Egemen Atik | 07/03 Monday @ 23.59 | [#4](https://github.com/bounswe/bounswe2022group2/issues/4) |
 | 5 | Create the wiki home page | Bahrican Yeşil | 07/03 Monday @ 23.59 | [#6](https://github.com/bounswe/bounswe2022group2/issues/6) |
