@@ -55,7 +55,25 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Attended the first meeting with the team|1h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
 |Created new labels for the issues|30m|Customization|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/11)|
 |Created my personal wiki page|45m|Documentation|[My Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)|
+|Researched GitHub repositories and selected my favorites|2h|Research|[Favorite GitHub Repositories](#favorite-gitHub-repositories)|
 
 You can give more information here!
 
 </details>
+
+## My Favorite GitHub Repositories
+<details><summary>React Native</summary>
+
+[GitHub Repo Link](https://github.com/facebook/react-native)
+
+About: React Native is an open-source UI software framework for developing applications for various platforms such as iOS, macOS, Windows, or Android combining the React framework with the native platform’s features.
+
+Why did I like this repository?
+
+- Its README.md is very useful to navigate through the repository and also has very detailed instructions for the contributors. Since it is an open-source framework, a detailed guide for contributors yields a better development process for the repository.
+
+- Its Wiki is well-structured and not too complex. There are explanations and guides for filing an issue or opening a pull request. Even for such basic features of git, this repository has their own way to do it and they explained them well enabling a very well structured issuing and opening pull request process.
+
+- Besides its superior documentation, the very idea of a framework that enables developers to develop platform-native applications using React framework and making them all possible while enabling platform-based UI solutions is very useful for developers.
+
+- In a figurative way, React Native’s repository is very ‘alive’ since it is updated often and has more than 2000 contributors as of now.
