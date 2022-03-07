@@ -14,3 +14,5 @@ Git commands are a distributed version control system for tracking changes in an
 ## References
 * https://www.freecodecamp.org/news/10-important-git-commands-that-every-developer-should-know/
 * https://git-scm.com/
+* Git Cheatsheet: https://education.github.com/git-cheat-sheet-education.pdf
+* Also visit [our command table](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands).
