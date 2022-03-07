@@ -64,7 +64,7 @@ You can give more information here!
 ## My Favorite GitHub Repositories
 
 <details><summary>React Native</summary>
-
+<br/>
 <img src="https://miro.medium.com/max/1400/1*safAvjgR68qpQCreDTOcYA.png" width="360">
 
 [React Native's GitHub Repository](https://github.com/facebook/react-native)
