@@ -20,7 +20,7 @@
 * [Hasan Can Erol](https://github.com/bounswe/bounswe2022group2/wiki/Hasan-Can-Erol)
 * [Onur Kömürcü](https://github.com/bounswe/bounswe2022group2/wiki/Onur-K%C3%B6m%C3%BCrc%C3%BC)
 * [Ahmet Yiğit Özdoğan](https://github.com/bounswe/bounswe2022group2/wiki/Ahmet-Yi%C4%9Fit-%C3%96zdo%C4%9Fan)
-* Ecenur Sezer
+* [Ecenur Sezer ](https://github.com/bounswe/bounswe2022group2/wiki/Ecenur-Sezer)
 * [Muhammed Enes Sürmeli](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)
 * [Bahrican Yeşil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
 
