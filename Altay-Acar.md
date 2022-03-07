@@ -1,0 +1,74 @@
+# Altay Acar
+
+
+<img align="left" src="https://avatars.githubusercontent.com/u/68481602?s=400&u=d6f8d874d5ee0ae6fb51acf525a334dce2d34182&v=4" width="125" height="125"> 
+Hello, I am Altay Acar. I am a junior computer engineering student in Bogazici University and this is my personal wiki page for CMPE 352 class. I am a multidisciplinary computer engineering student not limiting myself with one area of interest. Besides my major in computer engineering, I am a professional skier, a digital and sculpture artist, and an amateur DJ.
+
+I have work experience about autonomous driving modules for cars in Eatron Technologies mostly using C++ and Python, besides simulation based testing in Unreal Engine 4 platform. I can also skillfully use Adobe applications like Illustrator, Photoshop, or Indesign.
+
+***
+
+
+<details open><summary>Skills</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+* <img src="https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white"><img>
+* <img src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white"><img>
+* <img src="https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=white"><img>
+* <img src="https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white"><img>
+* <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"><img>
+* <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"><img>
+* <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white"><img>
+
+</details>
+
+<details><summary>Interests</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+* Digital Art
+* Sculpting
+* Art History
+* Electronic Music
+* Hip-Hop
+* Skiing
+* Basketball
+* Video Games
+* Films
+* Mindfulness
+* Traveling
+
+</details>
+
+***
+## Contact Information
+* <a href="https://github.com/xltvy" target="_blank" rel="nofollow"><img alt="My GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
+* <a href="https://www.linkedin.com/in/altayacar/" target="_blank" rel="nofollow"><img alt="My LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+* <a href="mailto:altayxacar@gmail.com" target="_blank" rel="nofollow"><img alt="My Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+* <a href="https://www.instagram.com/altayacar_/" target="_blank" rel="nofollow"><img alt="My Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+
+## Contributions
+<details><summary>Week 1</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Valuable contribution|1 hours| Research | Ref|
+|Debugging Stuff|3 hours | Debugging | Ref|
+
+You can give more information here!
+
+</details>
+
+<details><summary>Week 2</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Valuable contribution|1 hours| Research | Ref|
+|Debugging Stuff|3 hours | Debugging | Ref|
+
+You can give more information here!
+
+</details>
