@@ -47,3 +47,26 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Created a summary page for Git|1 hour|Documentation|[Git Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)|
 
 </details>
+
+## Favorite GitHub Repositories
+
+<details><summary>Best websites a programmer should visit</summary>
+
+
+[GitHub Repo Link](https://github.com/sdmg15/Best-websites-a-programmer-should-visit#when-you-get-bored-from-cs-related-stuff) 
+
+As the name suggests, this repository is all about useful websites that a programmer would love to visit. If you are interested in computer science and if you:
+
+    * want to practice your coding,
+    * want to start a project but can't find the ideas,
+    * want to prepare for interviews,
+    * want to read books about computer science,
+    * want to learn new programming languages,
+    * want to improve your English,
+    * look for a job or an internship,
+    * bored from computer science related stuff,
+this repository includes websites for all of these situations and much more. Readme file of this repository is very illustrative and well-written, you can find what you are looking for, easily. All close-related websites are accumulated under a corresponding title.
+
+    
+
+</details>
