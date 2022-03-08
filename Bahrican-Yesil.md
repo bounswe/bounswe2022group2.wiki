@@ -50,7 +50,7 @@
 ***
 
 
-## CMPE 352 Weekly Work
+## Weekly Work/Contribution - CMPE 352
 <details><summary>Week 1</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
