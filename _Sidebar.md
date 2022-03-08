@@ -40,8 +40,6 @@
   * [Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)
   * [History](https://github.com/bounswe/bounswe2022group2/wiki/Git-History)
 
-* ℹ️ About GitHub
-
 * [👍 Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
 
 </details>
