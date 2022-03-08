@@ -3,7 +3,7 @@
 
 <img align="left" src="https://avatars.githubusercontent.com/u/68481602?v=4" width="125" height="125"> Hello, I am Altay Acar. I am a junior computer engineering student in Bogazici University and this is my personal wiki page for CMPE 352 class. I am a multidisciplinary computer engineering student not limiting myself with one area of interest. Besides my major in computer engineering, I am a professional skier, a digital and sculpture artist, and into electronic music.
 
-I have work experience about autonomous driving modules for cars in Eatron Technologies mostly using C++ and Python, besides simulation based testing in Unreal Engine 4 platform. I can also skillfully use Adobe applications like Illustrator, Photoshop, or Indesign.
+I have work experience about autonomous driving modules for cars in Eatron Technologies mostly using C++ and Python, besides simulation based testing in Unreal Engine 4 platform. I can also skillfully use Adobe applications such as Illustrator, Photoshop, or Indesign.
 
 ***
 
