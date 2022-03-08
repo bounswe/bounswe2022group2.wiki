@@ -44,18 +44,72 @@ What I really like to do to make better use of my limited free time is to try le
 * <a href="mailto:surmelienes1@gmail.com" target="_blank" rel="nofollow"><img alt="Enes's Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 * <a href="mailto:muhammed.surmeli@boun.edu.tr" target="_blank" rel="nofollow"><img alt="Enes's Boun Mail Address" src="https://img.shields.io/badge/-muhammed.surmeli%40boun.edu.tr-brightgreen" /></a>
 
-## Contributions
+***
+
+## CMPE 352 Weekly Work
 <details><summary>Week 1</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 
 |Task|Duration|Type|Link (optional)|
-|-----|:--------:|------:|--------:|
+|:-----|:--------:|:------:|:--------:|
 |Met with the team members|1h 15m|Communication|[Meeting Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
 |Created the personal wiki page|1 hour 30 minutes|Documentation|[My Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)|
 |Created the issue for exploring the git commands|20 minutes|Documentation|[Git Command Issue](https://github.com/bounswe/bounswe2022group2/issues/10)|
 |Researched about useful git commands to share them with others|1 hour 45 minutes|Research and Documentation|[Git Commands Page](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands)|
-|Explored GitHub to choose repositories I found interesting|1 hour 15 minutes|Research|[Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)|
-|Studied git as a version management system through some guides and videos|1 hour|Research|[Git Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)|
+|Explored GitHub to choose repositories I found interesting|1 hour 15 minutes|Research|[Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked) and [Repo I Liked](#github-repository-I-liked)|
+|Studied git as a version management system through some guides and videos|1 hour|Research|[Git Summary Page](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary) and [Git Research](#report-about-git-research)|
+
+</details>
+
+***
+
+## Report About Git Research
+<details><summary>Git vs GitHub: What are the differences?</summary>
+
+<br />
+
+The primary distinction between Git and GitHub is in their functionality. While they both enable source code management (SCM) and make merging and sharing code easier, their similarities end there. Consider Git to be a single computer, and GitHub to be a network of several interconnected computers, each with the same end objective but a very different role in achieving it.
+
+Git is a distributed version control system (DVCS) that manages entire source code history. It is free and open-source software. It can keep track of commits, undo changes, and allow developers to exchange code. To collaborate, each developer must have Git installed on his or her local device. It's largely regarded as one of the easiest DevOps tools to grasp and apply in the developer community, and it's one of the most extensively utilized technologies today.
+
+GitHub, on the other hand, is a web-based Git repository hosting service. It contains all of Git's DVCS SCM capabilities as well as some more. This includes project management, support ticket management, and bug tracking, among other collaborative features. Developers may use GitHub to share their repositories, access other developers' repositories, and save remote backups of repositories.
+
+***
+
+Sources: 
+
+1 - https://www.simplilearn.com/tutorials/git-tutorial/git-vs-github?source=sl_frs_nav_playlist_video_clicked
+
+2 - https://www.simplilearn.com/tutorials/git-tutorial
+
+</details>
+
+## GitHub Repository I Liked
+<details><summary>Awesome Data Science</summary>
+
+<br />
+
+[Repository Link](https://github.com/academic/awesome-datascience)
+
+Name: Awesome Data Science
+
+About: An open source Data Science repository where you can learn about data science and apply it to real-world challenges.
+
+Why I like it?: Since I am currently focused on the Data Science and AI fields, Awesome Data Science GitHub repository has so far taken an important role of helping me to improve my understanding of these topics. Moreover, for anyone interested in learning the fundamentals of data science and machine learning like I am, this repository can be very beneficial in many ways. It can take you from answering simple questions like "what is data science," "why do we need to utilize it," and "what are its applications" to being proficient in the fundamentals of data science.
+
+What are the features making this repository special?:
+
+1. It has a curated list of massive open online courses(MOOC), which is one of the finest methods to learn about Data Science.
+
+2. It includes a number of free lectures and courses to help you get started with Data Science.
+
+3. It includes a list of deep learning, machine learning, tensorflow, and Keras libraries that are widely used in data science programs.
+
+4. You may come across with top data science and Big Data journals, periodicals, and magazines, which is extremely useful for staying current with the field's latest advances.
+
+5. Those who prefer listening to reading will be happy to know that it includes an exclusive selection of podcasts and YouTube Channels on a variety of data science topics, including AI, Big Data, and data engineering.
+
+6. You may keep up with the latest data science trends by reading the most popular books and following the most influential blogs.
 
 </details>
