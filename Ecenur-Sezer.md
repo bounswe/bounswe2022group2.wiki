@@ -48,7 +48,6 @@
 |-----|:--------:|------:|--------:|
 |Attended to the first meeting with the team|1h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
 |Created the personal wiki page, found helpful badges for the team|2 hours|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Ecenur-Sezer)|
-|Created the home wiki page|1 hour|Documentation|[Home Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki)|
 |Researched about Git and GitHub in general|1h 15m|Research|[Git and GitHub Research](#report-about-git-research)|
 </details>
 
