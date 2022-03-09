@@ -20,3 +20,17 @@ Hi there! We are junior software developers and computer engineering students at
 - [Ecenur Sezer](https://github.com/bounswe/bounswe2022group2/wiki/Ecenur-Sezer)
 - [Muhammed Enes Sürmeli](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)
 - [Bahrican Yesil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
+
+## 👥 Meeting Notes
+1. [Meeting (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
+
+## 💬 Communication Plan
+You can see the details of our communication plan by clicking to the [this link](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
+
+## 🧐 Research
+* Git Related
+    * [Git Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)
+    * [Git Commands](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands)
+    * [Git Git History](https://github.com/bounswe/bounswe2022group2/wiki/Git-History)
+* GitHub Related
+    * [Favorite Repos](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
