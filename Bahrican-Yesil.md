@@ -53,8 +53,6 @@
 ## Weekly Work/Contribution - CMPE 352
 <details><summary>Week 1</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
-
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Attended to the first meeting with the team|1h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
@@ -64,6 +62,13 @@
 |Researched about less-used but so practical git commands and generally git usage|1 hour|Research|[Git and GitHub Research](#report-about-git-research)|
 |Researched some GitHub repositories and selected my favorites|1h 15m|Research|[Favorite GitHub Repositories](#favorite-gitHub-repositories)|
 |Researched about Git and GitHub in general|1h 15m|Research|[Git and GitHub Research](#report-about-git-research)|
+</details>
+
+<details><summary>Week 2</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Added newly created sidebar items to the home wiki page|30 mins|Documentation-Home Wiki|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/14)|
 </details>
 
 
