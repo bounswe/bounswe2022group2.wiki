@@ -31,6 +31,6 @@ You can see the details of our communication plan by clicking to the [this link]
 * Git Related
     * [Git Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)
     * [Git Commands](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands)
-    * [Git Git History](https://github.com/bounswe/bounswe2022group2/wiki/Git-History)
+    * [Git History](https://github.com/bounswe/bounswe2022group2/wiki/Git-History)
 * GitHub Related
     * [Favorite Repos](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
