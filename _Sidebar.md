@@ -1,17 +1,16 @@
-**👋 Welcome to the Wiki of Group #2**
+# 👋 Welcome to the Wiki of Group #2
 
-**[🏡 Home](https://github.com/bounswe/bounswe2022group2/wiki)**
+## [🏡 Home](https://github.com/bounswe/bounswe2022group2/wiki)
 
-**[📭 Communication Plan](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)**
+## [📭 Communication Plan](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
 
-<details><summary>💭 Templates</summary>
-
+## 💭 Templates
 
 * [Personal Information Page Template](https://github.com/bounswe/bounswe2022group2/wiki/Personal-Information-Page-Template)
 * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template)
 </details>
 
-<details><summary>🎓 Group Members</summary>
+## 🎓 Group Members
 
 * [Altay Acar](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)
 * [Egemen Atik](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)
@@ -27,22 +26,21 @@
 </details>
 
 
-<details><summary>✍️ Meeting Notes</summary>
+## ✍️ Meeting Notes
 
 * [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
-</details>
 
-<details><summary>🕵 Researches</summary>
 
-* ℹ️ About Git
+## 🕵 Researches
+
+<details><summary>ℹ️ About Git</summary>
   
   * [Git Commands](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands)
   * [Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)
   * [History](https://github.com/bounswe/bounswe2022group2/wiki/Git-History)
 
-* [👍 Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
-
 </details>
 
+<details><summary>📁 GitHub Repos</summary>
 
-
+  * [👍 Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
