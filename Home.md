@@ -28,9 +28,9 @@ Hi there! We are junior software developers and computer engineering students at
 You can see the details of our communication plan by clicking to the [this link](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
 
 ## 📋 Requirements
-* [Requirements](https://github.com/bounswe/bounswe2022group2/requirements)
-* [Questions About Requirements](https://github.com/bounswe/bounswe2022group2/questions-about-requirements)
-* [Similar Projects](https://github.com/bounswe/bounswe2022group2/similar-projects)
+* [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
+* [Questions About Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Questions-About-Requirements)
+* [Similar Projects](https://github.com/bounswe/bounswe2022group2/wiki/Similar-Projects)
 
 ## 🧐 Research
 * Git Related
