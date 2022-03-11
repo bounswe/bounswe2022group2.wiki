@@ -75,6 +75,7 @@
 |Research about nested collapsed list with markdown|30 mins|Research-Markdown|[Implemented it in the requirements page](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|
 |Created and filled the base features wiki page and linked in the home wiki page&sidebar|40 mins|Documentation-Base Features|[Base features wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Base-Features)|
 |Created the user requirements and authentication requirements issues as examples/templates for others|1h 10m|Documentation-Requirements|[User Requirements Issue](https://github.com/bounswe/bounswe2022group2/issues/16), [Authentication Requirements Issue](https://github.com/bounswe/bounswe2022group2/issues/17)|
+|Created the authentication-related user requirements and documented them under the [requirements wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|1h|Documentation-Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/17)|
 </details>
 
 
