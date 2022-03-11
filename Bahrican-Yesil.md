@@ -69,6 +69,10 @@
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Added newly created sidebar items to the home wiki page|30 mins|Documentation-Home Wiki|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/14)|
+|Documenting the weekly meeting notes - Week #2|1h 40m|Documentation-Meeting Notes|[Meeting Notes - #2 (10.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))|
+|Created the requirements page with a base structure and added it to the home wiki page and sidebar|40 mins|Documentation-Requirements|[Requirements Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|
+|Research about nested collapsed list with markdown|20 mins|Research-Markdown|[Implemented it in the requirements page](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|
+|Created and filled the base features wiki page and linked in the home wiki page&sidebar|40 mins|Documentation-Base Features|[Base features wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Base-Features)|
 </details>
 
 
