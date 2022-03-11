@@ -29,6 +29,7 @@
 ## ✍️ Meeting Notes
 
 * [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
+* [Meeting #2 (10.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))
 
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
