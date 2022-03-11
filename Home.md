@@ -26,7 +26,7 @@ Hi there! We are junior software developers and computer engineering students at
 2. [Meeting #2 (10.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))
 
 ## 💬 Communication Plan
-You can see the details of our communication plan by clicking to the [this link](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
+You can see the details of our communication plan by clicking [this link](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
 
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
