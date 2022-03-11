@@ -31,9 +31,9 @@
 * [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
 
 ## 📋 Requirements
-* [Requirements](https://github.com/bounswe/bounswe2022group2/requirements)
-* [Questions About Requirements](https://github.com/bounswe/bounswe2022group2/questions-about-requirements)
-* [Similar Projects](https://github.com/bounswe/bounswe2022group2/similar-projects)
+* [Requirements](https://github.com/bounswe/bounswe2022group2/Requirements)
+* [Questions About Requirements](https://github.com/bounswe/bounswe2022group2/Questions-About-Requirements)
+* [Similar Projects](https://github.com/bounswe/bounswe2022group2/Similar-Projects)
 
 ## 🕵 Researches
 
