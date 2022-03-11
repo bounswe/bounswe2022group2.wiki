@@ -31,6 +31,7 @@ You can see the details of our communication plan by clicking to the [this link]
 * [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
 * [Questions About Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Questions-About-Requirements)
 * [Similar Projects](https://github.com/bounswe/bounswe2022group2/wiki/Similar-Projects)
+* [Base Features](https://github.com/bounswe/bounswe2022group2/wiki/Base-Features)
 
 ## 🧐 Research
 * Git Related
