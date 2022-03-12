@@ -75,6 +75,25 @@
 
 </blockquote></details>
 
+<details><summary>1.2.2. Notifications</summary><blockquote>
+
+<br />
+
+  * 1.2.2.1 Users shall get notifications from the system.
+  * 1.2.2.2 The system shall notify users regarding incoming messages from their communication channels.
+  * 1.2.2.3 The system shall notify users when other users share notes with them.
+  * 1.2.2.4 The system shall notify learners when they achieve a milestone regarding their progress with respect to a course.
+  * 1.2.2.5 The system shall notify learners that they should give feedback about their teachers whose course they have completed recently.
+  * 1.2.2.6 The system shall notify users when other users invite them to an organized in-person meeting.
+  * 1.2.2.7 The system shall notify students when lecturers create polls to help them contribute to some decisions taken during the lecture.
+  * 1.2.2.8 The mobile app system shall notify mobile users in such a way that they are kept engaged.
+  * 1.2.2.9 Users shall be able to switch their notifications on or off.
+  * 1.2.2.10 The system shall notify users when other users follow them.
+  * 1.2.2.11 The system should notify users about other users they follow.
+     * 1.2.2.11.1 These notifications should be on the activities or accomplishments of the people they follow.
+
+</blockquote></details>
+
 </details>
 
 ## 2. Non-Functional Requirements
