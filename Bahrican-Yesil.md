@@ -64,7 +64,7 @@
 |Researched about Git and GitHub in general|1h 15m|Research|[Git and GitHub Research](#report-about-git-research)|
 </details>
 
-<details><summary>Week 2</summary>
+<details open><summary>Week 2</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
