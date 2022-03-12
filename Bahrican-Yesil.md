@@ -77,6 +77,8 @@
 |Created the user requirements and authentication requirements issues as examples/templates for others|1h 10m|Documentation-Requirements|[User Requirements Issue](https://github.com/bounswe/bounswe2022group2/issues/16), [Authentication Requirements Issue](https://github.com/bounswe/bounswe2022group2/issues/17)|
 |Created the authentication-related user requirements and documented them under the [requirements wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|1h|Documentation-Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/17)|
 |Competitor analysis of [Socrative app](https://www.socrative.com)|1h|Research-Competitor Analysis|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/27)|
+|Research on semantic search|1h|Research-Semantic Search|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25)|
+|Research on W3 Web Annotation Model|1h|Research-W3 Web Annotation Model|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
 </details>
 
 
