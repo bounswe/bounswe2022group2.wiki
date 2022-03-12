@@ -90,6 +90,6 @@ Action items are listed in the order they were discussed during the meeting.
 | 15 | Collect and document the research of semantic search on a wiki page | Ezgi Batı | 14.03.2022 Monday @ 23:59  |[#26](https://github.com/bounswe/bounswe2022group2/issues/26) |
 | 16 | Collect and document the competitor analyses on a wiki page | Muhammed Enes Sürmeli | 14.03.2022 Monday @ 23:59  |[#27](https://github.com/bounswe/bounswe2022group2/issues/27) |
 | 17 | Update the home wiki page and sidebar acc. to the feedbacks and new items (such as requirements) | Bahrican Yesil | 13.03.2022 Sunday @ 20:00  |[#14](https://github.com/bounswe/bounswe2022group2/issues/14), [#18](https://github.com/bounswe/bounswe2022group2/issues/18) |
-| 18 | Adding glossary to the requirements page | Egemen Atik, Ahmet Yiğit Özdoğan | 13.03.2022 Sunday @ 20:00  |[#24](https://github.com/bounswe/bounswe2022group2/issues/24) |
-| 19 | Reviewing the glossary page | Ecenur Sezer | 14.03.2022 Sunday @ 23:59  |[#24](https://github.com/bounswe/bounswe2022group2/issues/24) |
-| 20 | Creating an issue to check and track glossary page tasks | Egemen Atik | 11.03.2022 Friday @ 15:00  |[#24](https://github.com/bounswe/bounswe2022group2/issues/24) |
+| 18 | Add glossary to the requirements page | Egemen Atik, Ahmet Yiğit Özdoğan | 13.03.2022 Sunday @ 20:00  |[#24](https://github.com/bounswe/bounswe2022group2/issues/24) |
+| 19 | Review the glossary page | Ecenur Sezer | 14.03.2022 Sunday @ 23:59  |[#24](https://github.com/bounswe/bounswe2022group2/issues/24) |
+| 20 | Create an issue to check and track glossary page tasks | Egemen Atik | 11.03.2022 Friday @ 15:00  |[#24](https://github.com/bounswe/bounswe2022group2/issues/24) |
