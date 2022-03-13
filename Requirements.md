@@ -26,11 +26,14 @@
 * **Embedded:** _(of text, images, sound, or code) placed in a computer file, HTML document, software program, or electronic device._
 * **Encode:** _To convert (a message, information, etc.) into code._
 * **Encrypt:** _To encipher or encode._
+* **Ethical:** _Pertaining to or dealing with morals or the principles of morality; pertaining to right and wrong in conduct._
 * **Evaluation:** _An act or instance of evaluating or appraising._
 * **Expertise:** _Expert skill or knowledge; expertness; know-how._
 * **Feedback:** _Evaluative information derived from such a reaction or response._
 * **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
+* **Flow:** _To proceed continuously and smoothly._
 * **Follow:** _To indicate interest in and establish a connection with (a social media account) so as to keep up with the online content it publishes, as posts, images, or videos._
+* **Guest:** _A user who receives the hospitality of a website, app, etc._
 ***
 
 # Requirements
