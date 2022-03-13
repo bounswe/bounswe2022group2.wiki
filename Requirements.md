@@ -196,3 +196,14 @@
 </details>
 
 ## 2. Non-Functional Requirements
+
+### 2.1. 🔓 Accessibility and Availability
+* 2.1.1. System should have both a Web interface and a native Android application. These two interfaces must provide same features but different interactions.
+     * 2.1.1.1. Mobile App should be designed to keep mobile users engaged.
+* 2.1.2. System should support [UTF-8](https://developer.mozilla.org/en-US/docs/Glossary/UTF-8) character encoding.
+
+### 2.2. 🔏 Privacy
+* 2.2.1. Ethical concerns must be considered, so system must follow the rules defined by [GDPR](https://tr.wikipedia.org/wiki/Genel_Veri_Koruma_Y%C3%B6netmeli%C4%9Fi)/[KVKK](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_Verileri_Koruma_Kurumu).
+     * A well-defined explanation about how users data will be used must be given to users.
+     * Users must agree to the Privacy Policy and User Agreement.
+     * If any change happens in the policy, users must be notified about it. 
