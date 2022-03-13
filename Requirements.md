@@ -248,3 +248,12 @@
 * 2.4.3 The system shall backup all critical data every month.
 </details>
 
+<details><summary>2.5. 🧩 Usability </summary><blockquote>
+
+ 
+* 2.5.1 The system should provide a user-friendly interface. It should contain a basic site map and should not contain a confusing linking system.
+* 2.5.2 The system should place more important things like headers or logos in the top left corner. The logo serves as a landmark that orients users when they first land on a page and helps them identify the website they are visiting.
+* 2.5.3 The system should provide a direct feedback mechanism. The moment people interact with the system, we should offer an indication of the success or failure of their actions. 
+* 2.5.4 The system should have a well-chosen typeface that should be readable and clean without diverting too much attention from the rest of the design.
+</details>
+
