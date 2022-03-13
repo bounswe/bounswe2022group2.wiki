@@ -231,3 +231,20 @@
      * 2.2.1.2 Users must agree to the Privacy Policy and User Agreement.
      * 2.2.1.3 If any change happens in the policy, users must be notified about it. 
 </details>
+
+<details><summary>2.3.  🛡️ Security</summary><blockquote>
+
+ 
+* 2.3.1 All sensitive data shall be encrypted before storing.
+* 2.3.2 HTTPS protocol is required in order to access web application.
+* 2.3.3 The system shall block the account if any security issue is observed. 
+</details>
+
+<details><summary>2.4.  🔧 Performance and Reliability</summary><blockquote>
+
+ 
+* 2.4.1 The system should be able to handle at least 10.000 users and 500 user actions simultaneously. 
+* 2.4.2 The system should have a response time of at most 2.0 seconds excluding network based delay.
+* 2.4.3 The system shall backup all critical data every month.
+</details>
+
