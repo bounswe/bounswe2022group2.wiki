@@ -193,7 +193,19 @@
      * 1.2.2.11.1 These notifications should be on the activities or accomplishments of the people they follow.
 
 </blockquote></details>
+<details><summary>1.2.3. Searching and Browsing </summary><blockquote>
 
+<br />
+
+  * 1.2.3.1 The system shall implement semantic searching.
+  * 1.2.3.2 The system shall allow users to search for other users.
+     * 1.2.3.2.1 The system shall allow searching for users by their username.
+     * 1.2.3.2.2 The system should suggest users based on full name when search query gives no result for usernames.
+  * 1.2.3.3 The system shall allow users to search for courses.
+  * 1.2.3.4 The system shall offer filters for search results.
+     * 1.2.3.4.1 The system shall allow users to filter search results as only users, only educator users or only courses.
+
+</blockquote></details>
 </details>
 
 ## 2. Non-Functional Requirements
