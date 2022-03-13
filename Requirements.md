@@ -20,7 +20,17 @@
 * **Completion:** _The state of being completed._
 * **Confirmation:** _The act of making valid or binding by some formal or legal act; sanction; ratify._
 * **Course:** _A prescribed number of instruction periods or classes in a particular field of study._
-
+* **Delay:** _A period of time by which something is late or postponed._
+* **Editor:** _ A program used for writing and revising code, data, or text._
+* **Educator:** _A person or thing that educates, especially a teacher, principal, or other person involved in planning or directing education._
+* **Embedded:** _(of text, images, sound, or code) placed in a computer file, HTML document, software program, or electronic device._
+* **Encrypt:** _To encipher or encode._
+* **Encode:** _To convert (a message, information, etc.) into code._
+* **Evaluation:** _An act or instance of evaluating or appraising._
+* **Expertise:** _Skill or knowledge; expertness; know-how._
+* **Feedback:** _Evaluative information derived from such a reaction or response._
+* **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
+* **Follow:** _To indicate interest in and establish a connection with (a social media account) so as to keep up with the online content it publishes, as posts, images, or videos._
 ***
 
 # Requirements
