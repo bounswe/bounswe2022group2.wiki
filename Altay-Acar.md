@@ -45,10 +45,12 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 * <a href="mailto:altayxacar@gmail.com" target="_blank" rel="nofollow"><img alt="My Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 * <a href="https://www.instagram.com/altayacar_/" target="_blank" rel="nofollow"><img alt="My Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
+
+***
+
+
 ## Contributions
 <details><summary>Week 1</summary>
-
-<!---Note the **double enter** or else Markdown won't work--->
 
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
@@ -57,10 +59,22 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Created my personal wiki page|45m|Documentation|[My Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)|
 |Researched GitHub repositories and selected my favorites|2h|Research|[Favorite GitHub Repositories](#my-favorite-GitHub-repositories)|
 |Researched about Git and its functionalities|1h|Research|Link unavailable|
-
-You can give more information here!
-
 </details>
+
+<details open><summary>Week 2</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #2|2h|Meeting|[Meeting Notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))|
+|Identified the profile page related user requirements and documented them under the [requirements wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|2h 30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/19)|
+|Research on W3 Web Annotation Model|2h|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
+|Research on competitor application [Genius](https://genius.com)|1h 30m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/27)|
+|Research on semantic search|1h 15m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25)|
+</details>
+
+
+***
+
 
 ## My Favorite GitHub Repositories
 
