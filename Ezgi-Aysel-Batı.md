@@ -53,3 +53,17 @@ _Note:_ It was nice to meet everyone this week, hopefully we'll make a good team
 
 </details>
 
+<details open><summary>Week 2</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+
+|Task|Duration|Type|
+|-----|:--------:|:------:|
+|Attended weekly meeting #2 |2 hours | Communication - Team Meeting |
+|Research about system requirements & review of lecture notes, finding examples of SRS | 1 hr | Research and Learning |
+|Planning system requirements about searching and browsing | 1 hrs | Documentation, Project Planning |
+|Going through project details to validate requirements match requested specifications|30 min|Project Planning|  
+|Creating and managing issues: [#31](https://github.com/bounswe/bounswe2022group2/issues/31), [#22](https://github.com/bounswe/bounswe2022group2/issues/22), [#25](https://github.com/bounswe/bounswe2022group2/issues/25) and [#26](https://github.com/bounswe/bounswe2022group2/issues/26) | 1 hr | Documentation - Github Management|
+
+
+</details>
