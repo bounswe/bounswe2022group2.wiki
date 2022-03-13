@@ -166,6 +166,103 @@
 
 </blockquote></details>
 
+<details><summary> 1.1.3 User Interaction</summary><blockquote>
+
+<details><summary>1.1.3.1. User-User Interaction</summary>
+
+* Users shall see each others profiles. 
+
+* Users shall be able to track each other.
+
+* Users shall see information regarding people they track such as tracked persons profile, achievements, and activities.
+
+* Users shall share notes with each other.
+
+* Users shall be able to organize meetings by specifying 3 fields: 
+
+1. duration
+2. place
+3. date
+
+</details>
+
+<details><summary> 1.1.3.2. User-Lecture Interaction</summary>
+
+<details><summary> 1.1.3.2.1. Creating Lectures</summary>
+
+* Lecturer shall state the lectures topic in a specified field for browsing and searching purposes.
+
+* Lecturers shall create “sections” under lectures.
+
+* Sections shall deliver lecture material in text, visuals, and embedded videos.
+
+* Lecturers shall be able to edit material in sections in an online, in-platform editor.
+
+* Lecturer should be able to group sections under “chapters”.
+
+</details>
+
+<details><summary>1.1.3.2.2. Editing Lectures</summary>
+
+* Lecturer shall be able to edit lectures by adding new sections or/and chapters.
+
+* Lecturer shall be able to edit existing sections.
+
+* Lecturer should be able to set his/her lecture as private or public.
+
+* Lecturer should be able to set his/her sections as private or public.
+
+</details>
+
+<details><summary> 1.1.3.2.3. Taking Lectures</summary>
+
+* User shall see the content within sections as lecturer intended.
+
+* Users shall navigate between sections.
+
+* Users shall see which sections they completed clearly.
+
+* Users shall be notified type of the poll they are taking beforehand.
+
+* Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
+
+* Users shall be able to rate lectures. 
+
+* Lectures shall include a communication channel where user can interact with other users and the lecturer. This channel is to be defined.
+
+</details>
+
+<details><summary> 1.1.3.2.4. Taking Notes</summary>
+
+* Users shall create notes.
+
+* Notes shall link to each other.
+
+* Users shall annotate lecture content by matching them to notes.
+
+</details>
+
+</details>
+
+<details><summary> 1.1.3.3 Browsing</summary>
+
+* Users shall browse lectures specifically recommended to themselves.
+
+* Users shall search and sort lectures according to lecture’s: 
+
+1. Lecturer
+2. Subjects
+3. Name
+4. Rating
+
+* Users shall search for each other using usernames.
+
+* Users should search for each other using full names.
+
+</details>
+
+</blockquote></details>
+
 ### 1.2. 💻 System Requirements
 
 <details><summary>1.2.1. Recommendations </summary><blockquote>
