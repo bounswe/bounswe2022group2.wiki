@@ -204,7 +204,11 @@
   * 1.2.3.3 The system shall allow users to search for courses.
   * 1.2.3.4 The system shall offer filters for search results.
      * 1.2.3.4.1 The system shall allow users to filter search results as only users, only educator users or only courses.
-
+  * 1.2.3.5 The system shall allow users to browse for recommended courses.
+  * 1.2.3.6 The system shall allow users to browse for courses offered by an educator on the educator's profile page.
+  * 1.2.3.7 The system shall allow users to browse their notes.
+  * 1.2.3.8 The system shall allow users to browse for notes filtered by their tags.
+  * 1.2.3.9 The system shall allow users to browse the activities and achievements of users they follow on the user's profile page.
 </blockquote></details>
 </details>
 
