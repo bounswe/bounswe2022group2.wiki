@@ -12,14 +12,14 @@
 
 <details><summary>1.1.1.1. Signup</summary>
 
-* Guests shall enter their full name, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
+* Guests shall enter their full name, username, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
 * Guests shall check the checkbox which indicates the agreement text of the privacy policy and terms&conditions to be able to signup. It is a required action.
 
 </details>
 
 <details><summary>1.1.1.2. Login</summary>
 
-* Users shall provide their email addresses and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
+* Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
 
 </details>
 
@@ -31,15 +31,15 @@
 
 <details><summary>1.1.1.4. Email Verification</summary>
 
-* A verification code with 2 minutes expiry time will be sent to the email addresses that users used while signing up.
+* A verification code with 2 minutes expiry time will be sent to the email addresses which users signed up with.
 * Users shall enter those received verification codes to complete the process and verify themselves.
 </details>
 
 <details><summary>1.1.1.5. Forgot Password</summary>
 
 * Users may forgot their passwords. Because of this reason, they can also use the registered email address to login after an additional verification step.
-* After the users wrote their email addresses in the forgot passwords screen, verification codes will be sent to those email addresses.
-* Users shall provide the code they received to successfully login.
+* After the users wrote their email addresses in the forgot password screen, a verification code will be sent to those email addresses.
+* Users shall provide the code they received to successfully login in this case.
 </details>
 
 
