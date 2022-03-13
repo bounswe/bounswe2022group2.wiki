@@ -1,5 +1,5 @@
 # Glossary
-* **Achievement** _A title or icon associated with a user profile or account that indicates the person's skill or rank in an online community._
+* **Achievement:** _A title or icon associated with a user profile or account that indicates the person's skill or rank in an online community._
 * **Activity:** _A use of energy or force; an active movement or operation._
 * **Agreement:** _The act of agreeing or of coming to a mutual arrangement._
 * **Alphabetical:** _In the order of the letters of the alphabet._
