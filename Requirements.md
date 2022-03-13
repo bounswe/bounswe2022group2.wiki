@@ -257,3 +257,9 @@
 * 2.5.4 The system should have a well-chosen typeface that should be readable and clean without diverting too much attention from the rest of the design.
 </details>
 
+<details><summary>2.6. 🌋 Disaster Recovery </summary><blockquote>
+
+ 
+* 2.6.1 The system should get backups and send them off-site at regular intervals for the possibility of disasters.
+* 2.6.2 When the disaster occurs, the backup protocol should be activated; the last taken backup will be uploaded and the site will be updated in a short time.
+</details>
