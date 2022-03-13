@@ -7,6 +7,12 @@
 * **Anonymize:** _To block or eliminate identifying information from test results, data, authorship, etc._
 * **Authentication:** _The act or process of establishing identity and verifying permission to access an electronic device or computer network._
 * **Avatar:** _A static or moving image or other graphic representation that acts as a proxy for a person or is associated with a specific digital account or identity._
+* **Backup:** _An overflow or accumulation due to stoppage, malfunctioning, etc._
+* **Badge:** _A special or distinctive mark, token, or device worn as a sign of allegiance, membership, authority, achievement, etc._
+* **Bar Chart:** _A useful and ubiquitous data visualization tool that graphs data using rectangular bars._
+* **Bio:** _A snapshot that represents the most important information someone should know about a person._ 
+* **Course:** _A prescribed number of instruction periods or classes in a particular field of study._
+
 ***
 
 # Requirements
