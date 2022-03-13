@@ -34,6 +34,19 @@
 * **Flow:** _To proceed continuously and smoothly._
 * **Follow:** _To indicate interest in and establish a connection with (a social media account) so as to keep up with the online content it publishes, as posts, images, or videos._
 * **Guest:** _A user who receives the hospitality of a website, app, etc._
+* **Highlight:** _To emphasize or make prominent._
+* **Inactivity:** _The state of being inactive; idleness._
+* **Incomplete:** _A temporary grade indicating that a student has not fulfilled one or more of the essential requirements for a course._
+* **In-person:** _With the personal presence or action of the individual specified.
+* **Interaction:** _Communication or direct involvement with someone or something._
+* **Interface:** _A device or program enabling a user to communicate with a computer._
+* **Kick out:** _Informal to eject or dismiss._
+* **Knowledge base:** _A store of information or data that is available to draw on._
+* **Landmark:** _A prominent or conspicuous object on land that serves as a guide, especially to ships at sea or to travelers on a road; a distinguishing landscape feature marking a site or location_
+* **Lecture:** _A speech read or delivered before an audience or class, especially for instruction or to set forth some subject_
+* **Link:** _An object, as text or graphics, linked through hypertext to a document, another object, etc._
+* **Log out:** _Go through the procedures to conclude use of a computer, database, or system._
+* **Milestone:** _A significant event or stage in the life, progress, development, or the like of a person, nation, etc._
 ***
 
 # Requirements
