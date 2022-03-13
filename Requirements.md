@@ -168,12 +168,13 @@
 
 ### 1.2. 💻 System Requirements
 
-<details><summary>1.2.1. Example</summary><blockquote>
+<details><summary>1.2.1. Recommendations </summary><blockquote>
 
-<details><summary>1.2.1.1. Example</summary>
+* 1.2.1.1. Users will get various courses as recommendations.
+* 1.2.1.2. These recommendations will be based on users' preferences about the topics of courses. Courses that have similar topics will be chosen to recommend.
+* 1.2.1.3. The recommendations will be displayed on the courses' page.
 
 </blockquote></details>
-
 <details><summary>1.2.2. Notifications</summary><blockquote>
 
 <br />
