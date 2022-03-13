@@ -20,17 +20,7 @@
 * **Completion:** _The state of being completed._
 * **Confirmation:** _The act of making valid or binding by some formal or legal act; sanction; ratify._
 * **Course:** _A prescribed number of instruction periods or classes in a particular field of study._
-* **Delay:** _A period of time by which something is late or postponed._
-* **Editor:** _ A program used for writing and revising code, data, or text._
-* **Educator:** _A person or thing that educates, especially a teacher, principal, or other person involved in planning or directing education._
-* **Embedded:** _(of text, images, sound, or code) placed in a computer file, HTML document, software program, or electronic device._
-* **Encrypt:** _To encipher or encode._
-* **Encode:** _To convert (a message, information, etc.) into code._
-* **Evaluation:** _An act or instance of evaluating or appraising._
-* **Expertise:** _Skill or knowledge; expertness; know-how._
-* **Feedback:** _Evaluative information derived from such a reaction or response._
-* **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
-* **Follow:** _To indicate interest in and establish a connection with (a social media account) so as to keep up with the online content it publishes, as posts, images, or videos._
+
 ***
 
 # Requirements
@@ -308,7 +298,7 @@
 * 1.2.1.3. The recommendations will be displayed on the courses' page.
 
 </blockquote></details>
-<details><summary>1.2.2. Notifications</summary><blockquote>
+<details><summary>1.2.2. 🔔 Notifications</summary><blockquote>
 
 <br />
 
@@ -320,6 +310,7 @@
   * 1.2.2.6 The system shall notify users when other users invite them to an organized in-person meeting.
   * 1.2.2.7 The system shall notify students when lecturers create polls to help them contribute to some decisions taken during the lecture.
   * 1.2.2.8 The mobile app system shall notify mobile users in such a way that they are kept engaged.
+     * 1.2.2.8.1 The system shall send a notification to the users who didn't open the app for at least 1 day.
   * 1.2.2.9 Users shall be able to switch their notifications on or off.
   * 1.2.2.10 The system shall notify users when other users follow them.
   * 1.2.2.11 The system should notify users about other users they follow.
