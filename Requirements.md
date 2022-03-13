@@ -197,7 +197,7 @@
 
 ## 2. Non-Functional Requirements
 
-<details><summary>2.1. 🔓 Accessibility and Availability</summary><blockquote>
+<details><summary>2.1. 🔓 Availability and Accessibility</summary><blockquote>
 
 
 * 2.1.1. System should have both a Web interface and a native Android application. These two interfaces must provide same features but different interactions.
