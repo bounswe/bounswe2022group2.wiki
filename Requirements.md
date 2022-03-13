@@ -1,5 +1,12 @@
 # Glossary
-
+* **Achievement** _A title or icon associated with a user profile or account that indicates the person's skill or rank in an online community._
+* **Activity:** _A use of energy or force; an active movement or operation._
+* **Agreement:** _The act of agreeing or of coming to a mutual arrangement._
+* **Alphabetical:** _In the order of the letters of the alphabet._
+* **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
+* **Anonymize:** _To block or eliminate identifying information from test results, data, authorship, etc._
+* **Authentication:** _The act or process of establishing identity and verifying permission to access an electronic device or computer network._
+* **Avatar:** _A static or moving image or other graphic representation that acts as a proxy for a person or is associated with a specific digital account or identity._
 ***
 
 # Requirements
