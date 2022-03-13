@@ -204,6 +204,6 @@
 
 ### 2.2. 🔏 Privacy
 * 2.2.1. Ethical concerns must be considered, so system must follow the rules defined by [GDPR](https://tr.wikipedia.org/wiki/Genel_Veri_Koruma_Y%C3%B6netmeli%C4%9Fi)/[KVKK](https://tr.wikipedia.org/wiki/Ki%C5%9Fisel_Verileri_Koruma_Kurumu).
-     * A well-defined explanation about how users data will be used must be given to users.
-     * Users must agree to the Privacy Policy and User Agreement.
-     * If any change happens in the policy, users must be notified about it. 
+     * 2.2.1.1 A well-defined explanation about how users data will be used must be given to users.
+     * 2.2.1.2 Users must agree to the Privacy Policy and User Agreement.
+     * 2.2.1.3 If any change happens in the policy, users must be notified about it. 
