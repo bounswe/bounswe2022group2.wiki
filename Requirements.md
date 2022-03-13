@@ -310,7 +310,7 @@
   * 1.2.2.6 The system shall notify users when other users invite them to an organized in-person meeting.
   * 1.2.2.7 The system shall notify students when lecturers create polls to help them contribute to some decisions taken during the lecture.
   * 1.2.2.8 The mobile app system shall notify mobile users in such a way that they are kept engaged.
-     * 1.2.2.8.1 The system shall send a notification to the users who didn't open the app for at least 1 day.
+     * 1.2.2.8.1 The system shall send a notification to the users who do not open the app for at least 1 day.
   * 1.2.2.9 Users shall be able to switch their notifications on or off.
   * 1.2.2.10 The system shall notify users when other users follow them.
   * 1.2.2.11 The system should notify users about other users they follow.
