@@ -20,7 +20,7 @@
 * **Completion:** _The state of being completed._
 * **Confirmation:** _The act of making valid or binding by some formal or legal act; sanction; ratify._
 * **Course:** _A prescribed number of instruction periods or classes in a particular field of study._
-
+* **Delay:** _A period of time by which something is late or postponed._
 ***
 
 # Requirements
