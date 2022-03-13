@@ -76,7 +76,7 @@
 
 <details><summary>1.1.2. Profile Page</summary><blockquote>
 
-<details><summary>1.1.2.1. Student Profile Page</summary>
+<details><summary>1.1.2.1. Student Profile Page</summary><blockquote>
 
 * Student users shall have a profile page.
 * Student users shall be able to edit their profile page.
@@ -86,8 +86,6 @@
 * Student users shall be able to change their avatars.
 * Student users shall have a bio in their profile pages.
 * Student users shall be able to edit their bio in their profile pages.
-
-</details>
 
 <details><summary>1.1.2.1.1. Interests and Knowledge</summary>
 
@@ -121,7 +119,9 @@
 
 </details>
 
-<details><summary>1.1.2.2. Educator Profile Page</summary>
+</blockquote></details>
+
+<details><summary>1.1.2.2. Educator Profile Page</summary><blockquote>
 
 * Educator users shall have a profile page.
 * Educator users shall be able to edit their profile page.
@@ -132,7 +132,6 @@
 * Educator users shall have a bio in their profile pages.
 * Educator users shall be able to edit their bio in their profile pages.
 
-</details>
 
 <details><summary>1.1.2.2.1. Interests and Knowledge</summary>
 
@@ -167,9 +166,15 @@
 
 </details>
 
+</blockquote></details>
+
 <details><summary>1.1.2.3. Guest Users</summary>
 
 * A guest user shall not have a profile page.
+
+</details>
+
+</details>
 
 </blockquote></details>
 
