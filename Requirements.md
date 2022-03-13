@@ -11,6 +11,14 @@
 * **Badge:** _A special or distinctive mark, token, or device worn as a sign of allegiance, membership, authority, achievement, etc._
 * **Bar Chart:** _A useful and ubiquitous data visualization tool that graphs data using rectangular bars._
 * **Bio:** _A snapshot that represents the most important information someone should know about a person._ 
+* **Certification:** _The state of being certified._
+* **Certified:** _Having or proved by a certificate._
+* **Channel:** _A frequency band of sufficient width for one- or two-way communication from or to a transmitter used for television, radio, CB radio, telephone, or telegraph communication._
+* **Chapter:** _An important portion or division of anything._
+* **Comment:** _A user response to published content on the internet, written in a designated “Comments” section, often below the published content._
+* **Complete:** _To bring to an end; finish._
+* **Completion:** _The state of being completed._
+* **Confirmation:** _The act of making valid or binding by some formal or legal act; sanction; ratify._
 * **Course:** _A prescribed number of instruction periods or classes in a particular field of study._
 
 ***
