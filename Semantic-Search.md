@@ -17,3 +17,34 @@ How does Google accomplish this? It uses machine learning. As I just said, Googl
 > Research by: Bahrican (linklenecek) 
 
 ***
+## WHY IS IT USEFUL?  
+> Sources:  
+> 1-
+> 2- 
+> Research by: 
+***
+
+## HOW DID SEMANTIC SEARCH CHANGE SEO?  
+> Sources:  
+> 1-
+> 2- 
+> Research by: 
+***
+
+## WHAT SHOULD WE PRIORITIZE FOR SEO?  
+> Sources:  
+> 1-
+> 2- 
+> Research by: 
+***
+## AN EXAMPLE-SEMANTIC TAGS OF HTML
+> Sources:  
+> 1-
+> 2- 
+> Research by: 
+***
+## IMPLEMENTING SEMANTIC SEARCH
+> Sources:  
+> 1-
+> 2- 
+> Research by: 
