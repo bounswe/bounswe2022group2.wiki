@@ -107,10 +107,10 @@
 
 <details><summary>1.1.1.5. Forgot Password</summary>
 
-* User writes his/her email to receive a verification code
-* The user writes the verification code s/he received on a new page
-* If the verification code is matched with the sent one, the user is directed to a new page to reset the old password
-* S/he enters the new password and the old password is replaced with the new one.
+* Users shall write their email addresses to receive a verification code if they forgot their passwords
+* Users shall write the verification code they received on a new page
+* If the verification code is matched with the sent one, the users will be directed to a new page to reset the old password
+* They shall enter a new password and the old password is replaced with the new one.
 </details>
 
 
