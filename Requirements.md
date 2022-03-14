@@ -101,15 +101,16 @@
 
 <details><summary>1.1.1.4. Email Verification</summary>
 
-* A verification code with 2 minutes expiry time will be sent to the email addresses which users signed up with.
+* A verification code with 2 minutes expiry time will be sent to the email addresses with which users signed up with.
 * Users shall enter those received verification codes to complete the process and verify themselves.
 </details>
 
 <details><summary>1.1.1.5. Forgot Password</summary>
 
-* Users may forgot their passwords. Because of this reason, they can also use the registered email address to login after an additional verification step.
-* After the users wrote their email addresses in the forgot password screen, a verification code will be sent to those email addresses.
-* Users shall provide the code they received to successfully login in this case.
+* User writes his/her email to receive a verification code
+* The user writes the verification code s/he received on a new page
+* If the verification code is matched with the sent one, the user is directed to a new page to reset the old password
+* S/he enters the new password and the old password is replaced with the new one.
 </details>
 
 
