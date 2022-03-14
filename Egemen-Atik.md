@@ -48,6 +48,21 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 
 </details>
 
+<details><summary>Week 2</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the meeting for Week #2|2 hours|Meeting|[Meeting#2 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))|
+|Determined the Availability and Accessibility and Privacy related non-functional requirements|1 hour|Documentation-Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/30)|
+|Added an additional "What should our members do?" section to README file|30m|Documentation|[Corresponding Issue Comment](https://github.com/bounswe/bounswe2022group2/issues/4#issuecomment-1064894839)|
+|Competitor Analysis for the [Kunduz App](https://kunduz.com/tr_tr/)|1h 30m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/27)|
+|Research on semantic search|1 hour|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25) 
+|Research on W3 Web Annotation Model|1 hour|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
+|Added words starting with A through M to the Glossary|2 hours|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/35)|
+
+</details>
+
+
 ## Favorite GitHub Repositories
 
 <details><summary>Best websites a programmer should visit</summary>
