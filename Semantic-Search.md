@@ -135,10 +135,10 @@ In order to reach this goal, a semantic coding using semantic HTML is the main t
 > 1- https://www.searchenginewatch.com/2019/12/16/the-beginners-guide-to-semantic-search/  
 > 2- https://www.w3schools.com/html/html5_semantic_elements.asp  
 > Research by: [Altay Acar](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)
-***
+***  
+## How Long Has Semantic Search Been Around?
 The word "semantic" refers to the meaning or essence of something. Applied to search, "semantics" essentially relates to the study of words and their logic. Semantic search seeks to improve search accuracy by understanding a searcher’s intent through contextual meaning. Through concept matching, synonyms, and natural language algorithms, semantic search provides more interactive search results through transforming structured and unstructured data into an intuitive and responsive database. Semantic search brings about an enhanced understanding of searcher intent, the ability to extract answers, and delivers more personalized results. Google’s Knowledge Graph is a paradigm of proficiency in semantic search.
 
-How Long Has Semantic Search Been Around?
 The theory of semantic search goes as far back as 2003, and a paper written by R. Guha et al., of IBM, Stanford, and W3C.It took a while to get from theory to practice, but ten years later (2013), we saw the first major breakthrough in semantic search for the common man.
 It was called the Hummingbird update.
 > Resources:  
@@ -146,6 +146,33 @@ It was called the Hummingbird update.
 > https://www.crazyegg.com/blog/everything-about-semantic-search/  
 > Research By: [Onur Kömürcü](https://github.com/bounswe/bounswe2022group2/wiki/Onur-K%C3%B6m%C3%BCrc%C3%BC)
 
+***
+If we look at semantic search as a whole, the following variables influence how it works:  
+1 - The search intent of a user.  
+The word "search intent" relates to the rationale for your inquiry (or, to put it another way, why you Google something). Most of the time, you want to purchase, locate, or learn something.  
+For example, because the intent is rather broad, if I search for "content marketing," Google returns results that revolve around the definition of content marketing:  
+* What is content marketing?  
+* What is the role of content marketing?  
+* What is the content marketing and how does it work?  
+However, if we instead search "How do I get started with content marketing", Google does not provide definitions of content marketing, because the intent is different:  
+* Is content marketing easy?  
+* What are the best ways to do content marketing?  
+The important takeaway for all content marketers and SEOs is that while choosing keywords and developing content, you need to think about search intent a lot. Even if your content ranks well, if it doesn't fit the user's search intent, the user will abandon the page, which is bad for conversions.  
+
+2 - All search keywords' semantic meaning.  
+Semantics, or the study of the meaning of words and phrases in certain situations and the relationships between them, inspired the term "semantic search." Semantics relates to the relationship between a search query, related words, and the content on website pages when it comes to search.
+All of those factors combined help search engines understand what the search queries mean beyond a literal translation, so it can display results that are related to the context.  
+For example, if you search for "wedding dresses", the words related to that might include "wedding", "cake", "bride", and "dream". When the search is for "dresses", the related words might be "beautiful", "knee-length", and so on.  
+
+3- Featured snippets.  
+Featured snippets are based on providing the most direct and helpful answer to the searcher.  
+4- Rich results.  
+These affect semantic search as well through content such as images, and you'll see how in the example in the next section.  
+5 - Voice search.  
+Voice search queries are usually very direct, include natural language, longer phrases, and question words that lends to how search engines process results.    
+> Sources: https://blog.hubspot.com/marketing/semantic-search  
+> https://www.bloomreach.com/en/blog/2019/semantic-search-explained-in-5-minutes  
+> Research By: [Ecenur Sezer](https://github.com/bounswe/bounswe2022group2/wiki/Ecenur-Sezer)
 ***
 ## IMPLEMENTING SEMANTIC SEARCH
 Semantic search is an alternative to the lexical search where we try to improve
