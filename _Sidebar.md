@@ -39,6 +39,8 @@
 
 ## 🕵 Researches
 
+* [Semantic Search](https://github.com/bounswe/bounswe2022group2/wiki/Semantic-Search)
+
 <details><summary>ℹ️ About Git</summary>
   
   * [Git Commands](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands)
@@ -50,3 +52,6 @@
 <details><summary>📁 GitHub Repos</summary>
 
   * [👍 Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
+
+</details>
+
