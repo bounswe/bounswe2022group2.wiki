@@ -37,7 +37,7 @@
 * **Highlight:** _To emphasize or make prominent._
 * **Inactivity:** _The state of being inactive; idleness._
 * **Incomplete:** _A temporary grade indicating that a student has not fulfilled one or more of the essential requirements for a course._
-* **In-person:** _With the personal presence or action of the individual specified.
+* **In-person:** _With the personal presence or action of the individual specified._
 * **Interaction:** _Communication or direct involvement with someone or something._
 * **Interface:** _A device or program enabling a user to communicate with a computer._
 * **Kick out:** _Informal to eject or dismiss._
@@ -47,6 +47,29 @@
 * **Link:** _An object, as text or graphics, linked through hypertext to a document, another object, etc._
 * **Log out:** _Go through the procedures to conclude use of a computer, database, or system._
 * **Milestone:** _A significant event or stage in the life, progress, development, or the like of a person, nation, etc._
+* **Native Application** _An executable program coded in the machine language of the hardware platform it is running in._
+* **Note** _A brief comment or explanation._
+* **Notification** _a written or printed matter that gives notice._
+* **Password** _A sequence of characters required for access to a computer system._
+* **Poll** _The casting or recording of the votes of a body of people._
+* **Privacy** _The quality or state of being apart from company or observation_
+* **Private** _Restricted to the use of a particular person or group_
+* **Profile Page** _A general view of the online identity with the accumulated experiences throughout the application_
+* **Protocol** _A set of conventions governing the treatment and the formatting of data in an electronic communications system_
+* **Public** _Exposed to general view_
+* **Quiz** _A short test either written or oral_
+* **Score** _An account or reckoning originally kept by making marks on a tally_
+* **Section** _A distinct part or portion of something_
+* **Security** _Various ways of protecting computer's internet account and files from intrusion by an outside party_
+* **Semantic Search** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results_
+* **Sign in** _To make a record of arrival by signing a register_
+* **Sign up** _To sign one's name to a contract in order to obtain, do, or join something_
+* **Tag** _Something used for identification or location_
+* **Teacher** _Person who educates other people about a subject which s/he is proficient at_
+* **Typeface** _Design of the lettering that can include variation in size, weight, slope, width etc._
+* **User** _A person utilizing the application_
+* **User Interface** _Application's section where it acts on (shows, creates, updates or deletes) to the data in response to the user's actions._
+
 ***
 
 # Requirements
