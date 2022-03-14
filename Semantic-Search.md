@@ -37,11 +37,30 @@ How does Google accomplish this? It uses machine learning. As I just said, Googl
 > 2- 
 > Research by: 
 ***
-## AN EXAMPLE-SEMANTIC TAGS OF HTML
+## AN EXAMPLE-SEMANTIC TAGS OF HTML  
+To deliver the most accurate search results, semantic search considers the intent, query context, and word connections.
+
+In order to reach this goal, a semantic coding using semantic HTML is the main tool for the coders. The key subjects of a paper would be mapped out using H1-H6 subheadings. Other HTML tags would provide more contextual information, in other words a semantic result. These tags assist all types of computers in better comprehending and communicating information found on a web page. Using semantic tags increases the HTML code’s readability and accessibility. Here are some semantic tags of HTML listed below:
+
+ |Semantic Tag| Use |
+ |:---------:|-----------------------------------------------|
+| \<article> | - Defines independent, self-contained content |
+ |\<aside>    | - Defines content aside from the page content |
+ | \<details> | - Defines additional details that the user can view or hide |
+ | \<figcaption> | - Defines a caption for a <figure> element |
+ |\<figure> |- Specifies self-contained content, like illustrations, diagrams, photos, code listings, etc. |
+ |\<footer>|- Specifies self-contained content, like illustrations, diagrams, photos, code listings, etc.|
+|\<header>|- Specifies a header for a document or section|
+|\<main>|- Specifies the main content of a document|
+|\<mark>|- Defines marked/highlighted text|
+|\<nav>|- Defines navigation links|
+|\<section> |- Defines a section in a document|
+|\<summary> |- Defines a visible heading for a \<details> element|
+|\<time> |- Defines a date/time|
 > Sources:  
-> 1-
-> 2- 
-> Research by: 
+> 1- https://www.searchenginewatch.com/2019/12/16/the-beginners-guide-to-semantic-search/  
+> 2- https://www.w3schools.com/html/html5_semantic_elements.asp
+> Research by: Altay
 ***
 ## IMPLEMENTING SEMANTIC SEARCH
 > Sources:  
