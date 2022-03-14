@@ -82,8 +82,34 @@ Developers and SEO specialists now have access to technologies that employ seman
 ***
 
 ## HOW DOES IT WORK?  
+Intent is based on a mix of factors, such as location or the user's past history.
 
+Along with creating links between the words in the query, this personalizes the search to make the experience relevant to your user.
 
+Us humans rely on context in the real world, while speaking and interacting. If I were to ask you, “Do you like this article?", and then I got a little insecure and pressed again with “Oh yeah? What do you like about it?” You would know that “it” is referring to the article.
+
+The impact of context in our daily conversations is endless because it's not only linked to what has been previously said or what followed.
+
+In fact, setting and time in which the conversation takes place, the people's background knowledge, the level of relationship they have established, all play a role in conversations.
+
+These are the types of contextual attributes that semantic search is emulating.
+
+That's the reason why when you type in "restaurants" on your search engine, it gives you a list of restaurants nearby. 
+
+In a way, this is to smooth the transition between the way users interact with people versus the way they interact with search results.
+
+So, semantic search adds a level of understanding to queries, but these algorithms also have learning patterns. 
+
+Through bounce rates, conversion rates, and other types of indicators,  these algorithms can improve user satisfaction, to better match keywords and pages.
+
+Semantic Search is, therefore, strongly linked to Machine Learning, in that it uses past data and trial-and-error patterns to enhance your user's experience.  
+
+> Sources:  
+> https://www.bloomreach.com/en/blog/2019/semantic-search-explained-in-5-minutes
+> Very very detailed website about Semantic Search: https://www.holisticseo.digital/theoretical-seo/semantic-search/  
+> Useful video links about Semantic Search: https://www.youtube.com/watch?v=lF_Cpfm0EIo  
+> Semantic vs Traditional Search: https://www.infodesk.com/life-sciences/semantic-vs-keyword-search/#:~:text=In%20results%20of%20traditional%20keyword,the%20knowledgebase%20of%20predefined%20vocabularies  
+> Research by: [Egemen Atik](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)  
 ***
 ## AN EXAMPLE-SEMANTIC TAGS OF HTML  
 To deliver the most accurate search results, semantic search considers the intent, query context, and word connections.
@@ -109,6 +135,17 @@ In order to reach this goal, a semantic coding using semantic HTML is the main t
 > 1- https://www.searchenginewatch.com/2019/12/16/the-beginners-guide-to-semantic-search/  
 > 2- https://www.w3schools.com/html/html5_semantic_elements.asp  
 > Research by: [Altay Acar](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)
+***
+The word "semantic" refers to the meaning or essence of something. Applied to search, "semantics" essentially relates to the study of words and their logic. Semantic search seeks to improve search accuracy by understanding a searcher’s intent through contextual meaning. Through concept matching, synonyms, and natural language algorithms, semantic search provides more interactive search results through transforming structured and unstructured data into an intuitive and responsive database. Semantic search brings about an enhanced understanding of searcher intent, the ability to extract answers, and delivers more personalized results. Google’s Knowledge Graph is a paradigm of proficiency in semantic search.
+
+How Long Has Semantic Search Been Around?
+The theory of semantic search goes as far back as 2003, and a paper written by R. Guha et al., of IBM, Stanford, and W3C.It took a while to get from theory to practice, but ten years later (2013), we saw the first major breakthrough in semantic search for the common man.
+It was called the Hummingbird update.
+> Resources:  
+> https://moz.com/blog/what-is-semantic-search  
+> https://www.crazyegg.com/blog/everything-about-semantic-search/  
+> Research By: [Onur Kömürcü](https://github.com/bounswe/bounswe2022group2/wiki/Onur-K%C3%B6m%C3%BCrc%C3%BC)
+
 ***
 ## IMPLEMENTING SEMANTIC SEARCH
 Semantic search is an alternative to the lexical search where we try to improve
