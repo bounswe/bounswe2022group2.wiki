@@ -418,38 +418,38 @@ Giving everyone in the room a means to contribute is one of the easiest ways to 
 There is a wide variety of features that Kahoot offers. Some of them are given below:
 
 ### Creator Features
-You can create quizzes within a few minutes.
-Variety of templates available. You can make a great choice amongst them.
-Feature of importing questions.
-Explore and choose amongst 500M questions available in the question bank.
-Option to blend multiple Kahoots.
-Feature of inserting drawings in the iOS app.
-You can add youTube videos also into questions.
-Kahoot teachers can blend multiple questions into one form, i.e., quizzes, polls, puzzles, and slides.
-Option to choose high-quality images from the library.
+* You can create quizzes within a few minutes.
+* Variety of templates available. You can make a great choice amongst them.
+* Feature of importing questions.
+* Explore and choose amongst 500M questions available in the question bank.
+* Option to blend multiple Kahoots.
+* Feature of inserting drawings in the iOS app.
+* You can add youTube videos also into questions.
+* Kahoot teachers can blend multiple questions into one form, i.e., quizzes, polls, puzzles, and slides.
+* Option to choose high-quality images from the library.
 
 ### Gameplay Features
-To make learning interactive and interesting, games are designed through videos.
-Create games according to the potential of the students. They can play with ease at home or in the classroom.
-Students can play both individually or in groups.
-Quiz creators can also add multiple choice questions to the quiz.
-Attention is created through true/false questions.
-Users can keep time flexibility in mind according to the level of the questions.
-Quiz creators can attain feedback through polls.
-Assess the understanding of students learning through the option of puzzles.
-More content can be created and shown through slides.
+* To make learning interactive and interesting, games are designed through videos.
+* Create games according to the potential of the students. They can play with ease at home or in the classroom.
+* Students can play both individually or in groups.
+* Quiz creators can also add multiple choice questions to the quiz.
+* Attention is created through true/false questions.
+* Users can keep time flexibility in mind according to the level of the questions.
+* Quiz creators can attain feedback through polls.
+* Assess the understanding of students learning through the option of puzzles.
+* More content can be created and shown through slides.
 
 ### Reports and Analytics Features
-Kahoot teachers can download reports in a spreadsheet.
-Provide access to the visibility of reports about the progress level of the class.
-Teachers can also share reports with the other teachers and the school administration.
-Individualized learning is possible through this app.
+* Kahoot teachers can download reports in a spreadsheet.
+* Provide access to the visibility of reports about the progress level of the class.
+* Teachers can also share reports with the other teachers and the school administration.
+* Individualized learning is possible through this app.
 
 ### Sharing and Organization Features
-Provide accessibility to share the games with other users of Kahoot.
-Share student-centered challenges with Microsoft Teams, Google Classrooms, and Apple Schoolwork.
-Feature of organizing Kahoot into different folders topic or subject-wise.
-It can be created and shared by many teachers amongst themselves.
+* Provide accessibility to share the games with other users of Kahoot.
+* Share student-centered challenges with Microsoft Teams, Google Classrooms, and Apple Schoolwork.
+* Feature of organizing Kahoot into different folders topic or subject-wise.
+* It can be created and shared by many teachers amongst themselves.
 
 ## Pricing
 
