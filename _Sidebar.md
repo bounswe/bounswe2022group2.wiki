@@ -40,6 +40,7 @@
 ## 🕵 Researches
 
 * [Semantic Search](https://github.com/bounswe/bounswe2022group2/wiki/Semantic-Search)
+* [W3C Web Annotation Model](https://github.com/bounswe/bounswe2022group2/wiki/W3-Web-Annotation-Data-Model)
 
 <details><summary>ℹ️ About Git</summary>
   
