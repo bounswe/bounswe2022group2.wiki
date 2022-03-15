@@ -53,3 +53,15 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Researched some GitHub repositories|30 minutes|Research|-
 
 </details>
+<details><summary>Week 2</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the second meeting with the team|2 hours|Communication|[Meeting #2 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))|
+|Identified and documented Security & Performance and Reliability requirements related Non-Functional [requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|1 hour|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/33)
+|Competitor analysis of [Udemy](https://www.udemy.com)|1 hour|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/27)
+|Research on semantic search|40 minutes|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25)
+|Research on W3 Web Annotation Model|40 minutes|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)
+
+</details>
