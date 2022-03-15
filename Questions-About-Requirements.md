@@ -10,3 +10,4 @@
 * **Will we recommend some courses that the friends/followings of the user has taken even though the user has never been interested in them before (since s/he enrolled a day ago for example)?**
 * **Which factors will we be considering apart from the "course interests" of the user? For example: language of the course, its rating, reputation of the teacher, enrolled student number and so on.**
 * **What should be our notification frequency that you may predict for now?**
+* **Will we send a notification for the users who didn't open the app for some time, for example once a week?**
