@@ -391,7 +391,7 @@
 <details><summary>2.1. 🔓 Availability and Accessibility</summary><blockquote>
 
 
-* 2.1.1. System should have both a Web interface and a native Android application. These two interfaces must provide same features but different interactions.
+* 2.1.1. System should have both a Web interface and an Android application. These two interfaces must provide same features but different interactions.
      * 2.1.1.1. Mobile App should be designed to keep mobile users engaged.
 * 2.1.2. System should support [UTF-8](https://developer.mozilla.org/en-US/docs/Glossary/UTF-8) character encoding.
 
