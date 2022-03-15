@@ -43,3 +43,15 @@
 |Research about git | 1hr | Research|
 
 </details>
+
+<details><summary>Week 2</summary>
+
+|Task|Duration|Type|
+|-----|:--------:|:------:|
+|Attended weekly meeting | 2  hr | Communication |
+|Determining the usability and disaster recovery non-functional requirements | 2 hrs | Documentation |  
+|Competitor Analysis for the  [Codeacademy](https://www.codecademy.com/) | 2 hrs | Research |
+|Research on semantic search | 30 min | Research |
+|Research on W3 Web Annotation model | 30 min | Research|
+
+</details>
