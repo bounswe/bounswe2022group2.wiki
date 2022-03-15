@@ -404,3 +404,99 @@ Udemy is one of the most popular site to learn anything you want. There are seve
 ## Credits
 
 * The given information in this part is credited to the Skillshare App Research done by [Ahmet Yiğit Özdoğan](https://github.com/bounswe/bounswe2022group2/wiki/Ahmet-Yi%C4%9Fit-%C3%96zdo%C4%9Fan).
+
+***
+
+# [Kahoot!](https://kahoot.com/)
+
+## Base Feature
+
+Giving everyone in the room a means to contribute is one of the easiest ways to make a meeting or get-together more interesting. Kahoot! is a game that allows you to do just that. It's an online service called "Kahoots!" that allows you to design and host quiz-style games and other interactive material. You may use Kahoot! to generate engagement with a quiz, poll, or request for feedback. It's really simple to use, allowing anybody to add a little zing to their get-togethers.
+
+## Features
+
+There is a wide variety of features that Kahoot offers. Some of them are given below:
+
+### Creator Features
+You can create quizzes within a few minutes.
+Variety of templates available. You can make a great choice amongst them.
+Feature of importing questions.
+Explore and choose amongst 500M questions available in the question bank.
+Option to blend multiple Kahoots.
+Feature of inserting drawings in the iOS app.
+You can add youTube videos also into questions.
+Kahoot teachers can blend multiple questions into one form, i.e., quizzes, polls, puzzles, and slides.
+Option to choose high-quality images from the library.
+
+### Gameplay Features
+To make learning interactive and interesting, games are designed through videos.
+Create games according to the potential of the students. They can play with ease at home or in the classroom.
+Students can play both individually or in groups.
+Quiz creators can also add multiple choice questions to the quiz.
+Attention is created through true/false questions.
+Users can keep time flexibility in mind according to the level of the questions.
+Quiz creators can attain feedback through polls.
+Assess the understanding of students learning through the option of puzzles.
+More content can be created and shown through slides.
+
+### Reports and Analytics Features
+Kahoot teachers can download reports in a spreadsheet.
+Provide access to the visibility of reports about the progress level of the class.
+Teachers can also share reports with the other teachers and the school administration.
+Individualized learning is possible through this app.
+
+### Sharing and Organization Features
+Provide accessibility to share the games with other users of Kahoot.
+Share student-centered challenges with Microsoft Teams, Google Classrooms, and Apple Schoolwork.
+Feature of organizing Kahoot into different folders topic or subject-wise.
+It can be created and shared by many teachers amongst themselves.
+
+## Pricing
+
+Kahoot! is available across 2 pricing tiers: Kahoot! at work and Kahoot! at school. Each tier is divided into plans, outlined below:
+
+### Kahoot! at work
+
+* Standard - $10/host/month or $120 billed annually ($15/host/month, billed monthly)
+* Pro - $20/host/month or $240 billed annually
+* Premium - $40/host/month or $480 billed annually
+* Premium+ - $60/host/month or $720 billed annually
+
+### Kahoot! at school
+
+* Basic - Free
+* Pro - $3/teacher/month, billed annually
+* Premium - $6/teacher/month, billed annually
+
+### Kahoot! also offers a user-based pricing
+
+* For event managers - $500 on a one-time payment
+* For large companies - Contact Kahoot! directly for pricing information
+* For higher education:
+    * Plus - $6/teacher/month, billed annually
+    * Pro - $10/teacher/month, billed annually
+    * Premium - $15/teacher/month, billed annually
+
+## Mobile App Details
+
+You may learn on your alone or with others using the Kahoot! mobile app. On Smartphones, Tablets, and Chromebooks, you may use this software to increase your learning abilities.
+
+## About
+
+Johan Brand, Jamie Brooker, and Morten Versvik launched Kahoot! in 2012 as a cooperative initiative with the Norwegian University of Science and Technology. It is a game-based learning platform that is utilized in schools and other educational institutions as instructional technology. Its learning games, known as "kahoots," are multiple-choice quizzes created by users that may be viewed by a web browser or the Kahoot app. Kahoot! may be used to check students' understanding, review their work, or provide a break from regular classroom activities. Trivia quizzes are also available on Kahoot!. This educational platform is similar to other technological learning tools like Wooflash, Socrative, and Quizlet.
+
+### User Number & Rating & Multi-Language Support
+
+* They have over 70 million monthly active users worldwide.
+* Kahoot! App is available in 15 different languages listed as: English, Spanish, French, Brazilian Portuguese, German, Italian, Japanese, Dutch, Turkish, Polish, Norwegian, Traditional Chinese, Simplified Chinese, and Arabic.
+* Ratings:
+     * on Google Play Store: 4.7/5 out of 471,133 total reviews.
+     * on App Store: 4.6/5 out of ~35.900 total reviews.
+
+Ratings are based on the data from 
+[Google Play](https://play.google.com/store/apps/details?id=no.mobitroll.kahoot.android&hl=en&gl=US) and
+[App Store](https://apps.apple.com/us/app/kahoot-play-create-quizzes/id1131203560).
+
+## Credits
+
+* The given information in this part is credited to the Kahoot! App Research done by [Muhammed Enes Sürmeli](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli).
