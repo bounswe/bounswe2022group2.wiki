@@ -70,7 +70,7 @@ What I really like to do to make better use of my limited free time is to try le
 |Documented the Research on Software from Rival Companies|2 Hours|Documentation|[Software from Rival Companies Page](https://github.com/bounswe/bounswe2022group2/wiki/Similar-Projects)|
 |Determined the notification-related system requirements|1 Hour 15 Minutes|Project Planning|[Issue for the Notification-Related System Requirements](https://github.com/bounswe/bounswe2022group2/issues/29)|
 |Documented the notification-related system requirements|15 Minutes|Documentation|[Notification-Related System Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements#12--system-requirements)|
-|Competitor Analysis for the [Kahoot! App](https://kahoot.com/home/mobile-app/)|1 Hour 30 Minutes|Research|[Issue for the Software from Rival Companies](https://github.com/bounswe/bounswe2022group2/issues/27)|
+|Competitor Analysis for the [Kahoot! App](https://kahoot.com/home/mobile-app/)|1 Hour 30 Minutes|Research|[Issue for the Software from Rival Companies](https://github.com/bounswe/bounswe2022group2/issues/27) and [Kahoot! App Research](https://github.com/bounswe/bounswe2022group2/wiki/Similar-Projects#kahoot)|
 |Researched about Semantic Search|1 Hour 15 Minutes|Research|[Semantic Search Issue](https://github.com/bounswe/bounswe2022group2/issues/25) and [Semantic Search Page](https://github.com/bounswe/bounswe2022group2/wiki/Semantic-Search)|
 |Researched about W3 Web Annotation Data Model|1 Hour 15 Minutes|Research|[W3 Web Annotation Data Model Issue](https://github.com/bounswe/bounswe2022group2/issues/20) and [Related Page](https://github.com/bounswe/bounswe2022group2/issues/20)|
 </details>
