@@ -394,6 +394,7 @@
 * 2.1.1. System should have both a Web interface and an Android application. These two interfaces must provide same features but different interactions.
      * 2.1.1.1. Mobile App should be designed to keep mobile users engaged.
 * 2.1.2. System should support [UTF-8](https://developer.mozilla.org/en-US/docs/Glossary/UTF-8) character encoding.
+* 2.1.3. System should support English and Turkish languages.
 
 </details>
 
@@ -404,6 +405,7 @@
      * 2.2.1.1 A well-defined explanation about how users data will be used must be given to users.
      * 2.2.1.2 Users must agree to the Privacy Policy and User Agreement.
      * 2.2.1.3 If any change happens in the policy, users must be notified about it. 
+* 2.2.2. Users should be able to decide who can see their profiles.
 </details>
 
 <details><summary>2.3.  🛡️ Security</summary><blockquote>
