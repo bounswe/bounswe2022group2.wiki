@@ -67,9 +67,10 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |-----|:--------:|------:|--------:|
 |Attended to the weekly meeting - Week #2|2h|Meeting|[Meeting Notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))|
 |Identified the profile page related user requirements and documented them under the [requirements wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|2h 30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/19)|
-|Research on W3 Web Annotation Model|2h|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
+|Research on W3 Web Annotation Data Model|2h|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
 |Research on competitor application [Genius](https://genius.com)|1h 30m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/27)|
 |Research on semantic search|1h 15m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25)|
+|Documenting the results of our research on W3 Web Annotation Data Model|1h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
 </details>
 
 
