@@ -232,12 +232,6 @@
 
 </blockquote></details>
 
-<details><summary>1.1.2.3. Guest Users</summary>
-
-* 1.1.2.3.1 A guest user shall not have a profile page.
-
-</details>
-
 </details>
 
 </blockquote></details>
