@@ -41,3 +41,7 @@ You can see the details of our communication plan by clicking [this link](https:
     * [Git History](https://github.com/bounswe/bounswe2022group2/wiki/Git-History)
 * GitHub Related
     * [Favorite Repos](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
+* Semantic Search
+    * [Semantic Search](https://github.com/bounswe/bounswe2022group2/wiki/Semantic-Search)
+* W3 Web Annotation Model
+    * [W3 Web Annotation Model](https://github.com/bounswe/bounswe2022group2/wiki/W3-Web-Annotation-Data-Model)
