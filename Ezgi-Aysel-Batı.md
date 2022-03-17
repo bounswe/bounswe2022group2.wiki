@@ -64,6 +64,22 @@ _Note:_ It was nice to meet everyone this week, hopefully we'll make a good team
 |Planning system requirements about searching and browsing | 1 hrs | Documentation, Project Planning |
 |Going through project details to validate requirements match requested specifications|30 min|Project Planning|  
 |Creating and managing issues: [#31](https://github.com/bounswe/bounswe2022group2/issues/31), [#22](https://github.com/bounswe/bounswe2022group2/issues/22), [#25](https://github.com/bounswe/bounswe2022group2/issues/25) and [#26](https://github.com/bounswe/bounswe2022group2/issues/26) | 1 hr | Documentation - Github Management|
+|Reviewing all the User requirements prepared before the deadline, giving feedback | 1hr 30 min | Review, Project Planning, Communication |
+|Research about w3 annotation focusing on main principle | 45 mins | Research |
+|Research on a competitor: Khan Academy | 45 mins | Research |
+| Research on semantic search | 30 mins | Research |
+| Creating and organizing wiki page for all semantic search research | 2 hr | Documentation, Research|
+
+</details>
+
+<details open><summary>Week 3</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+
+|Task|Duration|Type|
+|-----|:--------:|:------:|
+|Attended weekly meeting #3 || Communication - Team Meeting |
+
 
 
 </details>
