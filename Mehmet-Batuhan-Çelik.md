@@ -2,9 +2,15 @@
 <img align="left" src="https://avatars.githubusercontent.com/u/63948452?v=4" width="125" height="125">
 Hello! I am Batuhan Çelik, a computer engineering junior at Boğaziçi University. Welcome to my personal page for CMPE 352! Besides the curriculum I worked at Nokia as a TCP/IP automation intern, worked as a telecommunication engineer for 3 weeks, and learned full stack development and networking. In addition to that I have experience working on DNNs, especially CNNs. In overall, I am interested in theoretical side of CS. 
 
+
+<br />
 <br />
 <br />
 
+
+***
+Github Username: mbatuhancelik
+***
 ## Skills and Interests
 
 <details open>
