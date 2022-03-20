@@ -93,6 +93,8 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Attended to the weekly meeting - Week #3|2h|Weekly Meeting|[Meeting Notes Will Be Here](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))|
 |Researched the form issue template type of Github|1h|Research-GitHub|[Official Documentation of this Feature](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/syntax-for-issue-forms)|
 |Created 3 Issue Templates (Generic-Research-Group)|2h 30m|Issue Templates|[Corresponding Issue - Template links are also added as comments](https://github.com/bounswe/bounswe2022group2/issues/37)|
+|Created an issue and a separate wiki page for the registered lecturer scenario (also linked in the required places)|40 min|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/42)|
+|Determined the persona, user story, goals and preconditions for the registered lecturer scenario|2h|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/44)|
 </details>
 
 ***
