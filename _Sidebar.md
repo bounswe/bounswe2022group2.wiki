@@ -57,3 +57,11 @@
 
 </details>
 
+
+## 🖼️ Scenarios & Mockups
+
+<details><summary>Scenarios</summary>
+  
+  * [Registered Lecturer Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Registered-Lecturer-Scenario)
+
+</details>
