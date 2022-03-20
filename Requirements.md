@@ -424,7 +424,6 @@
  
 * 2.4.1 The system should be able to handle at least 10.000 users and 500 user actions simultaneously. 
 * 2.4.2 The system should have a response time of at most 2.0 seconds excluding network based delay.
-* 2.4.3 The system shall backup all critical data every month.
 </details>
 
 <details><summary>2.5. 🧩 Usability </summary><blockquote>
