@@ -1,9 +1,7 @@
-# <img align="left" src="https://user-images.githubusercontent.com/60237280/159185638-b2a3171d-030c-4779-87a8-a9cb0379bade.jpg" height="350" width="480" > 
-
 ## Persona
+<img align="left" src="https://user-images.githubusercontent.com/60237280/159185638-b2a3171d-030c-4779-87a8-a9cb0379bade.jpg" width="310" > 
 
 <pre>
-
 - Hasan Taşkıran
 - 33 years old, male, lives in Levent, İstanbul
 - Personality
@@ -13,7 +11,6 @@
     * Busy, tense 
 - Full-time mobile app developer at Andrestan in Levent/Istanbul
 - Has more than 10 years of experience in the mobile app development area
-
 </pre>
 
 ## User Story
