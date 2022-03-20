@@ -311,6 +311,15 @@
 * Users shall annotate lecture content by matching them to notes.
 
 </details>
+<details><summary> 1.1.3.2.5. Community Events</summary>
+
+* Users who are qualified as lecturers shall create community events.
+
+* These events shall include currently enrolled students.
+
+* These events are only specified to various courses.
+
+</details>
 
 </details>
 
