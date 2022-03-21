@@ -409,6 +409,8 @@
      * 2.2.1.2 Users must agree to the Privacy Policy and User Agreement.
      * 2.2.1.3 If any change happens in the policy, users must be notified about it. 
 * 2.2.2. Users should be able to decide who can see their profiles.
+* 2.2.3. Users should be able to block other users.
+* 2.2.4. Lectures can be private or public. If a lecture is private, its content should not be visible to every user in the app.
 </details>
 
 <details><summary>2.3.  🛡️ Security</summary><blockquote>
