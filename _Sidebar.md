@@ -62,6 +62,6 @@
 
 <details><summary>Scenarios</summary>
   
-  * [Registered Lecturer Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Registered-Lecturer-Scenario)
+  * [Registered Lecturer Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Registered-Lecturer-Scenario,-Hasan-Ta%C5%9Fk%C4%B1ran)
 
 </details>
