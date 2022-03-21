@@ -50,3 +50,4 @@ You can see the details of our communication plan by clicking [this link](https:
 ## 🖼️ Scenarios & Mockups
 * Scenarios
     * [Registered Lecturer Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Registered-Lecturer-Scenario)
+    * [Unregistered Learner Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Unregistered-Learner-Scenario,-Ai-Zheng)
