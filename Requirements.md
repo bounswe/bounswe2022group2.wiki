@@ -319,6 +319,8 @@
 
 * These events are only specified to various courses.
 
+*These events have a specific date, duration and limit for the number of participants.
+
 </details>
 
 </details>
