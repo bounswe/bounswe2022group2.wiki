@@ -1,28 +1,26 @@
 # Glossary
 * **Achievement:** _A title or icon associated with a user profile or account that indicates the person's skill or rank in an online community._
-* **Activity:** _A use of energy or force; an active movement or operation._
+* **Activity:** _Regular use and participation in the application._
 * **Agreement:** _The act of agreeing or of coming to a mutual arrangement._
 * **Alphabetical:** _In the order of the letters of the alphabet._
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
 * **Anonymize:** _To block or eliminate identifying information from test results, data, authorship, etc._
 * **Authentication:** _The act or process of establishing identity and verifying permission to access an electronic device or computer network._
-* **Avatar:** _A static or moving image or other graphic representation that acts as a proxy for a person or is associated with a specific digital account or identity._
+* **Avatar:** _A static image that acts as a visual representation for the user._
 * **Backup:** _An overflow or accumulation due to stoppage, malfunctioning, etc._
 * **Badge:** _A special or distinctive mark, token, or device worn as a sign of allegiance, membership, authority, achievement, etc._
-* **Bar Chart:** _A useful and ubiquitous data visualization tool that graphs data using rectangular bars._
 * **Bio:** _A snapshot that represents the most important information someone should know about a person._ 
 * **Certification:** _The state of being certified._
 * **Certified:** _Having or proved by a certificate._
-* **Channel:** _A frequency band of sufficient width for one- or two-way communication from or to a transmitter used for television, radio, CB radio, telephone, or telegraph communication._
-* **Chapter:** _An important portion or division of anything._
+* **Channel:** _Communication platform provided within the course in order for the learners and the lecturer to interact._
+* **Chapter:** _Set of Sections._
 * **Comment:** _A user response to published content on the internet, written in a designated “Comments” section, often below the published content._
 * **Complete:** _To bring to an end; finish._
 * **Completion:** _The state of being completed._
 * **Confirmation:** _The act of making valid or binding by some formal or legal act; sanction; ratify._
-* **Course:** _A prescribed number of instruction periods or classes in a particular field of study._
+* **Course:** _A prescribed number of chapters, lectures and learning material in a particular field of study._
 * **Delay:** _A period of time by which something is late or postponed._
 * **Editor:** _A program used for writing and revising code, data, or text._
-* **Educator:** _A person or thing that educates, especially a teacher, principal, or other person involved in planning or directing education._
 * **Embedded:** _(of text, images, sound, or code) placed in a computer file, HTML document, software program, or electronic device._
 * **Encode:** _To convert (a message, information, etc.) into code._
 * **Encrypt:** _To encipher or encode._
@@ -33,42 +31,37 @@
 * **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
 * **Flow:** _To proceed continuously and smoothly._
 * **Follow:** _To indicate interest in and establish a connection with (a social media account) so as to keep up with the online content it publishes, as posts, images, or videos._
-* **Guest:** _A user who receives the hospitality of a website, app, etc._
+* **Guest:** _A user who receives the hospitality of a website, app, etc without an account._
 * **Highlight:** _To emphasize or make prominent._
-* **Inactivity:** _The state of being inactive; idleness._
+* **Inactivity:** _Lack of app use or interaction for a continuous amount of time._
 * **Incomplete:** _A temporary grade indicating that a student has not fulfilled one or more of the essential requirements for a course._
 * **In-person:** _With the personal presence or action of the individual specified._
 * **Interaction:** _Communication or direct involvement with someone or something._
 * **Interface:** _A device or program enabling a user to communicate with a computer._
 * **Kick out:** _Informal to eject or dismiss._
 * **Knowledge base:** _A store of information or data that is available to draw on._
-* **Landmark:** _A prominent or conspicuous object on land that serves as a guide, especially to ships at sea or to travelers on a road; a distinguishing landscape feature marking a site or location_
-* **Lecture:** _A speech read or delivered before an audience or class, especially for instruction or to set forth some subject_
+* **Lecture:** _A single piece of course that contains learning materials that will be used together. _
 * **Link:** _An object, as text or graphics, linked through hypertext to a document, another object, etc._
 * **Log out:** _Go through the procedures to conclude use of a computer, database, or system._
-* **Milestone:** _A significant event or stage in the life, progress, development, or the like of a person, nation, etc._
-* **Native Application** _An executable program coded in the machine language of the hardware platform it is running in._
+* **Milestone:** _A significant point of progress that is reached in a course._
 * **Note** _A brief comment or explanation._
 * **Notification** _a written or printed matter that gives notice._
 * **Password** _A sequence of characters required for access to a computer system._
-* **Poll** _The casting or recording of the votes of a body of people._
+* **Poll** _List of questions with options to choose from and no correct answer._
 * **Privacy** _The quality or state of being apart from company or observation_
-* **Private** _Restricted to the use of a particular person or group_
+* **Private** _A piece of information that can only be seen by chosen users._
 * **Profile Page** _A general view of the online identity with the accumulated experiences throughout the application_
 * **Protocol** _A set of conventions governing the treatment and the formatting of data in an electronic communications system_
-* **Public** _Exposed to general view_
-* **Quiz** _A short test either written or oral_
+* **Public** _A piece of information that can be seen by all users_
+* **Quiz** _A short test containing questions with a determined correct answer._
 * **Score** _An account or reckoning originally kept by making marks on a tally_
-* **Section** _A distinct part or portion of something_
-* **Security** _Various ways of protecting computer's internet account and files from intrusion by an outside party_
+* **Section** _A single piece of indivisible lecture content like a pdf file, text, or video._
+* **Security** _Various ways of protecting a computer's internet account and files from intrusion by an outside party_
 * **Semantic Search** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results_
-* **Sign in** _To make a record of arrival by signing a register_
 * **Sign up** _To sign one's name to a contract in order to obtain, do, or join something_
 * **Tag** _Something used for identification or location_
-* **Teacher** _Person who educates other people about a subject which s/he is proficient at_
 * **Typeface** _Design of the lettering that can include variation in size, weight, slope, width etc._
 * **User** _A person utilizing the application_
-* **User Interface** _Application's section where it acts on (shows, creates, updates or deletes) to the data in response to the user's actions._
 
 ***
 
