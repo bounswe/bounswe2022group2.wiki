@@ -4,7 +4,7 @@
 - Then, she intends to earn these lectures' achievements, earn badges and more importantly, learn from them.
 - While learning the lectures, she wants to create notes related to the learning material. Thus, she wants to connect, annotate, tag and share these notes.
 - Another wish of this users is being able to add friends and text them, personally and in-group.
-- This user cares about privacy, so she wants to be able to choose who can see her profile page, achievements, badges.
+- This user cares about privacy, so she wants to be able to choose who can see her profile page, achievements, badges. Furthermore, she wants to be able to block other users if she wishes.
 
 
 ## Pre-Conditions
