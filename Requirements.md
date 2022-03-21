@@ -10,8 +10,7 @@
 * **Backup:** _An overflow or accumulation due to stoppage, malfunctioning, etc._
 * **Badge:** _A special or distinctive mark, token, or device worn as a sign of allegiance, membership, authority, achievement, etc._
 * **Bio:** _A snapshot that represents the most important information someone should know about a person._ 
-* **Certification:** _The state of being certified._
-* **Certified:** _Having or proved by a certificate._
+* **Certification:** _Validation of knowledge or expertise in a certain area provided by trustworthy sources._
 * **Channel:** _Communication platform provided within the course in order for the learners and the lecturer to interact._
 * **Chapter:** _Set of Sections._
 * **Comment:** _A user response to published content on the internet, written in a designated “Comments” section, often below the published content._
@@ -22,14 +21,12 @@
 * **Delay:** _A period of time by which something is late or postponed._
 * **Editor:** _A program used for writing and revising code, data, or text._
 * **Embedded:** _(of text, images, sound, or code) placed in a computer file, HTML document, software program, or electronic device._
-* **Encode:** _To convert (a message, information, etc.) into code._
-* **Encrypt:** _To encipher or encode._
+* **Encrypt:** _To encipher or encode, To convert (a message, information, etc.) into code._
 * **Ethical:** _Pertaining to or dealing with morals or the principles of morality; pertaining to right and wrong in conduct._
 * **Evaluation:** _An act or instance of evaluating or appraising._
 * **Expertise:** _Expert skill or knowledge; expertness; know-how._
 * **Feedback:** _Evaluative information derived from such a reaction or response._
 * **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
-* **Flow:** _To proceed continuously and smoothly._
 * **Follow:** _To indicate interest in and establish a connection with (a social media account) so as to keep up with the online content it publishes, as posts, images, or videos._
 * **Guest:** _A user who receives the hospitality of a website, app, etc without an account._
 * **Highlight:** _To emphasize or make prominent._
