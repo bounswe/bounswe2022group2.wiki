@@ -50,3 +50,31 @@ Ai is a highschool student who has been in awe of CGI in movies and games. Her a
 16. Finally, she can see her first badge here.
 
 ## Acceptance Criteria
+* 1.1.1.1 Signup
+     * Guests shall enter their full name, username, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
+     * Guests shall check the checkbox which indicates the agreement text of the privacy policy and terms&conditions to be able to signup. It is a required action.
+
+* 1.1.1.4 Email Verification
+     * A verification code with 2 minutes expiry time will be sent to the email addresses with which users signed up with.
+     * Users shall enter those received verification codes to complete the process and verify themselves.
+
+* 1.1.3.3 Browsing
+     * Users should search for each other using full names.
+
+* 1.1.2.2.11. Recommendations
+     * Comments received from the ratings of the student users who have taken the courses shall be displayed in the recommendations section of the profile page.
+
+* 1.1.3.2.3. Taking Lectures
+     * User shall see the content within sections as lecturer intended.
+     * Users shall navigate between sections.
+     * Users shall see which sections they completed clearly.
+     * Users shall be notified type of the poll they are taking beforehand.
+     * Users shall receive confirmation of their expertise on the topic upon completion of a lecture.
+
+* 1.1.3.2.4. Taking Notes
+     * Users shall create notes.
+     * Notes shall link to each other.
+     * Users shall annotate lecture content by matching them to notes.
+
+* 1.1.2.1.11. Achievements
+     * Achievements earned from the courses shall be displayed in the achievements section of the profile page.
