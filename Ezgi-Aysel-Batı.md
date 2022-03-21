@@ -36,9 +36,7 @@ Feel free to contact me for any help you need or even just to chat!
 * [Linkedin](https://www.linkedin.com/in/ezgi-aysel-bati/)
 
 ## Contributions
-<details open><summary>Week 1</summary>
-
-<!---Note the **double enter** or else Markdown won't work--->
+<details><summary>Week 1</summary>
 
 |Task|Duration|Type|
 |-----|:--------:|:------:|
@@ -49,11 +47,11 @@ Feel free to contact me for any help you need or even just to chat!
 |Looked for repos I like on github | 1.5 hours | Research |
 |Research about git | 1hr | Research|
 
-_Note:_ It was nice to meet everyone this week, hopefully we'll make a good team =) 
+_Note:_ It was nice to meet everyone this week, hopefully, we'll make a good team =) 
 
 </details>
 
-<details open><summary>Week 2</summary>
+<details><summary>Week 2</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 
@@ -78,8 +76,12 @@ _Note:_ It was nice to meet everyone this week, hopefully we'll make a good team
 
 |Task|Duration|Type|
 |-----|:--------:|:------:|
-|Attended weekly meeting #3 || Communication - Team Meeting |
+|Attended weekly meeting #3 | 2 hours | Communication - Team Meeting |
+|Attended meeting with Ecenur to work on Creating community event scenario | 45 minutes | Scenario & Mockups, Communication/Meeting |
+|Created wiki page for community event scenario and linked in relevant places | 30 minutes | Scenario & Mockups, Documentation |
+| Created issue and reviewed / commented under issues | 1hr+ | Review, Communication |  
+| Revised glossary terms | 2 hours | Enhancement, Requirements, Documentation |
 
-
+_Note:_ We decided to create the entire scenario together instead of dividing the work. Both of us worked on all aspects, incuding persona, user story, goals, scenario steps and acceptance criteria. 
 
 </details>
