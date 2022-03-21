@@ -68,7 +68,7 @@
 
 ### 1.1. 🧍 User Requirements
 
-<details><summary>1.1.1. Authentication</summary><blockquote>
+<details><summary>1.1.1. 🔑 Authentication</summary><blockquote>
 
 <details><summary>1.1.1.1. Signup</summary>
 
@@ -128,7 +128,7 @@
 
 </blockquote></details>
 
-<details><summary>1.1.2. Profile Page</summary><blockquote>
+<details><summary>1.1.2. 🗿 Profile Page</summary><blockquote>
 
 <details><summary>1.1.2.1. Student Profile Page</summary><blockquote>
 
@@ -226,7 +226,7 @@
 
 </blockquote></details>
 
-<details><summary> 1.1.3 User Interaction</summary><blockquote>
+<details><summary> 1.1.3 👩🏼‍💻 User Interaction</summary><blockquote>
 
 <details><summary>1.1.3.1. User-User Interaction</summary>
 
@@ -334,7 +334,7 @@
 
 </blockquote></details>
 
-<details><summary> 1.1.4 Lectures</summary><blockquote>
+<details><summary> 1.1.4 📝 Lectures</summary><blockquote>
 
 
 <details><summary> 1.1.4.1 Lecture Structure</summary>
@@ -366,7 +366,7 @@
 
 ### 1.2. 💻 System Requirements
 
-<details><summary>1.2.1. Recommendations </summary><blockquote>
+<details><summary>1.2.1. 💡 Recommendations </summary><blockquote>
 
 * 1.2.1.1. Users will get various courses as recommendations.
 * 1.2.1.2. These recommendations will be based on users' preferences about the topics of courses. Courses that have similar topics will be chosen to recommend.
@@ -392,7 +392,7 @@
      * 1.2.2.11.1 These notifications should be on the activities or accomplishments of the people they follow.
 
 </blockquote></details>
-<details><summary>1.2.3. Searching and Browsing </summary><blockquote>
+<details><summary>1.2.3. 🔎 Searching and Browsing </summary><blockquote>
 
 <br />
 
@@ -410,7 +410,7 @@
   * 1.2.3.9 The system shall allow users to browse the activities and achievements of users they follow on the user's profile page.
 </blockquote></details>
 
-<details><summary>1.2.4. Lectures </summary><blockquote>
+<details><summary>1.2.4. 📝 Lectures </summary><blockquote>
 
 
 * 1.2.4.1. The system shall set the user created the lecture as the lecture’s lecturer.
