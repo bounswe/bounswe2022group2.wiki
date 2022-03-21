@@ -18,8 +18,8 @@ Ai is a highschool student who has been in awe of CGI in movies and games. Her a
 
 ## Goals
 - Since she is not registered to the app yet, firstly she wants to create an account for herself.
-- She wants to look at lecturer profiles and take lectures about topics she is interested in from lecturers she choose.
-- Then, she intends to earn these lectures' achievements, earn badges and more importantly, learn from them.
+- She wants to look at lecturer profiles and view overall learner satisfaction from those lecturers' courses and take lectures about topics she is interested in from lecturers she choose.
+- Then, she intends to earn these lectures' achievements, earn badges after completing necessary tasks or quizzes and more importantly, learn from them.
 - While learning the lectures, she wants to create notes related to the learning material. Thus, she wants to connect, annotate, tag and share these notes.
 - This user cares about privacy, so she wants to be able to choose who can see her profile page, achievements, badges. Furthermore, she wants to be able to block other users if she wishes.
 
