@@ -26,7 +26,7 @@ Ai is a highschool student who has been in awe of CGI in movies and games. Her a
 
 ## Pre-Conditions
 - She does not have an account for the app, so she has not logged in to the app yet.
-- She tries to create her account, so that the initial screen she saw is the "create an account" page.
+- She tries to create her account, so that the initial screen she saw is the "Create A New Account" page.
 - After creating the account, she sees the page where she chooses the interests before navigating to the home screen.
 - She has experience in most of the features of the app like creating notes, taking lectures, earning badges, blocking other users.
 
