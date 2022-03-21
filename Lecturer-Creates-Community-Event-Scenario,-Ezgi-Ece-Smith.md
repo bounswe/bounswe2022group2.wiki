@@ -1,0 +1,56 @@
+## Persona
+<img align="left" src="https://user-images.githubusercontent.com/56553280/159314799-6888ca70-3b33-4fc4-9165-79757e793ec9.jpg" width="200" > 
+
+<pre>
+- Ezgi Ece Smith
+- 46 years old, female, lives in Hisarüstü, İstanbul
+- Personality
+    * Impatient
+    * Strict
+    * Sarcastic
+    * Friendly
+- Works at AI Robotics Lab in Bogazici University.
+- Loves teaching so much want to do it even in her free time.
+</pre>
+
+  
+
+## User Story
+Ezgi Ece has been a lecturer for the last 20 years at Bogazici University. She has graduated from ODTÜ and got her PhD from Harvard University on Artificial Intelligence. She loves teaching and interacting with students, and was very sad when she couldn't meet her students face to face due to the pandemic.  In her free time, she likes bird watching and taking long hikes. She likes to test out different methods to reach more students and teach more efficiently. She tried our app for this purpose and loved it so much started exploring different features. She shares lots of notes and sources with her students. 
+
+
+## Goals
+- She wants to get to know her students better.
+- She thinks she can accomplish this by hosting a meeting event.
+- She wants to make sure the details for the meeting are shared by all students so that no one misses out.
+- She would like to answer her students' questions instantly.
+- She also aims to give out group tasks so that the students can do peer learning.  
+
+## Pre-Conditions
+- She is signed up for the platform.  
+- She has created a course and the course has students enrolled.  
+- She has opened the website and logged in to her profile. 
+- She has accessed the course page for the course she is giving.
+
+
+## Scenario
+1) She has already launched the website and has navigated to the course page.
+2) She clicks the chat button to view the chat for the course.
+3) She clicks the "Create Community Event" button.
+4) Application launches a dialog that asks for location, date, duration and participant limit.
+5) She fills in the fields with the relevant information and clicks "Create Event".
+6) The event is created and displayed on the course info page.
+
+
+## Acceptance Criteria
+* 1.1.1.2. Login  
+     * Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
+* 1.1.3.2.5. Community Events
+     * Users who are qualified as lecturers shall create community events.
+
+     * These events shall include currently enrolled students.
+
+     * These events are only specified to various courses.  
+
+     * These events have a specific date, duration and limit for the number of participants.  
+
