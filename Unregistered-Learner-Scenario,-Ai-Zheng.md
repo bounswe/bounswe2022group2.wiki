@@ -37,6 +37,7 @@ Ai is a highschool student who has been in awe of CGI in movies and games. Her a
 3. She fills the required information, makes his profile private and reads and accepts the privacy policy.
 4. The system sends a verification email to the given email address. 
 5. She verifies her email address and logins into her account.
+6. At the first login, she have to select one or more topic that she interests. System directs her to the home page.
 7. At the home page, she clicks the search button and types a lecturer name.
 8. She reads the learner feedbacks about the courses the lecturer profile.
 9. She chooses and enrolls one of the courses which she is looking for.
