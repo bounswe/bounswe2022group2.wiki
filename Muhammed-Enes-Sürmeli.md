@@ -66,7 +66,7 @@ What I really like to do to make better use of my limited free time is to try le
 
 </details>
 
-<details open><summary>Week 2</summary>
+<details><summary>Week 2</summary>
 
 |Task|Duration|Type|Link (optional)|
 |:-----|:--------:|:------:|:--------:|
@@ -77,6 +77,16 @@ What I really like to do to make better use of my limited free time is to try le
 |Performed Competitor Analysis for the [Kahoot! App](https://kahoot.com/home/mobile-app/)|1 Hour 30 Minutes|Research|[Issue for the Software from Rival Companies](https://github.com/bounswe/bounswe2022group2/issues/27) and [Kahoot! App Research](https://github.com/bounswe/bounswe2022group2/wiki/Similar-Projects#kahoot)|
 |Researched about Semantic Search|1 Hour 15 Minutes|Research|[Semantic Search Issue](https://github.com/bounswe/bounswe2022group2/issues/25) and [Semantic Search Page](https://github.com/bounswe/bounswe2022group2/wiki/Semantic-Search)|
 |Researched about W3 Web Annotation Data Model|1 Hour 15 Minutes|Research|[W3 Web Annotation Data Model Issue](https://github.com/bounswe/bounswe2022group2/issues/20) and [Related Page](https://github.com/bounswe/bounswe2022group2/issues/20)|
+</details>
+
+<details open><summary>Week 3</summary>
+
+|Task|Duration|Type|Link (optional)|
+|:-----|:--------:|:------:|:--------:|
+|Attended to the meeting for Week #3|2 Hours|Communication|[Weekly Meeting #3 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
+|Determined the Scenario and Acceptance Criteria for the registered lecturer scenario|1 Hour 15 Minutes|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/46)|
+|Reviewed the Scenario for Creating Community Events|45 Minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/50)|
+|Reviewed the Mockup for Creating Community Events|30 Minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/56)|
 </details>
 
 ***
