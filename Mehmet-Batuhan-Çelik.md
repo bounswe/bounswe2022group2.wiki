@@ -139,7 +139,7 @@ They have wonderful issue management with well documented issues and sufficient 
 </details></details>
 
 
-<details open><summary>Week 2</summary>
+<details><summary>Week 2</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
@@ -147,7 +147,7 @@ They have wonderful issue management with well documented issues and sufficient 
 |Determined User Interaction Requirements under User Requirements|2 hours 30 minutes|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/23)|
 |Semantic Search Research| 1 hour 30 minutes|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25)|
 |W3C annotation Model Research|1 hour 30 minutes|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
-|Research regarding Competitors|1.5 hour|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/27)|
+|Research regarding Competitors|1 hour|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/27)|
 
 You can find reports I presented this week bellow.
 
@@ -391,4 +391,14 @@ Play Store : 4.1/5
 App Store: 4.8/5
 
 </details>
+</details>
+
+<details open><summary>Week 3</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the third meeting with the team|2 hours|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
+|Determined Lecture Requirements|2 hours |Documentation|[Corresponding Issue: 39](https://github.com/bounswe/bounswe2022group2/issues/39)|
+|Unregistered Learner Scenario| 1 hour 30 minutes| Scenario |[Corresponding Issue: 47](https://github.com/bounswe/bounswe2022group2/issues/47)|
+
 </details>
