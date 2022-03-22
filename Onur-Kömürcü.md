@@ -65,3 +65,12 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Research on W3 Web Annotation Model|40 minutes|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)
 
 </details>
+<details><summary>Week 3</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the third meeting with the team|2 hours|Communication|[Meeting #3 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
+
+
+</details>
