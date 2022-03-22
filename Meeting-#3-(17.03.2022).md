@@ -58,4 +58,13 @@ Action items are listed in the order they were discussed during the meeting.
 | 2 | Creating Issue Templates | Bahrican | 18.03.2022 Friday 23:59 | [#37](https://github.com/bounswe/bounswe2022group2/issues/37)|
 | 3 | Research on the syntax of the issue forms | Bahrican | 18.03.2022 Friday 23:59 | [#38](https://github.com/bounswe/bounswe2022group2/issues/38)|
 | 4 | Determining Lecture Requirements | Batuhan | 21.03.2022 Monday 23:59 | [#39](https://github.com/bounswe/bounswe2022group2/issues/39)|
+| 5 | Creating the registered lecturer scenario and mockup | Bahrican, Muhammed Enes, Ahmet Yiğit | 21.03.2022 - Monday - 20:00 | [#42](https://github.com/bounswe/bounswe2022group2/issues/42)|
+| 6 | Creating a general design template for the mock-ups | Altay, Hasan Can, Ahmet Yiğit | 21.03.2022 - Monday - 23:59 | [#45](https://github.com/bounswe/bounswe2022group2/issues/45)|
+| 7 | Revising Glossary on Requirements page | Ezgi, Onur | 22.03.2022 - Tuesday - 10:00 | [#43](https://github.com/bounswe/bounswe2022group2/issues/43)|
+| 8 | Creating the registered lecturer scenario and mockup  | Batuhan, Egemen, Onur, Altay | 21.03.2022 Monday 23:59 | [#47](https://github.com/bounswe/bounswe2022group2/issues/47)|
+| 9 | Revising/updating privacy requirements and control of the correct usage of words   | Egemen | 22.03.2022 Tuesday 10:00 | [#53](https://github.com/bounswe/bounswe2022group2/issues/53)|
+| 10 | Determining Chat Requirements | Hasan Can | 21.03.2022 Monday 23:59 | [#55](https://github.com/bounswe/bounswe2022group2/issues/55)|
+| 11 | Creating Community Event Requirement | Ecenur | 21.03.2022 Monday 23:59 | [#41](https://github.com/bounswe/bounswe2022group2/issues/41)|
+| 12 | Creating Lecturer Creates Community Event Scenario | Ecenur, Ezgi, Hasan Can | 21.03.2022 Monday 23:59 | [#50](https://github.com/bounswe/bounswe2022group2/issues/50)|
+
 
