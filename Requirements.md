@@ -5,6 +5,8 @@
 * **Alphabetical:** _In the order of the letters of the alphabet._
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
 * **Anonymize:** _To block or eliminate identifying information from test results, data, authorship, etc._
+* **App:** _Acronym of Application._
+* **Application:** _A computer program that is designed for a particular purpose._
 * **Authentication:** _The act or process of establishing identity and verifying permission to access an electronic device or computer network._
 * **Avatar:** _A static image that acts as a visual representation for the user._
 * **Backup:** _An overflow or accumulation due to stoppage, malfunctioning, etc._
@@ -36,7 +38,7 @@
 * **Interface:** _A device or program enabling a user to communicate with a computer._
 * **Kick out:** _Informal to eject or dismiss._
 * **Knowledge base:** _A store of information or data that is available to draw on._
-* **Lecture:** _A single piece of course that contains learning materials that will be used together. _
+* **Lecture:** _A single piece of course that contains learning materials that will be used together._
 * **Link:** _An object, as text or graphics, linked through hypertext to a document, another object, etc._
 * **Log out:** _Go through the procedures to conclude use of a computer, database, or system._
 * **Message:** _A piece of information that is sent through Channel which contains letters and emojis._
@@ -45,22 +47,22 @@
 * **Notification:** _a written or printed matter that gives notice._
 * **Password:** _A sequence of characters required for access to a computer system._
 * **Poll:** _List of questions with options to choose from and no correct answer._
-* **Privacy:** _The quality or state of being apart from company or observation_
+* **Privacy:** _The quality or state of being apart from company or observation._
 * **Private:** _A piece of information that can only be seen by chosen users._
-* **Profile Page:** _A general view of the online identity with the accumulated experiences throughout the application_
-* **Protocol:** _A set of conventions governing the treatment and the formatting of data in an electronic communications system_
-* **Public:** _A piece of information that can be seen by all users_
+* **Profile Page:** _A general view of the online identity with the accumulated experiences throughout the application._
+* **Protocol:** _A set of conventions governing the treatment and the formatting of data in an electronic communications system._
+* **Public:** _A piece of information that can be seen by all users._
 * **Quiz:** _A short test containing questions with a determined correct answer._
-* **Score:** _An account or reckoning originally kept by making marks on a tally_
+* **Score:** _An account or reckoning originally kept by making marks on a tally._
 * **Section:** _A single piece of indivisible lecture content like a pdf file, text, or video._
-* **Security:** _Various ways of protecting a computer's internet account and files from intrusion by an outside party_
+* **Security:** _Various ways of protecting a computer's internet account and files from intrusion by an outside party._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
 * **Sender:** _Who sends a Message._
-* **Sign up:** _To sign one's name to a contract in order to obtain, do, or join something_
-* **Tag:** _Something used for identification or location_
+* **Sign up:** _To join an App, first step to involve in._
+* **Tag:** _Something used for identification or location._
 * **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._
 * **Timestamp:** _A record that shows the time at which something happened or was done._
-* **User:** _A person utilizing the application_
+* **User:** _A person utilizing the application._
 
 ***
 
