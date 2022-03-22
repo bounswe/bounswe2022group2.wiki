@@ -419,6 +419,21 @@
 
 </blockquote>
 </details>
+
+<details><summary>1.2.5. 💬 Chat </summary><blockquote>
+
+
+* 1.2.5.1. The chat features should be unique to the lecture. There is no common chat room for the entire community.
+* 1.2.5.2. Learners can be in contact with lecturers through chat. 
+* 1.2.5.3. The chat should include the feature of creating events.
+* 1.2.5.4. The chat should include a timestamp for each message and the senders' name should be at top of the each message.
+* 1.2.5.5. The sender's name should direct the user to his/her profile page.
+* 1.2.5.6. The chat messages should be stored.
+
+
+</blockquote>
+</details>
+
 </details>
 
 ## 2. Non-Functional Requirements
