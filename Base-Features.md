@@ -4,12 +4,12 @@ This is the list of base features that we have extracted from the project pdf. T
 
 1. Creating notes, annotating, tagging, sharing them
 2. There will be multiple user types
-    1. Educators
-    2. Students
+    1. Lecturers
+    2. Learners
 3. Semantic search feature
 4. Browsing, recommendations
 5. Monitoring progress (charts, etc.)
-6. Teacher reputation
+6. Lecturer reputation
 7. User Profile
 8. Interests and knowledge of the users
 9. Users can follow each other
@@ -28,4 +28,4 @@ This is the list of base features that we have extracted from the project pdf. T
 13. Hyperlinking
 14. W3 Web Annotation Model
 15. Privacy policies and user agreements (such as KVKK)
-16. Account Types => Premium/Free/Freemium users
+16. Account Type => Free users
