@@ -27,8 +27,7 @@
 * **Expertise:** _Expert skill or knowledge; expertness; know-how._
 * **Feedback:** _Evaluative information derived from such a reaction or response._
 * **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
-* **Follow:** _To indicate interest in and establish a connection with (a social media account) so as to keep up with the online content it publishes, as posts, images, or videos._
-* **Guest:** _A user who receives the hospitality of a website, app, etc without an account._
+* **Follow:** _To having a contact with Users and get in touch more easily_
 * **Highlight:** _To emphasize or make prominent._
 * **Inactivity:** _Lack of app use or interaction for a continuous amount of time._
 * **Incomplete:** _A temporary grade indicating that a student has not fulfilled one or more of the essential requirements for a course._
@@ -40,25 +39,28 @@
 * **Lecture:** _A single piece of course that contains learning materials that will be used together. _
 * **Link:** _An object, as text or graphics, linked through hypertext to a document, another object, etc._
 * **Log out:** _Go through the procedures to conclude use of a computer, database, or system._
+* **Message:** _A piece of information that is sent through Channel which contains letters and emojis._
 * **Milestone:** _A significant point of progress that is reached in a course._
-* **Note** _A brief comment or explanation._
-* **Notification** _a written or printed matter that gives notice._
-* **Password** _A sequence of characters required for access to a computer system._
-* **Poll** _List of questions with options to choose from and no correct answer._
-* **Privacy** _The quality or state of being apart from company or observation_
-* **Private** _A piece of information that can only be seen by chosen users._
-* **Profile Page** _A general view of the online identity with the accumulated experiences throughout the application_
-* **Protocol** _A set of conventions governing the treatment and the formatting of data in an electronic communications system_
-* **Public** _A piece of information that can be seen by all users_
-* **Quiz** _A short test containing questions with a determined correct answer._
-* **Score** _An account or reckoning originally kept by making marks on a tally_
-* **Section** _A single piece of indivisible lecture content like a pdf file, text, or video._
-* **Security** _Various ways of protecting a computer's internet account and files from intrusion by an outside party_
-* **Semantic Search** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results_
-* **Sign up** _To sign one's name to a contract in order to obtain, do, or join something_
-* **Tag** _Something used for identification or location_
-* **Typeface** _Design of the lettering that can include variation in size, weight, slope, width etc._
-* **User** _A person utilizing the application_
+* **Note:** _A brief comment or explanation._
+* **Notification:** _a written or printed matter that gives notice._
+* **Password:** _A sequence of characters required for access to a computer system._
+* **Poll:** _List of questions with options to choose from and no correct answer._
+* **Privacy:** _The quality or state of being apart from company or observation_
+* **Private:** _A piece of information that can only be seen by chosen users._
+* **Profile Page:** _A general view of the online identity with the accumulated experiences throughout the application_
+* **Protocol:** _A set of conventions governing the treatment and the formatting of data in an electronic communications system_
+* **Public:** _A piece of information that can be seen by all users_
+* **Quiz:** _A short test containing questions with a determined correct answer._
+* **Score:** _An account or reckoning originally kept by making marks on a tally_
+* **Section:** _A single piece of indivisible lecture content like a pdf file, text, or video._
+* **Security:** _Various ways of protecting a computer's internet account and files from intrusion by an outside party_
+* **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
+* **Sender:** _Who sends a Message._
+* **Sign up:** _To sign one's name to a contract in order to obtain, do, or join something_
+* **Tag:** _Something used for identification or location_
+* **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._
+* **Timestamp:** _A record that shows the time at which something happened or was done._
+* **User:** _A person utilizing the application_
 
 ***
 
@@ -423,7 +425,7 @@
 <details><summary>1.2.5. 💬 Chat </summary><blockquote>
 
 
-* 1.2.5.1. The chat features should be unique to the lecture. There is no common chat room for the entire community.
+* 1.2.5.1. The chat features should be unique to the lecture. There is no common channel for the entire community.
 * 1.2.5.2. Learners can be in contact with lecturers through chat. 
 * 1.2.5.3. The chat should include the feature of creating events.
 * 1.2.5.4. The chat should include a timestamp for each message and the senders' name should be at top of the each message.
