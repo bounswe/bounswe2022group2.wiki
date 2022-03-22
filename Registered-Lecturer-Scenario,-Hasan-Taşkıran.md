@@ -33,20 +33,20 @@ Hasan is an experienced mobile app developer. He has various experiences in diff
 ## Scenario
 1) To begin, he launches the application.
 3) The application navigates him to the home page after the launch.
-4) Then he clicks the "Add Lecture" button.
-5) He then is navigated to the "Lecture Creation Page".
-6) He fills the lecture information, including the name, description, requirements, and other elements.
-7) Finally, he creates the lecture.
+4) Then he clicks the "Add Course" button.
+5) He then is navigated to the "Course Creation Page".
+6) He fills the course information, including the name, description, requirements, and other elements.
+7) Finally, he creates the course.
 
 ## Acceptance Criteria
 * 1.1.1.2 
      * Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
 * 1.1.3.2.1 
-     * Lecturer shall state the lectures topic in a specified field for browsing and searching purposes.
-     * Lecturers shall create “sections” under lectures.
-     * Sections shall deliver lecture material in text, visuals, and embedded videos.
+     * Lecturer shall state the courses topic in a specified field for browsing and searching purposes.
+     * Lecturers shall create “sections” under courses.
+     * Sections shall deliver course material in text, visuals, and embedded videos.
      * Lecturers shall be able to edit material in sections in an online, in-platform editor.
      * Lecturer should be able to group sections under “chapters”.
 * 1.1.3.2.2
-     * Lecturer should be able to set his/her lecture as private or public.
+     * Lecturer should be able to set his/her course as private or public.
      * Lecturer should be able to set his/her sections as private or public.
