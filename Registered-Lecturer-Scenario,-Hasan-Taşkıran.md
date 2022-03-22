@@ -14,20 +14,20 @@
 </pre>
 
 ## User Story
-Hasan is an experienced mobile app developer. He has various experiences in different companies previously and currently working in a company as a full time mobile app developer. Contrary to what is believed about software developers, he is an extrovert and social person. In time off from work, he wants to share his knowledge, some programming tips with junior developers. Since he has a busy business life, he wants to share what he knows in the easiest and fastest way without having to allocate so much time. He cannot allocate enough time to prepare, record, edit and share lecture videos. Just because of this, he cannot use some popular educational platforms that allow lecturers to share lecture videos and students to watch them. He is using our app since he can easily collect his notes, tips, explanations in time and share them whenever they are ready with the students as a lecture.
+Hasan is an experienced mobile app developer. He has various experiences in different companies previously and currently working in a company as a full time mobile app developer. Contrary to what is believed about software developers, he is an extrovert and social person. In time off from work, he wants to share his knowledge, some programming tips with junior developers. Since he has a busy business life, he wants to share what he knows in the easiest and fastest way without having to allocate so much time. He cannot allocate enough time to prepare, record, edit and share course videos. Just because of this, he cannot use some popular educational platforms that allow lecturers to share course videos and learners to watch them. He is using our app since he can easily collect his notes, tips, explanations in time and share them whenever they are ready with the learners as a course.
 
 ## Goals
-- He wants to create notes, explanations about lecture topics whenever he is available and store them privately.
-- After enough notes and explanations are accumulated and being revised, he wants to publicly share them with the students as lectures.
-- He also aims to create some optional quizzes for the students to evaluate themselves and also the lecture itself.
-- Since he is already a lecturer in the app and gained some reputation, he wants to take his students to an even higher level.
-- According to the data of the previous lectures/quizzes, he detects the weak points of the students and focuses to increase the quality of those parts by detailing them.
+- He wants to create notes, explanations about course topics whenever he is available and store them privately.
+- After enough notes and explanations are accumulated and being revised, he wants to publicly share them with the learners as courses.
+- He also aims to create some optional quizzes for the learners to evaluate themselves and also the course itself.
+- Since he is already a lecturer in the app and gained some reputation, he wants to take his learners to an even higher level.
+- According to the data of the previous courses/quizzes, he detects the weak points of the learners and focuses to increase the quality of those parts by detailing them.
 
 ## Pre-Conditions
 - He has already signed up, has an account, and a filled profile.
 - He has logged in to the app so that the initial screen he saw is the home screen.
-- He has experience in most of the features of the app like creating notes, lectures, and so on.
-- He is actively using the app, he already has some lectures, students, and reputation from them. 
+- He has experience in most of the features of the app like creating notes, courses, and so on.
+- He is actively using the app, he already has some courses, learners, and reputation from them. 
 
 
 ## Scenario
