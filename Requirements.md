@@ -234,15 +234,15 @@
 
 <details><summary>1.1.3.1. User-User Interaction</summary>
 
-* Users shall see each others profiles. 
+* 1.1.3.1.1. Users shall see each others profiles. 
 
-* Users shall be able to track each other.
+* 1.1.3.1.2. Users shall be able to track each other.
 
-* Users shall see information regarding people they track such as tracked persons profile, achievements, and activities.
+* 1.1.3.1.3. Users shall see information regarding people they track such as tracked persons profile, achievements, and activities.
 
-* Users shall share notes with each other.
+* 1.1.3.1.4. Users shall share notes with each other.
 
-* Users shall be able to organize meetings by specifying 3 fields: 
+* 1.1.3.1.5. Users shall be able to organize meetings by specifying 3 fields: 
 
 1. duration
 2. place
