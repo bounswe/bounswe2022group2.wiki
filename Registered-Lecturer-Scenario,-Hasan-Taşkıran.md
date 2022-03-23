@@ -50,3 +50,15 @@ Hasan is an experienced mobile app developer. He has various experiences in diff
 * 1.1.3.2.2
      * Lecturer should be able to set his/her course as private or public.
      * Lecturer should be able to set his/her sections as private or public.
+
+## Mock-up
+1. He has already created an account and logged in.<br/>
+2. In the home page, he clicks 'Add Course' link.<br/>
+![l1](https://user-images.githubusercontent.com/36857236/159791826-140b72bb-2ad5-49f0-8561-a812408b6dbd.PNG)<br/>
+3. After seeing the initial 'Course Creating Page'...<br/>
+![l2](https://user-images.githubusercontent.com/36857236/159791942-a471b9bd-648c-472b-92db-59eb26a40231.PNG)<br/>
+3.(continued) ...he fills the page with desired information.<br/>
+![l3](https://user-images.githubusercontent.com/36857236/159792024-063c5bcf-4842-47ce-896c-b3afc64ab812.png)<br/>
+4. After filling the page, he clicks on 'Create Course!' button. After the click, webpage feedbacks Hasan that the course creation process is successful via a pop-up.<br/>
+![l4](https://user-images.githubusercontent.com/36857236/159792646-0454b789-0ba3-466d-a85e-a177ae2ffa40.png)
+
