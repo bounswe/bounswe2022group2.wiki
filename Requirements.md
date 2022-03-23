@@ -254,66 +254,66 @@
 
 <details><summary> 1.1.3.2.1. Creating Lectures</summary>
 
-* Lecturer shall state the lectures topic in a specified field for browsing and searching purposes.
+* 1.1.3.2.1.1. Lecturer shall state the lectures topic in a specified field for browsing and searching purposes.
 
-* Lecturers shall create “sections” under lectures.
+* 1.1.3.2.1.2. Lecturers shall create “sections” under lectures.
 
-* Sections shall deliver lecture material in text, visuals, and embedded videos.
+* 1.1.3.2.1.3. Sections shall deliver lecture material in text, visuals, and embedded videos.
 
-* Lecturers shall be able to edit material in sections in an online, in-platform editor.
+* 1.1.3.2.1.4. Lecturers shall be able to edit material in sections in an online, in-platform editor.
 
-* Lecturer should be able to group sections under “chapters”.
+* 1.1.3.2.1.5. Lecturer should be able to group sections under “chapters”.
 
 </details>
 
 <details><summary>1.1.3.2.2. Editing Lectures</summary>
 
-* Lecturer shall be able to edit lectures by adding new sections or/and chapters.
+* 1.1.3.2.2.1. Lecturer shall be able to edit lectures by adding new sections or/and chapters.
 
-* Lecturer shall be able to edit existing sections.
+* 1.1.3.2.2.2. Lecturer shall be able to edit existing sections.
 
-* Lecturer should be able to set his/her lecture as private or public.
+* 1.1.3.2.2.3. Lecturer should be able to set his/her lecture as private or public.
 
-* Lecturer should be able to set his/her sections as private or public.
+* 1.1.3.2.2.4. Lecturer should be able to set his/her sections as private or public.
 
 </details>
 
 <details><summary> 1.1.3.2.3. Taking Lectures</summary>
 
-* User shall see the content within sections as lecturer intended.
+* 1.1.3.2.3.1. User shall see the content within sections as lecturer intended.
 
-* Users shall navigate between sections.
+* 1.1.3.2.3.2. Users shall navigate between sections.
 
-* Users shall see which sections they completed clearly.
+* 1.1.3.2.3.3. Users shall see which sections they completed clearly.
 
-* Users shall be notified type of the poll they are taking beforehand.
+* 1.1.3.2.3.4. Users shall be notified type of the poll they are taking beforehand.
 
-* Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
+* 1.1.3.2.3.5. Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
 
-* Users shall be able to rate lectures. 
+* 1.1.3.2.3.6. Users shall be able to rate lectures. 
 
-* Lectures shall include a communication channel where user can interact with other users and the lecturer. This channel is to be defined.
+* 1.1.3.2.3.7. Lectures shall include a communication channel where user can interact with other users and the lecturer. This channel is to be defined.
 
 </details>
 
 <details><summary> 1.1.3.2.4. Taking Notes</summary>
 
-* Users shall create notes.
+* 1.1.3.2.4.1. Users shall create notes.
 
-* Notes shall link to each other.
+* 1.1.3.2.4.2. Notes shall link to each other.
 
-* Users shall annotate lecture content by matching them to notes.
+* 1.1.3.2.4.3. Users shall annotate lecture content by matching them to notes.
 
 </details>
 <details><summary> 1.1.3.2.5. Community Events</summary>
 
-* Users who are qualified as lecturers shall create community events.
+* 1.1.3.2.5.1. Users who are qualified as lecturers shall create community events.
 
-* These events shall include currently enrolled students.
+* 1.1.3.2.5.2. These events shall include currently enrolled students.
 
-* These events are only specified to various courses.
+* 1.1.3.2.5.3. These events are only specified to various courses.
 
-* These events have a specific date, duration and limit for the number of participants.
+* 1.1.3.2.5.4. These events have a specific date, duration and limit for the number of participants.
 
 </details>
 
@@ -321,18 +321,18 @@
 
 <details><summary> 1.1.3.3 Browsing</summary>
 
-* Users shall browse lectures specifically recommended to themselves.
+* 1.1.3.3.1 Users shall browse lectures specifically recommended to themselves.
 
-* Users shall search and sort lectures according to lecture’s: 
+* 1.1.3.3.2 Users shall search and sort lectures according to lecture’s: 
 
 1. Lecturer
 2. Subjects
 3. Name
 4. Rating
 
-* Users shall search for each other using usernames.
+* 1.1.3.3.3 Users shall search for each other using usernames.
 
-* Users should search for each other using full names.
+* 1.1.3.3.4 Users should search for each other using full names.
 
 </details>
 
