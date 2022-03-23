@@ -14,7 +14,7 @@
 </pre>
 
 ## User Story
-Hasan is an experienced mobile app developer. He has various experiences in different companies previously and currently working in a company as a full time mobile app developer. Contrary to what is believed about software developers, he is an extrovert and social person. In time off from work, he wants to share his knowledge, some programming tips with junior developers. Since he has a busy business life, he wants to share what he knows in the easiest and fastest way without having to allocate so much time. He cannot allocate enough time to prepare, record, edit and share course videos. Just because of this, he cannot use some popular educational platforms that allow lecturers to share course videos and learners to watch them. He is using our app since he can easily collect his notes, tips, explanations in time and share them whenever they are ready with the learners as a course.
+Hasan is an experienced mobile app developer. He has various experiences in different companies previously and currently working in a company as a full time mobile app developer. Contrary to what is believed about software developers, he is an extrovert and social person. In time off from work, he wants to share his knowledge, some programming tips with junior developers. Since he has a busy business life, he wants to share what he knows in the easiest and fastest way without having to allocate so much time. He cannot allocate enough time to prepare, record, edit and share course videos. Just because of this, he cannot use some popular educational platforms that allow lecturers to share course videos and learners to watch them. He is using our application's website since he can easily collect his notes, tips, explanations in time and share them whenever they are ready with the learners as a course.
 
 ## Goals
 - He wants to create notes, explanations about course topics whenever he is available and store them privately.
@@ -25,8 +25,8 @@ Hasan is an experienced mobile app developer. He has various experiences in diff
 
 ## Pre-Conditions
 - He has already signed up, has an account, and a filled profile.
-- He has logged in to the app so that the initial screen he saw is the home screen.
-- He has experience in most of the features of the app like creating notes, courses, and so on.
+- He has logged in to the our web app so that the initial screen he saw is the home screen.
+- He has experience in most of the features like creating notes, courses, and so on.
 - He is actively using the app, he already has some courses, learners, and reputation from them. 
 
 
