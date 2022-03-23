@@ -54,3 +54,21 @@ Ezgi Ece has been a lecturer for the last 20 years at Bogazici University. She h
 
      * These events have a specific date, duration and limit for the number of participants.  
 
+## Mockup  
+1) She has already launched the website and has navigated to the course page.
+![ComEvent1](https://user-images.githubusercontent.com/56553280/159634263-d7bd0ada-251f-4087-98ae-40c33954c9f2.png) 
+
+2) She clicks the chat button to view the chat for the course.
+![ComEvent2](https://user-images.githubusercontent.com/56553280/159634274-73edba76-8bb0-4110-b585-55923970e122.png)
+
+3) She clicks the "Create Community Event" button.
+4) Application launches a dialog that asks for location, date, duration and participant limit.
+![ComEven3](https://user-images.githubusercontent.com/56553280/159634282-903637e5-3fef-4c55-a90c-5c7ba2da8be8.png)
+
+5) She fills in the fields with the relevant information and clicks "Create Event".
+![ComEven4](https://user-images.githubusercontent.com/56553280/159634296-9dfb7811-0518-4ee5-ac29-07c8d9cc3a7f.png)
+
+6) The event is created and displayed on the course info page.
+![ComEvent5](https://user-images.githubusercontent.com/56553280/159634305-1416fa5e-7e95-41b2-8412-1a2e738283a8.png)
+
+
