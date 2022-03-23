@@ -32,7 +32,7 @@ Ai is a highschool student who has been going to golfing with her parents and ad
 
 
 ## Scenario
-1. She has already downloaded the app. Initially, she launches the app.
+1. Initially, she opens the website.
 2. In the login page, she clicks "Create a New Account" button to create a new account.
 3. She fills the required information, makes his profile private and reads and accepts the privacy policy.
 4. The system sends a verification email to the given email address. 
@@ -46,7 +46,7 @@ Ai is a highschool student who has been going to golfing with her parents and ad
 12. During the learning progress, she takes notes and annotates them. 
 13. At the end of the first part of the course, she takes a quiz.
 14. She earns one badge from the lecturer because she finished the first part of the course.
-15. To see this badge, she clicks the "Profile" button and then clicks the "Badges" button.
+15. To see this badge, she clicks the "Profile" button.
 16. Finally, she can see her first badge here.
 
 ## Acceptance Criteria
@@ -119,7 +119,7 @@ Ai is a highschool student who has been going to golfing with her parents and ad
 14. She earns one badge from the lecturer because she finished the first part of the course.
 <img width="944" alt="13" src="https://user-images.githubusercontent.com/68481602/159770269-c936d987-df7d-4a1b-a261-9eff4bdaea38.png">
 
-15. To see this badge, she clicks the "Profile" button and then clicks the "Badges" button.
+15. To see this badge, she clicks the "Profile" button.
 <img width="940" alt="14" src="https://user-images.githubusercontent.com/68481602/159770298-edc6a8ed-74df-4fb9-ae77-387bef2f7cf4.png">
 
 16. Finally, she can see her first badge here.
