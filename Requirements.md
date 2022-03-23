@@ -242,11 +242,7 @@
 
 * 1.1.3.1.4. Users shall share notes with each other.
 
-* 1.1.3.1.5. Users shall be able to organize meetings by specifying 3 fields: 
-
-1. duration
-2. place
-3. date
+* 1.1.3.1.5. Users shall be able to organize meetings by specifying 3 fields: duration, place, date.
 
 </details>
 
@@ -323,12 +319,7 @@
 
 * 1.1.3.3.1 Users shall browse lectures specifically recommended to themselves.
 
-* 1.1.3.3.2 Users shall search and sort lectures according to lecture’s: 
-
-1. Lecturer
-2. Subjects
-3. Name
-4. Rating
+* 1.1.3.3.2 Users shall search and sort lectures according to lecture’s: Lecturer, Subjects, Name, Rating.
 
 * 1.1.3.3.3 Users shall search for each other using usernames.
 
