@@ -338,7 +338,7 @@
 
 * 1.1.4.1.2. Lectures shall contain sections either as a group of chapters or as individual sections, each having their own titles.
 
-* 1.1.4.1.3. Sections shall contain a single text or video.
+* 1.1.4.1.3. Sections shall contain texts and hyperlinks within the texts.
 
 * 1.1.4.1.4. Lectures shall have 2 sections named “Introduction” and “Events” that cannot be part of any chapter.
 
