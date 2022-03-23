@@ -78,3 +78,49 @@ Ai is a highschool student who has been in awe of CGI in movies and games. Her a
 
 * 1.1.2.1.11. Achievements
      * Achievements earned from the courses shall be displayed in the achievements section of the profile page.
+
+## Mockup  
+1. She has already downloaded the app. Initially, she launches the app.
+<img width="793" alt="1" src="https://user-images.githubusercontent.com/68481602/159768813-a49e87ca-35cd-410e-a597-aebc94194fd2.png">
+
+2. In the login page, she clicks "Create a New Account" button to create a new account.
+<img width="622" alt="2" src="https://user-images.githubusercontent.com/68481602/159769661-2c310e33-35cf-401b-802b-80bfecf9d988.png">
+
+3. She fills the required information, makes his profile private and reads and accepts the privacy policy.
+<img width="620" alt="3" src="https://user-images.githubusercontent.com/68481602/159769686-60d8b1e1-d111-49df-8da5-b3d04d8400ae.png">
+
+4. The system sends a verification email to the given email address. 
+<img width="943" alt="4" src="https://user-images.githubusercontent.com/68481602/159769711-04f478ac-a54c-415f-ab8c-d74148b689b8.png">
+
+5. She verifies her email address and logins into her account.
+6. At the first login, she have to select one or more topic that she interests. System directs her to the home page.
+<img width="947" alt="5" src="https://user-images.githubusercontent.com/68481602/159769777-f25d28c5-e3aa-47e2-98f1-2462e4f6ce84.png">
+
+7. At the home page, she clicks the search button and types a lecturer name.
+<img width="943" alt="6" src="https://user-images.githubusercontent.com/68481602/159769825-c6c5bff8-2d31-4915-a4be-d8a341766aaa.png">
+<img width="944" alt="7" src="https://user-images.githubusercontent.com/68481602/159769856-cbf1f0d0-b422-4c5b-b03d-637c3b2b0474.png">
+
+8. She reads the learner feedbacks about the courses the lecturer profile.
+9. She chooses and enrolls one of the courses which she is looking for.
+<img width="943" alt="8" src="https://user-images.githubusercontent.com/68481602/159769997-6ba3d001-e643-41f4-866a-514a10b30ce1.png">
+
+10. She accesses this course under the "Enrolled Courses" page.
+<img width="945" alt="9" src="https://user-images.githubusercontent.com/68481602/159770073-3d14d6f8-9b31-47fc-9b58-b689402004fd.png">
+
+11. She starts to learn the topic from the course contents.
+<img width="944" alt="10" src="https://user-images.githubusercontent.com/68481602/159770134-d3b455ca-2807-4e12-81a3-9da0e37ebf1a.png">
+
+12. During the learning progress, she takes notes and annotates them. 
+<img width="955" alt="11" src="https://user-images.githubusercontent.com/68481602/159770159-f8fd4c7a-d05e-4520-9cec-7b7dccc533c0.png">
+
+13. At the end of the first part of the course, she takes a quiz.
+<img width="944" alt="12" src="https://user-images.githubusercontent.com/68481602/159770203-c12cbdc6-9510-48fd-8e92-cafdaf8ff88e.png">
+
+14. She earns one badge from the lecturer because she finished the first part of the course.
+<img width="944" alt="13" src="https://user-images.githubusercontent.com/68481602/159770269-c936d987-df7d-4a1b-a261-9eff4bdaea38.png">
+
+15. To see this badge, she clicks the "Profile" button and then clicks the "Badges" button.
+<img width="940" alt="14" src="https://user-images.githubusercontent.com/68481602/159770298-edc6a8ed-74df-4fb9-ae77-387bef2f7cf4.png">
+
+16. Finally, she can see her first badge here.
+<img width="948" alt="15" src="https://user-images.githubusercontent.com/68481602/159770321-d213a1b5-d4ad-444d-9638-910dd628bdb7.png">
