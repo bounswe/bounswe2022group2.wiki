@@ -65,6 +65,8 @@ Action items are listed in the order they were discussed during the meeting.
 | 9 | Revising/updating privacy requirements and control of the correct usage of words   | Egemen | 22.03.2022 Tuesday 10:00 | [#53](https://github.com/bounswe/bounswe2022group2/issues/53)|
 | 10 | Determining Chat Requirements | Hasan Can | 21.03.2022 Monday 23:59 | [#55](https://github.com/bounswe/bounswe2022group2/issues/55)|
 | 11 | Creating Community Event Requirement | Ecenur | 21.03.2022 Monday 23:59 | [#41](https://github.com/bounswe/bounswe2022group2/issues/41)|
-| 12 | Creating Lecturer Creates Community Event Scenario | Ecenur, Ezgi, Hasan Can | 21.03.2022 Monday 23:59 | [#50](https://github.com/bounswe/bounswe2022group2/issues/50)|
+| 12 | Creating Lecturer Creates Community Event Scenario and mockup | Ecenur, Ezgi, Hasan Can | 21.03.2022 Monday 23:59 | [#50](https://github.com/bounswe/bounswe2022group2/issues/50)|
+| 13 | Determining Chat Requirements | Hasan Can | 22.03.2022 Tuesday 10:00 | [#55](https://github.com/bounswe/bounswe2022group2/issues/55)|
+| 14 | Revising/updating privacy requirements and control of the correct usage of words | Egemen | 22.03.2022 Tuesday 11:00 | [#53](https://github.com/bounswe/bounswe2022group2/issues/53)|
 
 
