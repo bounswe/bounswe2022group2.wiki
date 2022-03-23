@@ -31,8 +31,8 @@ Hasan is an experienced mobile app developer. He has various experiences in diff
 
 
 ## Scenario
-1) To begin, he launches the application.
-3) The application navigates him to the home page after the launch.
+1) To begin, he opens the application's website.
+3) The website navigates him to the home page after the launch.
 4) Then he clicks the "Add Course" button.
 5) He then is navigated to the "Course Creation Page".
 6) He fills the course information, including the name, description, requirements, and other elements.
