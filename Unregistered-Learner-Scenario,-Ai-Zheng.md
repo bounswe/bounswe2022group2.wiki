@@ -33,7 +33,7 @@ Ai is a highschool student who has been going to golfing with her parents and ad
 
 ## Scenario
 1. Initially, she opens the website.
-2. In the login page, she clicks "Create a New Account" button to create a new account.
+2. In the homepage, she clicks "Sign Up" button to create a new account.
 3. She fills the required information, makes his profile private and reads and accepts the privacy policy.
 4. The system sends a verification email to the given email address. 
 5. She verifies her email address and logins into her account.
@@ -81,13 +81,12 @@ Ai is a highschool student who has been going to golfing with her parents and ad
 
 ## Mockup  
 1. She has already downloaded the app. Initially, she launches the app.
+2. In the homepage, she clicks "Sign Up" button to create a new account.
 <img width="793" alt="1" src="https://user-images.githubusercontent.com/68481602/159768813-a49e87ca-35cd-410e-a597-aebc94194fd2.png">
 
-2. In the login page, she clicks "Create a New Account" button to create a new account.
-<img width="622" alt="2" src="https://user-images.githubusercontent.com/68481602/159769661-2c310e33-35cf-401b-802b-80bfecf9d988.png">
-
 3. She fills the required information, makes his profile private and reads and accepts the privacy policy.
-<img width="620" alt="3" src="https://user-images.githubusercontent.com/68481602/159769686-60d8b1e1-d111-49df-8da5-b3d04d8400ae.png">
+<img width="818" alt="2" src="https://user-images.githubusercontent.com/68481602/159774261-31a6bd1e-4483-4b9f-b03e-2459e9ea924e.png">
+<img width="818" alt="3" src="https://user-images.githubusercontent.com/68481602/159774287-0f3f0bee-8c75-430a-ab5d-e965f6a16dbb.png">
 
 4. The system sends a verification email to the given email address. 
 <img width="943" alt="4" src="https://user-images.githubusercontent.com/68481602/159769711-04f478ac-a54c-415f-ab8c-d74148b689b8.png">
