@@ -76,57 +76,57 @@
 
 <details><summary>1.1.1.1. Signup</summary>
 
-* Guests shall enter their full name, username, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
-* Guests shall check the checkbox which indicates the agreement text of the privacy policy and terms&conditions to be able to signup. It is a required action.
+* 1.1.1.1.1. Guests shall enter their full name, username, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
+* 1.1.1.1.2. Guests shall check the checkbox which indicates the agreement text of the privacy policy and terms&conditions to be able to signup. It is a required action.
 
 </details>
 
 <details><summary>1.1.1.2. Login</summary>
 
-* Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
+* 1.1.1.2.1. Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
 
 </details>
 
 <details><summary>1.1.1.3. Almost Done</summary>
 
-* Users may provide additional information about their birth date, state of education, location, gender just after the signup stage (just before navigating to the home screen).
-* Users may select some lessons, educational topics and titles which they are interested in after the signup stage.
+* 1.1.1.3.1. Users may provide additional information about their birth date, state of education, location, gender just after the signup stage (just before navigating to the home screen).
+* 1.1.1.3.2. Users may select some lessons, educational topics and titles which they are interested in after the signup stage.
 </details>
 
 <details><summary>1.1.1.4. Email Verification</summary>
 
-* A verification code with 2 minutes expiry time will be sent to the email addresses with which users signed up with.
-* Users shall enter those received verification codes to complete the process and verify themselves.
+* 1.1.1.4.1. A verification code with 2 minutes expiry time will be sent to the email addresses with which users signed up with.
+* 1.1.1.4.2. Users shall enter those received verification codes to complete the process and verify themselves.
 </details>
 
 <details><summary>1.1.1.5. Forgot Password</summary>
 
-* Users shall write their email addresses to receive a verification code if they forgot their passwords
-* Users shall write the verification code they received on a new page
-* If the verification code is matched with the sent one, the users will be directed to a new page to reset the old password
-* They shall enter a new password and the old password is replaced with the new one.
+* 1.1.1.5.1. Users shall write their email addresses to receive a verification code if they forgot their passwords
+* 1.1.1.5.2. Users shall write the verification code they received on a new page
+* 1.1.1.5.3. If the verification code is matched with the sent one, the users will be directed to a new page to reset the old password
+* 1.1.1.5.4. They shall enter a new password and the old password is replaced with the new one.
 </details>
 
 
 <details><summary>1.1.1.6. Logout</summary>
 
-* Users shall be able to log out whenever they want from the settings screen.
+* 1.1.1.6.1. Users shall be able to log out whenever they want from the settings screen.
 
 </details>
 
 <details><summary>1.1.1.7. Delete Account</summary>
 
-* Users shall be able to delete their accounts whenever they want from the settings screen.
-* All personalized information about the deleted users have to be anonymized or completely deleted according to the privacy policy that will be determined later on.
+* 1.1.1.7.1. Users shall be able to delete their accounts whenever they want from the settings screen.
+* 1.1.1.7.2. All personalized information about the deleted users have to be anonymized or completely deleted according to the privacy policy that will be determined later on.
 
 </details>
 
 <details><summary>1.1.1.8. Change Password</summary>
 
-* Users shall be able to change their passwords in their profile screen.
-* When a user intents to change his/her password, a verification mail with a code will be sent to the registered email address.
-* Users shall enter those verification codes to verify the password change requests.
-* If this flow is completed successfully, users will be able to replace the old passwords with the ones they newly determined.
+* 1.1.1.8.1. Users shall be able to change their passwords in their profile screen.
+* 1.1.1.8.2. When a user intents to change his/her password, a verification mail with a code will be sent to the registered email address.
+* 1.1.1.8.3. Users shall enter those verification codes to verify the password change requests.
+* 1.1.1.8.4. If this flow is completed successfully, users will be able to replace the old passwords with the ones they newly determined.
 
 </details>
 
