@@ -1,8 +1,6 @@
 # Glossary
 * **Achievement:** _A title or icon associated with a user profile or account that indicates the person's skill or rank in an online community._
 * **Activity:** _Regular use and participation in the application._
-* **Agreement:** _The act of agreeing or of coming to a mutual arrangement._
-* **Alphabetical:** _In the order of the letters of the alphabet._
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
 * **Anonymize:** _To block or eliminate identifying information from test results, data, authorship, etc._
 * **App:** _Acronym of Application._
@@ -17,11 +15,9 @@
 * **Chapter:** _Set of Sections._
 * **Comment:** _A user response to published content on the internet, written in a designated “Comments” section, often below the published content._
 * **Complete:** _To bring to an end; finish._
-* **Completion:** _The state of being completed._
 * **Confirmation:** _The act of making valid or binding by some formal or legal act; sanction; ratify._
 * **Course:** _A prescribed number of chapters, lectures and learning material in a particular field of study._
 * **Delay:** _A period of time by which something is late or postponed._
-* **Editor:** _A program used for writing and revising code, data, or text._
 * **Embedded:** _(of text, images, sound, or code) placed in a computer file, HTML document, software program, or electronic device._
 * **Encrypt:** _To encipher or encode, To convert (a message, information, etc.) into code._
 * **Ethical:** _Pertaining to or dealing with morals or the principles of morality; pertaining to right and wrong in conduct._
@@ -47,10 +43,8 @@
 * **Notification:** _a written or printed matter that gives notice._
 * **Password:** _A sequence of characters required for access to a computer system._
 * **Poll:** _List of questions with options to choose from and no correct answer._
-* **Privacy:** _The quality or state of being apart from company or observation._
 * **Private:** _A piece of information that can only be seen by chosen users._
 * **Profile Page:** _A general view of the online identity with the accumulated experiences throughout the application._
-* **Protocol:** _A set of conventions governing the treatment and the formatting of data in an electronic communications system._
 * **Public:** _A piece of information that can be seen by all users._
 * **Quiz:** _A short test containing questions with a determined correct answer._
 * **Score:** _An account or reckoning originally kept by making marks on a tally._
@@ -60,8 +54,7 @@
 * **Sender:** _Who sends a Message._
 * **Sign up:** _To join an App, first step to involve in._
 * **Tag:** _Something used for identification or location._
-* **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._
-* **Timestamp:** _A record that shows the time at which something happened or was done._
+* **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._._
 * **User:** _A person utilizing the application._
 
 ***
