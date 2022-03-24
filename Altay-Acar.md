@@ -73,6 +73,15 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Documenting the results of our research on W3 Web Annotation Data Model|1h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
 </details>
 
+<details open><summary>Week 3</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #3|2h|Meeting|[Meeting Notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
+|Research on Figma and its tools to create mockups|1h 30m|Research|Link unavailable|
+|Creating templates for profile page and homepage|2h 30m|Design|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/52)|
+|Providing mockups for the [unregistered user scenario](https://github.com/bounswe/bounswe2022group2/wiki/Unregistered-Learner-Scenario,-Ai-Zheng)|3h|Design|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/54)|
+</details>
 
 ***
 
