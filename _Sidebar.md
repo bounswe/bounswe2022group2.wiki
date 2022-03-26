@@ -66,3 +66,9 @@
   * [Unregistered Learner Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Unregistered-Learner-Scenario,-Ai-Zheng)
   * [Creating Event Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Lecturer-Creates-Community-Event-Scenario,-Ezgi-Ece-Smith)
 </details>
+
+## 📈 Diagrams
+  
+  * [Class Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Class-Diagram)
+
+</details>
