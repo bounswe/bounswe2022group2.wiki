@@ -86,7 +86,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Research on W3 Web Annotation Model|1h|Research-W3 Web Annotation Model|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
 </details>
 
-<details open><summary>Week 3</summary>
+<details><summary>Week 3</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
