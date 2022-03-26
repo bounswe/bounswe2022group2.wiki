@@ -98,6 +98,14 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Reviewed the non-registered learner scenario|40 min|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/47)|
 </details>
 
+<details open><summary>Week 4</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meetings (Wednesday and Thursday) - Week #4|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
+|Revised the authentication requirements section according to the feedbacks|1h 10m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/57)|
+</details>
+
 ***
 
 
