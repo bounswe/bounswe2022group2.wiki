@@ -69,14 +69,14 @@
 
 <details><summary>1.1.1.1. Signup</summary>
 
-* 1.1.1.1.1. Guests shall enter their full name, username, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
+* 1.1.1.1.1. Guests shall enter their username, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
 * 1.1.1.1.2. Guests shall check the checkbox which indicates the agreement text of the privacy policy and terms&conditions to be able to signup. It is a required action.
 
 </details>
 
 <details><summary>1.1.1.2. Login</summary>
 
-* 1.1.1.2.1. Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
+* 1.1.1.2.1. Users shall provide their username/email and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
 
 </details>
 
@@ -404,7 +404,7 @@
 
 <details><summary>1.2.6. 🏁 Almost Done </summary><blockquote>
 
-* 1.2.6.1. System shall allow users to optionally provide additional information about their birth date, state of education, location, gender just after the signup stage.
+* 1.2.6.1. System shall allow users to optionally provide additional information about their full names, birth date, state of education, location, gender just after the signup stage.
 * 1.2.6.2. System should allow users to select some lessons, educational topics, and titles which they are interested in in the almost done stage.
 
 </blockquote>
