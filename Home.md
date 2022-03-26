@@ -52,3 +52,9 @@ You can see the details of our communication plan by clicking [this link](https:
     * [Registered Lecturer Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Registered-Lecturer-Scenario,-Hasan-Ta%C5%9Fk%C4%B1ran)
     * [Unregistered Learner Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Unregistered-Learner-Scenario,-Ai-Zheng)
     * [Creating Event Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Lecturer-Creates-Community-Event-Scenario,-Ezgi-Ece-Smith)
+
+## 📈 Diagrams
+  
+  * [Class Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Class-Diagram)
+
+</details>
