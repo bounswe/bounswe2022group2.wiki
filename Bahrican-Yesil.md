@@ -104,6 +104,9 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |-----|:--------:|------:|--------:|
 |Attended to the weekly meetings (Wednesday and Thursday) - Week #4|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
 |Revised the authentication requirements section according to the feedbacks|1h 10m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/57)|
+|Creating a meeting schedule and adding it to the communication plan|1h|Weekly Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/59)|
+|Creating the initial version of the user class diagram and researching the diagram tools|1h 40m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/60)|
+|Creating the initial version of the token class diagram|40m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/61)|
 </details>
 
 ***
