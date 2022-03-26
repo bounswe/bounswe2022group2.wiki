@@ -76,7 +76,7 @@
 
 <details><summary>1.1.1.2. Login</summary>
 
-* 1.1.1.2.1. Users shall provide their username/email and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
+* 1.1.1.2.1. Users shall provide their usernameand passwords to be able to login if they logged out or they are kicked out due to long inactivity.
 
 </details>
 
