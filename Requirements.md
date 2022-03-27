@@ -1,6 +1,6 @@
 # Glossary
 * **Achievement:** _Earnable success token that displays the completion of a course or other general accomplishments._
-* **Activity:** _User behaviour including creating on enrolling in courses, earning badges and achievements. Displayed on user profile for public users_
+* **Activity:** _User behaviour including creating on enrolling in courses, earning badges and achievements. Displayed on user profile for public users._
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
 * **Authentication:** _The act or process of establishing identity and verifying permission to access an electronic device or computer network._
 * **Avatar:** _A static image that acts as a visual representation for the user._
@@ -13,14 +13,16 @@
 * **Evaluation:** _Rating and feedback given about lectures by users who participated as learners._
 * **Event:** _In-person meetings organised by the lecturer of a course, displayed on the course page. Includes geolocation, date, duration and person capacity. _
 * **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
-* **Follow:** _To having a contact with Users and get in touch more easily_
+* **Follow:** _Establish contact with another user in order to get in touch more easily and view their activities._
 * **Highlight:** _To emphasize or make prominent._
 * **Inactivity:** _Lack of app use or interaction for a continuous amount of time._
 * **Incomplete:** _A temporary grade indicating that a student has not fulfilled one or more of the essential requirements for a course._
 * **Interaction:** _Communication or direct involvement with someone or something._
 * **Interface:** _Graphic display of the application that makes it easier for use._
 * **Knowledge base:** _A store of information or data that is available to draw on._
+* **Learner:**
 * **Lecture:** _A single piece of course that contains learning materials that will be used together._
+* **Lecturer:**
 * **Message:** _A piece of information that is sent through Channel which contains letters and emojis._
 * **Milestone:** _A significant point of progress that is reached in a course._
 * **Note:** _A text of comment or explanation created by the user._
@@ -34,7 +36,6 @@
 * **Score:** _An account or reckoning originally kept by making marks on a tally._
 * **Section:** _A single piece of indivisible lecture content like a pdf file, text, or video._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
-* **Sign up:** _To join an App, first step to involve in._
 * **Tag:** _Something used for identification or location._
 * **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._._
 * **User:** _A person utilizing the application._
