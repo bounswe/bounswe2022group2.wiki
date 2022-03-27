@@ -7,7 +7,6 @@
 * **Badge:** _Earnable success token that displays accomplishments within a course, created by the lecturer._
 * **Bio:** _A short text field edited by the user that is displayed on the user profile page._ 
 * **Channel:** _Communication platform provided within the course in order for the learners and the lecturer to interact._
-* **Chapter:** _Set of Sections._
 * **Comment:** _A text of feedback provided with the rating when evaluating a course._
 * **Course:** _A prescribed number of chapters, lectures and learning material in a particular field of study._
 * **Evaluation:** _Rating and feedback given about lectures by users who participated as learners._
@@ -31,7 +30,6 @@
 * **Public:** _A piece of information that can be seen by all users._
 * **Quiz:** _A short test containing questions with a determined correct answer._
 * **Reputation** _Overall representation of how well a user's courses have been rated._
-* **Section:** _A single piece of indivisible lecture content like a pdf file, text, or video._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
 * **Tag:** _Label used to categorize or identify content._
 * **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._._
