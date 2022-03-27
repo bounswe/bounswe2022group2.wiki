@@ -76,3 +76,11 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Reviewed the [registered lecturer scenario](https://github.com/bounswe/bounswe2022group2/wiki/Registered-Lecturer-Scenario,-Hasan-Taşkıran)|50 minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/42)
 |Reviewed chat requirements|20 minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/55)
 </details>
+<details><summary>Week 4</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the 4th meeting with the team|1 hour|Communication|[Meeting #4 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))|
+|Documented meeting notes - week #4|2 hours|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/64)|
+|Determined admin requirements|-|Documentation|-
