@@ -70,7 +70,7 @@ _Note:_ It was nice to meet everyone this week, hopefully, we'll make a good tea
 
 </details>
 
-<details open><summary>Week 3</summary>
+<details><summary>Week 3</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 
@@ -81,7 +81,18 @@ _Note:_ It was nice to meet everyone this week, hopefully, we'll make a good tea
 |Created wiki page for community event scenario and linked in relevant places | 30 minutes | Scenario & Mockups, Documentation |
 | Created issue and reviewed / commented under issues | 1hr+ | Review, Communication |  
 | Revised glossary terms | 2 hours | Enhancement, Requirements, Documentation |
+| Reviewed mockups and other user scenarios, made suggestions | 45 minutes | Scenario & Mockup, Review| 
 
 _Note:_ We decided to create the entire scenario together instead of dividing the work. Both of us worked on all aspects, incuding persona, user story, goals, scenario steps and acceptance criteria. 
 
+</details>
+
+<details><summary>Week 4</summary>  
+
+|Task|Duration|Type|  
+|-----|:--------:|:------:|  
+|Attended weekly meeting #4 | 2 hours | Communication - Team Meeting |  
+| Revised glossary terms | 2 hours | Enhancement, Requirements, Documentation |  
+|Researched use case diagrams, tried out 2 tools | 1 hour | Research, Learning |  
+|Reviewed changes made to improvements | | Review / Enhancement |  
 </details>
