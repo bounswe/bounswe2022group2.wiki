@@ -366,8 +366,8 @@
 
 <details><summary>1.2.7. 🗑️ Delete Account </summary><blockquote>
 
-* 1.1.1.7.1. System shall allow users to delete their accounts whenever they want from the settings screen.
-* 1.1.1.7.2. All personalized information about the deleted users have to be anonymized or completely deleted according to the privacy policy that will be determined later on.
+* 1.2.7.1. System shall allow users to delete their accounts whenever they want from the settings screen.
+* 1.2.7.2. All personalized information about the deleted users have to be anonymized or completely deleted according to the privacy policy that will be determined later on.
 
 </blockquote>
 </details>
@@ -391,9 +391,7 @@
      * 2.2.1.1 A well-defined explanation about how users data will be used must be given to users.
      * 2.2.1.2 Users must agree to the Privacy Policy and User Agreement.
      * 2.2.1.3 If any change happens in the policy, users must be notified about it. 
-* 2.2.2. Users should be able to decide who can see their profiles.
-* 2.2.3. Users should be able to block other users.
-* 2.2.4. Lectures can be private or public. If a lecture is private, its content should not be visible to every user in the app.
+* 2.2.2. Lectures can be private or public. If a lecture is private, its content should not be visible to every user in the app.
 </details>
 
 <details><summary>2.3.  🛡️ Security</summary><blockquote>
