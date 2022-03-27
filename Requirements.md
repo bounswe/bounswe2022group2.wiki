@@ -1,15 +1,11 @@
 # Glossary
-* **Achievement:** _A title or icon associated with a user profile or account that indicates the person's skill or rank in an online community._
+* **Achievement:** _Earnable success token that displays the completion of a course or other accomplishments._
 * **Activity:** _Regular use and participation in the application._
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
-* **Anonymize:** _To block or eliminate identifying information from test results, data, authorship, etc._
-* **App:** _Acronym of Application._
-* **Application:** _A computer program that is designed for a particular purpose._
 * **Authentication:** _The act or process of establishing identity and verifying permission to access an electronic device or computer network._
 * **Avatar:** _A static image that acts as a visual representation for the user._
-* **Backup:** _An overflow or accumulation due to stoppage, malfunctioning, etc._
 * **Badge:** _A special or distinctive mark, token, or device worn as a sign of allegiance, membership, authority, achievement, etc._
-* **Bio:** _A snapshot that represents the most important information someone should know about a person._ 
+* **Bio:** _A short text field edited by the user that is displayed on the user profile page._ 
 * **Certification:** _Validation of knowledge or expertise in a certain area provided by trustworthy sources._
 * **Channel:** _Communication platform provided within the course in order for the learners and the lecturer to interact._
 * **Chapter:** _Set of Sections._
@@ -17,10 +13,6 @@
 * **Complete:** _To bring to an end; finish._
 * **Confirmation:** _The act of making valid or binding by some formal or legal act; sanction; ratify._
 * **Course:** _A prescribed number of chapters, lectures and learning material in a particular field of study._
-* **Delay:** _A period of time by which something is late or postponed._
-* **Embedded:** _(of text, images, sound, or code) placed in a computer file, HTML document, software program, or electronic device._
-* **Encrypt:** _To encipher or encode, To convert (a message, information, etc.) into code._
-* **Ethical:** _Pertaining to or dealing with morals or the principles of morality; pertaining to right and wrong in conduct._
 * **Evaluation:** _An act or instance of evaluating or appraising._
 * **Expertise:** _Expert skill or knowledge; expertness; know-how._
 * **Feedback:** _Evaluative information derived from such a reaction or response._
@@ -32,7 +24,6 @@
 * **In-person:** _With the personal presence or action of the individual specified._
 * **Interaction:** _Communication or direct involvement with someone or something._
 * **Interface:** _A device or program enabling a user to communicate with a computer._
-* **Kick out:** _Informal to eject or dismiss._
 * **Knowledge base:** _A store of information or data that is available to draw on._
 * **Lecture:** _A single piece of course that contains learning materials that will be used together._
 * **Link:** _An object, as text or graphics, linked through hypertext to a document, another object, etc._
@@ -49,7 +40,6 @@
 * **Quiz:** _A short test containing questions with a determined correct answer._
 * **Score:** _An account or reckoning originally kept by making marks on a tally._
 * **Section:** _A single piece of indivisible lecture content like a pdf file, text, or video._
-* **Security:** _Various ways of protecting a computer's internet account and files from intrusion by an outside party._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
 * **Sender:** _Who sends a Message._
 * **Sign up:** _To join an App, first step to involve in._
