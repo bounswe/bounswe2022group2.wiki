@@ -1,47 +1,39 @@
 # Glossary
-* **Achievement:** _Earnable success token that displays the completion of a course or other accomplishments._
-* **Activity:** _Regular use and participation in the application._
+* **Achievement:** _Earnable success token that displays the completion of a course or other general accomplishments._
+* **Activity:** _User behaviour including creating on enrolling in courses, earning badges and achievements. Displayed on user profile for public users_
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
 * **Authentication:** _The act or process of establishing identity and verifying permission to access an electronic device or computer network._
 * **Avatar:** _A static image that acts as a visual representation for the user._
-* **Badge:** _A special or distinctive mark, token, or device worn as a sign of allegiance, membership, authority, achievement, etc._
+* **Badge:** _Earnable success token that displays accomplishments within a course, created by the lecturer._
 * **Bio:** _A short text field edited by the user that is displayed on the user profile page._ 
-* **Certification:** _Validation of knowledge or expertise in a certain area provided by trustworthy sources._
 * **Channel:** _Communication platform provided within the course in order for the learners and the lecturer to interact._
 * **Chapter:** _Set of Sections._
-* **Comment:** _A user response to published content on the internet, written in a designated “Comments” section, often below the published content._
-* **Complete:** _To bring to an end; finish._
-* **Confirmation:** _The act of making valid or binding by some formal or legal act; sanction; ratify._
+* **Comment:** _A text of feedback provided with the rating when evaluating a course._
 * **Course:** _A prescribed number of chapters, lectures and learning material in a particular field of study._
-* **Evaluation:** _An act or instance of evaluating or appraising._
-* **Expertise:** _Expert skill or knowledge; expertness; know-how._
-* **Feedback:** _Evaluative information derived from such a reaction or response._
+* **Evaluation:** _Rating and feedback given about lectures by users who participated as learners._
+* **Event:** _In-person meetings organised by the lecturer of a course, displayed on the course page. Includes geolocation, date, duration and person capacity. _
 * **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
 * **Follow:** _To having a contact with Users and get in touch more easily_
 * **Highlight:** _To emphasize or make prominent._
 * **Inactivity:** _Lack of app use or interaction for a continuous amount of time._
 * **Incomplete:** _A temporary grade indicating that a student has not fulfilled one or more of the essential requirements for a course._
-* **In-person:** _With the personal presence or action of the individual specified._
 * **Interaction:** _Communication or direct involvement with someone or something._
-* **Interface:** _A device or program enabling a user to communicate with a computer._
+* **Interface:** _Graphic display of the application that makes it easier for use._
 * **Knowledge base:** _A store of information or data that is available to draw on._
 * **Lecture:** _A single piece of course that contains learning materials that will be used together._
-* **Link:** _An object, as text or graphics, linked through hypertext to a document, another object, etc._
-* **Log out:** _Go through the procedures to conclude use of a computer, database, or system._
 * **Message:** _A piece of information that is sent through Channel which contains letters and emojis._
 * **Milestone:** _A significant point of progress that is reached in a course._
-* **Note:** _A brief comment or explanation._
+* **Note:** _A text of comment or explanation created by the user._
 * **Notification:** _a written or printed matter that gives notice._
-* **Password:** _A sequence of characters required for access to a computer system._
 * **Poll:** _List of questions with options to choose from and no correct answer._
 * **Private:** _A piece of information that can only be seen by chosen users._
-* **Profile Page:** _A general view of the online identity with the accumulated experiences throughout the application._
+* **Profile Page:** _Special page created for each user that contains their information._
 * **Public:** _A piece of information that can be seen by all users._
 * **Quiz:** _A short test containing questions with a determined correct answer._
+* **Reputation**
 * **Score:** _An account or reckoning originally kept by making marks on a tally._
 * **Section:** _A single piece of indivisible lecture content like a pdf file, text, or video._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
-* **Sender:** _Who sends a Message._
 * **Sign up:** _To join an App, first step to involve in._
 * **Tag:** _Something used for identification or location._
 * **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._._
@@ -66,7 +58,7 @@
 
 <details><summary>1.1.1.2. Login</summary>
 
-* 1.1.1.2.1. Users shall provide their usernameand passwords to be able to login if they logged out or they are kicked out due to long inactivity.
+* 1.1.1.2.1. Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
 
 </details>
 
