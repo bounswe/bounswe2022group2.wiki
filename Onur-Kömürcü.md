@@ -1,11 +1,17 @@
 # Onur Kömürcü
 
 
-<img align="left" src="" width="125" height="125">
+<img align="left" src="https://avatars.githubusercontent.com/onurkomurcu" width="125" height="125">
 Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi University. Welcome to my personal page for CMPE 352! I don't participate in any internship yet. So I don't have any practical knowledge. However, I'm eager to learn and experience. I think this course will meet this attention.
 
 <br />
 <br />
+<br />
+
+
+<br />
+
+
 
 ## Skills and Interests
 
