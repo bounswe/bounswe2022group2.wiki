@@ -92,97 +92,73 @@
 
 <details><summary>1.1.2. 🗿 Profile Page</summary><blockquote>
 
-<details><summary>1.1.2.1. Student Profile Page</summary><blockquote>
+* 1.1.2.1. Users shall have a profile page.
+* 1.1.2.2. Users shall be able to edit their profile page.
+* 1.1.2.3. Full name of the users shall be able to seen on their profile pages.
+* 1.1.2.4. Users shall have an avatar.
+* 1.1.2.5. A default avatar shall be assigned to the profile pages to be displayed.
+* 1.1.2.6. Users shall be able to change their avatars.
+* 1.1.2.7. Users shall have a bio in their profile pages.
 
-* 1.1.2.1.1 Student users shall have a profile page.
-* 1.1.2.1.2 Student users shall be able to edit their profile page.
-* 1.1.2.1.3 Full name of the student user shall be able to seen on their profile pages.
-* 1.1.2.1.4 Student users shall have an avatar.
-* 1.1.2.1.5 A default avatar shall be assigned to the student profile pages to be displayed.
-* 1.1.2.1.6 Student users shall be able to change their avatars.
-* 1.1.2.1.7 Student users shall have a bio in their profile pages.
-* 1.1.2.1.8 Student users shall be able to edit their bio in their profile pages.
+<details><summary>1.1.2.8. Interests and Knowledge</summary>
 
-<details><summary>1.1.2.1.9. Interests and Knowledge</summary>
-
-* 1.1.2.1.9.1 Student users shall identify their interest areas and display them in their profile pages.
-* 1.1.2.1.9.2 Knowledge base of the student users based on the courses taken and passed successfully and the scores from those courses shall be displayed in the profile pages.
-* 1.1.2.1.9.3 Knowledge base of the student shall be consisted of main fields of study the courses are about.
-* 1.1.2.1.9.4 Each completed course shall be displayed under the section of its relevant field of study in the knowledge base section of their profile page.
-* 1.1.2.1.9.5 Main fields of study shall be displayed in the order of descending number of courses completed for each field of study.
-* 1.1.2.1.9.6 Number of courses completed successfully shall be displayed in the knowledge base section of the profile page for each main field of study.
-* 1.1.2.1.9.7 Number of badges earned from each completed course shall be displayed in the knowledge base section of the profile page for each completed course.
+* 1.1.2.8.1. Users shall identify their interest areas and display them in their profile pages.
+* 1.1.2.8.2. Users shall view the knowledge base, consisting the courses, they have successfully completed.
+* 1.1.2.8.3. Users shall view the total number of badges they have earned for each course in their knowledge base.
+* 1.1.2.8.4. Users shall view the total number of completed courses and earned badges in their knowledge base.
 
 </details>
 
-<details><summary>1.1.2.1.10. Progress Tracking</summary>
+<details><summary>1.1.2.9. Achievements</summary>
 
-* 1.1.2.1.10.1 Student users shall keep track of their progress in each course from their profile page.
-* 1.1.2.1.10.2 Completed courses shall be displayed in the progress tracking section of the profile page.
-* 1.1.2.1.10.3 Incomplete courses shall be displayed in the progress tracking section of the profile page.
-* 1.1.2.1.10.4 Completion percentage for incomplete courses shall be displayed in the progress tracking section of the profile page.
-* 1.1.2.1.10.5 Scores taken from the evaluation tools of the courses shall be displayed in the progress tracking section of the profile page for each completed and incomplete course.
-* 1.1.2.1.10.6 Total time spent on the course shall be displayed in the progress tracking section of the profile page for both completed and incomplete courses.
+* 1.1.2.9.1. Users shall view the achievements they earned from the courses they have studied in the achievements section of their profile pages.
+* 1.1.2.9.2. Users shall be able to change the achievements, which are displayed in the achievements section of their profile pages.
+* 1.1.2.9.3. Users shall be able to view the most rare achievement they have earned based on the earning rate of this achievement across the whole platform, from the achievements section.
 
 </details>
 
-<details><summary>1.1.2.1.11. Achievements</summary>
+<details><summary>1.1.2.10. Learner Profile</summary><blockquote>
 
-* 1.1.2.1.11.1 Achievements earned from the courses shall be displayed in the achievements section of the profile page.
-* 1.1.2.1.11.2 Student users shall choose a particular number of achievements to be highlighted in the achievements	section of their profile pages.
-* 1.1.2.1.11.3 Student users shall change their highlighted achievements by choosing another earned achievement.
-* 1.1.2.1.11.4 Most rare achievement earned by the student users based on the earning rate of this achievement across the whole platform shall be displayed in the achievement section of the profile page of the student users.
+<details><summary>1.1.2.10.1. Progress Tracking</summary>
 
-</details>
-
-</blockquote></details>
-
-<details><summary>1.1.2.2. Educator Profile Page</summary><blockquote>
-
-* 1.1.2.2.1 Educator users shall have a profile page.
-* 1.1.2.2.2 Educator users shall be able to edit their profile page.
-* 1.1.2.2.3 Full name of the educator user shall be able to seen on their profile pages.
-* 1.1.2.2.4 Educator users shall have an avatar.
-* 1.1.2.2.5 A default avatar shall be assigned to the educator profile pages to be displayed.
-* 1.1.2.2.6 Educator users shall be able to change their avatars.
-* 1.1.2.2.7 Educator users shall have a bio in their profile pages.
-* 1.1.2.2.8 Educator users shall be able to edit their bio in their profile pages.
-
-
-<details><summary>1.1.2.2.9. Interests and Knowledge</summary>
-
-* 1.1.2.2.9.1 Educator users shall identify their interest areas and display them in their profile pages.
-* 1.1.2.2.9.2 Knowledge base of the educator users based on the verified certifications towards a certain field of study shall be displayed in the profile pages.
-* 1.1.2.2.9.3 Knowledge base of the educator shall be consisted of main fields of study the verified certifications are about.
-* 1.1.2.2.9.4 Each verified certification shall be displayed under the section of its relevant field of study in the knowledge base section of their profile page.
+* 1.1.2.10.1.1. Users shall keep track of their progress in each course from their profile page.
+* 1.1.2.10.1.2. Users shall view both the completed and incomplete courses with their completeness status in the progress tracking section.
 
 </details>
 
-<details><summary>1.1.2.2.10. Reputation</summary>
+<details><summary>1.1.2.10.2. Lecture Notes</summary>
 
-* 1.1.2.2.10.1 Educator users shall keep track of their reputation from the reputation section of their profile page.
-* 1.1.2.2.10.2 Average ratings earned from the student users that has taken a particular course from the educator users shall be displayed in the reputation section of the educator profile page.
-* 1.1.2.2.10.3 Average ratings part of the reputation section of the educator users’ profile pages shall be consisted from the courses they are teaching.
-* 1.1.2.2.10.4 Courses in the average ratings part of the reputation section of the educator users’ profile pages shall be displayed in the order of descending average rating.
-* 1.1.2.2.10.5 If two or more courses have the same average rating then they shall be displayed in the alphabetical order.
-* 1.1.2.2.10.6 A basic statistical analysis for each course an educator user teaches shall be displayed in the reputation section of the educator profile page.
-* 1.1.2.2.10.7 The basic statistical analysis shall be consisted of a bar chart for each course an educator user teaches.
-* 1.1.2.2.10.8 The bar chart shall show the total number of student users that have rated for each rating point for each course an educator user teaches.
+* 1.1.2.10.2.1. Users shall view their notes taken from the courses in the lecture notes section of their profile pages.
+* 1.1.2.10.2.2. Users shall view the most recent time of edit for each lecture note.
 
 </details>
 
-<details><summary>1.1.2.2.11. Recommendations</summary>
+<details><summary>1.1.2.10.3. Annotations</summary>
 
-* 1.1.2.2.11.1 Comments received from the ratings of the student users who have taken the courses shall be displayed in the recommendations section of the profile page.
-* 1.1.2.2.11.2 Educator users shall choose a particular number of comments to be highlighted in the recommendations	section of their profile pages.
-* 1.1.2.2.11.3 Educator users shall change their highlighted comments by choosing another received comment.
-* 1.1.2.2.11.4 Name and the first letter of the surname of the student users of the displayed comment shall be displayed alongside its comment text.
-* 1.1.2.2.11.5 Exact date when the displayed comment is received shall be displayed alongside its comment text.
-* 1.1.2.2.11.6 Rating point received shall be displayed alongside its comment text.
+* 1.1.2.10.3.1. Users shall access the annotations they have added for course material from the annotations section of their profile pages.
+* 1.1.2.10.3.2. Users shall be able to browse their annotations by category, by course, by history, and by upvotes they have received.
+* 1.1.2.10.3.3. Users shall be able to see how many annotations they have and from how many categories, from how many courses and the total number of upvotes they have received.
 
 </details>
 
 </blockquote></details>
+
+<details><summary>1.1.2.11. Lecturer Profile</summary><blockquote>
+
+<details><summary>1.1.2.11.1. Courses and Reputation</summary>
+
+* 1.1.2.11.1.1. Users shall be able to see the courses they have provided teaching material as a lecturer and their reputation in their profile pages.
+* 1.1.2.11.1.2. Users shall view the cover photo, a basic bar chart that shows the rate of stars and the average rating they have received for each course in the lecturer profile section.
+* 1.1.2.11.1.3. Users should be able to enroll a course from the lecturer profile section.
+
+</details>
+
+<details><summary>1.1.2.11.2. Recommendation</summary>
+
+* 1.1.2.11.2.1. Users shall be able to see the feedback they have received for the courses they provide teaching material in the recommendations section.
+* 1.1.2.11.2.2. Users shall be able to view comment and star rating for each feedback, alongside the commentator’s name and first letter of their surname, a basic profile picture with their initials, and the name of the course.
+
+</details>
 
 </details>
 
