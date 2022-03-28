@@ -72,6 +72,16 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Determined the goals and preconditions for the non-registered learner scenario|2h|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/49)|
 |Updated privacy requirements and reviewed glossary update|1h 15m|Documentation-Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/53)|
 
+</details>
+
+<details><summary>Week 4</summary>  
+
+|Task|Duration|Type|Link (optional)|  
+|-----|:--------:|:------:|--------:|  
+|Attended weekly meeting #4 | 2 hours | Communication - Team Meeting | [Meeting #4](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022)) | 
+|Updated Privacy Requirements, checked if there are misused words in our requirements page, if so corrected them, checked if every entry under requirements has an entry number, if not added corresponding one | 1 hour 30m | Enhancement, Requirements, Documentation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/53) |  
+|Reviewed changes made to requirements, gave feeedback under the relevant issues | 1 hour 30m | Review / Enhancement | [Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/43) | 
+</details>
 
 ## Favorite GitHub Repositories
 
