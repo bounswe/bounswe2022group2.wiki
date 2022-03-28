@@ -15,7 +15,7 @@
 * **Follow:** _Establish contact with another user in order to get in touch more easily and view their activities._
 * **Highlight:** _To emphasize or make prominent._
 * **Inactivity:** _Lack of app use or interaction for a continuous amount of time._
-* **Incomplete:** _A temporary grade indicating that a student has not fulfilled one or more of the essential requirements for a course._
+* **Incomplete:** _A temporary grade indicating that a learner has not fulfilled one or more of the essential requirements for a course._
 * **Interface:** _Graphic display of the application that makes it easier for use._
 * **Knowledge base:** _A store of information or data that is available to draw on._
 * **Learner:** _User enrolled in a course._
@@ -234,7 +234,7 @@
 
 * 1.1.3.2.5.1. Users who are qualified as lecturers shall create community events.
 
-* 1.1.3.2.5.2. These events shall include currently enrolled students.
+* 1.1.3.2.5.2. These events shall include currently enrolled learners.
 
 * 1.1.3.2.5.3. These events are only specified to various courses.
 
@@ -305,9 +305,9 @@
   * 1.2.2.2 The system shall notify users regarding incoming messages from their communication channels.
   * 1.2.2.3 The system shall notify users when other users share notes with them.
   * 1.2.2.4 The system shall notify learners when they achieve a milestone regarding their progress with respect to a course.
-  * 1.2.2.5 The system shall notify learners that they should give feedback about their teachers whose course they have completed recently.
+  * 1.2.2.5 The system shall notify learners that they should give feedback about their lecturers whose course they have completed recently.
   * 1.2.2.6 The system shall notify users when other users invite them to an organized in-person meeting.
-  * 1.2.2.7 The system shall notify students when lecturers create polls to help them contribute to some decisions taken during the lecture.
+  * 1.2.2.7 The system shall notify learners when lecturers create polls to help them contribute to some decisions taken during the lecture.
   * 1.2.2.8 The mobile app system shall notify mobile users in such a way that they are kept engaged.
      * 1.2.2.8.1 The system shall send a notification to the users who do not open the app for at least 1 day.
   * 1.2.2.9 Users shall be able to switch their notifications on or off.
