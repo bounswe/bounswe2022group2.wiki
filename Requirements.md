@@ -172,47 +172,37 @@
 
 * 1.1.3.1.3. Users shall see information regarding people they track such as tracked persons profile, achievements, and activities.
 
-* 1.1.3.1.4. Users shall share notes with each other.
-
-* 1.1.3.1.5. Users shall be able to organize meetings by specifying 3 fields: duration, place, date.
+* 1.1.3.1.4. Users shall be able to share notes with each other.
 
 </details>
 
 <details><summary> 1.1.3.2. User-Lecture Interaction</summary>
-
+<blockquote>
 <details><summary> 1.1.3.2.1. Creating Lectures</summary>
 
-* 1.1.3.2.1.1. Lecturer shall state the lectures topic in a specified field for browsing and searching purposes.
+* 1.1.3.2.1.1. Lectures shall be given a unique title during creation.
 
-* 1.1.3.2.1.2. Lecturers shall create “sections” under lectures.
-
-* 1.1.3.2.1.3. Sections shall deliver lecture material in text, visuals, and embedded videos.
-
-* 1.1.3.2.1.4. Lecturers shall be able to edit material in sections in an online, in-platform editor.
-
-* 1.1.3.2.1.5. Lecturer should be able to group sections under “chapters”.
+* 1.1.3.2.1.2. Lecturer shall state the lectures topic in a specified field for sake of categorization.
 
 </details>
 
 <details><summary>1.1.3.2.2. Editing Lectures</summary>
 
-* 1.1.3.2.2.1. Lecturer shall be able to edit lectures by adding new sections or/and chapters.
+* 1.1.3.2.2.1. Lecturer shall be able to edit lecture material.
 
-* 1.1.3.2.2.2. Lecturer shall be able to edit existing sections.
+* 1.1.3.2.2.2. Lecturer shall be able to delete lectures.
 
-* 1.1.3.2.2.3. Lecturer should be able to set his/her lecture as private or public.
-
-* 1.1.3.2.2.4. Lecturer should be able to set his/her sections as private or public.
+* 1.1.3.2.2.3. Lecturer should be able to set a part of the lecture as hidden to be able to edit in different times.
 
 </details>
 
 <details><summary> 1.1.3.2.3. Taking Lectures</summary>
 
-* 1.1.3.2.3.1. User shall see the content within sections as lecturer intended.
+* 1.1.3.2.3.1. Users shall see the content within sections as lecturer intended.
 
-* 1.1.3.2.3.2. Users shall navigate between sections.
+* 1.1.3.2.3.2. Users shall navigate in lecture material.
 
-* 1.1.3.2.3.3. Users shall see which sections they completed clearly.
+* 1.1.3.2.3.3. Users shall see which parts of the lecture they completed.
 
 * 1.1.3.2.3.4. Users shall be notified type of the poll they are taking beforehand.
 
@@ -220,19 +210,22 @@
 
 * 1.1.3.2.3.6. Users shall be able to rate lectures. 
 
-* 1.1.3.2.3.7. Lectures shall include a communication channel where user can interact with other users and the lecturer. This channel is to be defined.
+* 1.1.3.2.3.7. Users may need to complete some polls for unlocking some sections of the lecture. 
 
 </details>
 
-<details><summary> 1.1.3.2.4. Taking Notes</summary>
+<details><summary> 1.1.3.2.4. Notes and Annotation</summary>
 
-* 1.1.3.2.4.1. Users shall create notes.
+* 1.1.3.2.4.1. Each user shall have his/her notes section under each lecture.
 
-* 1.1.3.2.4.2. Notes shall link to each other.
+* 1.1.3.2.4.2. User shall create and edit notes under notes section via typing.
 
-* 1.1.3.2.4.3. Users shall annotate lecture content by matching them to notes.
+* 1.1.3.2.4.3. User shall be able to  mention other notes from other lectures or/and other users in his/her.
+
+* 1.1.3.2.4.5. Users shall annotate lecture content by matching lecture content to notes.
 
 </details>
+
 <details><summary> 1.1.3.2.5. Community Events</summary>
 
 * 1.1.3.2.5.1. Users who are qualified as lecturers shall create community events.
@@ -256,19 +249,6 @@
 </details>
 
 </details>
-
-<details><summary> 1.1.3.3 Browsing</summary>
-
-* 1.1.3.3.1 Users shall browse lectures specifically recommended to themselves.
-
-* 1.1.3.3.2 Users shall search and sort lectures according to lecture’s: Lecturer, Subjects, Name, Rating.
-
-* 1.1.3.3.3 Users shall search for each other using usernames.
-
-* 1.1.3.3.4 Users should search for each other using full names.
-
-</details>
-
 </blockquote></details>
 
 <details><summary> 1.1.4 📝 Lectures</summary><blockquote>
