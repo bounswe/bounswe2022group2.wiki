@@ -236,9 +236,19 @@
 
 * 1.1.3.2.5.2. These events shall include currently enrolled learners.
 
-* 1.1.3.2.5.3. These events are only specified to various courses.
+* 1.1.3.2.5.3. These events are only specified for various courses.
 
-* 1.1.3.2.5.4. These events have a specific date, duration and limit for the number of participants.
+* 1.1.3.2.5.4. These events have a specific date, duration, and limit for the number of participants.
+
+* 1.1.3.2.5.5. Lecturers can give a brief description of the topics of discussion for the event.
+
+* 1.1.3.2.5.6. Lecturers are able to cancel events that they have created.
+
+* 1.1.3.2.5.7. These events will be visible on the course info page along with the date, duration, and the number of participants.
+
+* 1.1.3.2.5.8. Enrolled students will be able to notify that they will be joining community events with a button click.
+
+* 1.1.3.2.5.9. The number of students who will join the event will be visible to both lecturers and students. 
 
 </details>
 
