@@ -94,6 +94,9 @@
 * 1.1.2.5. A default avatar shall be assigned to the profile pages to be displayed.
 * 1.1.2.6. Users shall be able to change their avatars.
 * 1.1.2.7. Users shall have a bio in their profile pages.
+* 1.1.2.7. Users shall have a "My Events" section on their profile pages.
+* 1.1.2.7. Users who are qualified as "Lecturer" will see the events they have organized on their "My Events" section with the headline: "You are the organizer!".
+* 1.1.2.7. Users who are qualified as "Learners" will see the events they are participating in on their "My Events" section with the headline: "You are participating!".
 
 <details><summary>1.1.2.8. Interests and Knowledge</summary>
 
