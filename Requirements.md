@@ -29,7 +29,7 @@
 * **Profile Page:** _Special page created for each user that contains their information._
 * **Public:** _A piece of information that can be seen by all users._
 * **Quiz:** _A short test containing questions with a determined correct answer._
-* **Reputation** _Overall representation of how well a user's courses have been rated._
+* **Reputation:** _Overall representation of how well a user's courses have been rated._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
 * **Tag:** _Label used to categorize or identify content._
 * **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._._
