@@ -79,7 +79,7 @@
 
 * 1.1.1.6.1. Users shall be able to request a password change in their profile screens.
 * 1.1.1.6.2. Users shall enter the verification codes they received to verify their password change requests.
-* 1.1.1.6.3. If the previous steps are completed successfully, users shall be able to replace their old passwords by writing their newly determining passwords.
+* 1.1.1.6.3. Users shall be able to replace their old passwords by writing their newly determined passwords after the verification.
 
 </details>
 
