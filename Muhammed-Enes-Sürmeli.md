@@ -79,7 +79,7 @@ What I really like to do to make better use of my limited free time is to try le
 |Researched about W3 Web Annotation Data Model|1 Hour 15 Minutes|Research|[W3 Web Annotation Data Model Issue](https://github.com/bounswe/bounswe2022group2/issues/20) and [Related Page](https://github.com/bounswe/bounswe2022group2/issues/20)|
 </details>
 
-<details open><summary>Week 3</summary>
+<details><summary>Week 3</summary>
 
 |Task|Duration|Type|Link (optional)|
 |:-----|:--------:|:------:|:--------:|
@@ -87,6 +87,16 @@ What I really like to do to make better use of my limited free time is to try le
 |Determined the Scenario and Acceptance Criteria for the registered lecturer scenario|1 Hour 15 Minutes|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/46)|
 |Reviewed the Scenario for Creating Community Events|45 Minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/50)|
 |Reviewed the Mockup for Creating Community Events|30 Minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/56)|
+</details>
+
+<details open><summary>Week 4</summary>
+
+|Task|Duration|Type|Link (optional)|
+|:-----|:--------:|:------:|:--------:|
+|Attended to the meetings for Week #4 on Wednesday and Thursday|2 Hours|Communication|[Weekly Meeting #4 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))|
+|Will review the annotation requirements part|-|Review|[Corresponding Issue Will Be Here]()|
+|Prestudied the user class diagram and reviewed the last years' project repositories|1 Hour 30 Minutes|Research|No Links|
+|Will create the first draft of the notification class diagram|-|Documentation|[Corresponding Issue Will Be Here]()|
 </details>
 
 ***
