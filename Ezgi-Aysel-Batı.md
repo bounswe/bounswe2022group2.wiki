@@ -93,6 +93,6 @@ _Note:_ We decided to create the entire scenario together instead of dividing th
 |-----|:--------:|:------:|  
 |Attended weekly meeting #4 | 2 hours | Communication - Team Meeting |  
 | Revised glossary terms | 2 hours | Enhancement, Requirements, Documentation |  
-|Researched use case diagrams, tried out 2 tools | 1 hour | Research, Learning |  
-|Reviewed changes made to improvements | | Review / Enhancement |  
+|Researched use case diagrams, compared 2 tools | 1 hour | Research, Learning |  
+|Reviewed changes made to irequirements, gave feeedback under the relevant issues | 2 hours | Review / Enhancement |  
 </details>
