@@ -147,7 +147,7 @@
 
 * 1.1.2.11.1.1. Users shall be able to see the courses they have provided teaching material as a lecturer and their reputation in their profile pages.
 * 1.1.2.11.1.2. Users shall view the cover photo, a basic bar chart that shows the rate of stars and the average rating they have received for each course in the lecturer profile section.
-* 1.1.2.11.1.3. Users should be able to enroll a course from the lecturer profile section.
+* 1.1.2.11.1.3. Users should be able to enroll a course, which is provided by the owner of the profile page from the lecturer profile section.
 
 </details>
 
