@@ -52,7 +52,7 @@ Action items are listed in the order they were discussed during the meeting.
 | # | Details | Assignee(s) | Due Date | Issue |
 |:-:|:--------|:-----------:|:---:|:-------:|
 | 1 | Documenting the meeting notes on the wiki | Onur Kömürcü | 28.03.2022 Monday 12.00 | [#64](https://github.com/bounswe/bounswe2022group2/issues/64)|
-| 2 | Determining Annotation Requirements | Ahmet Yiğit Özdoğan | 27.03.2022 Sunday 23.59 | - |
+| 2 | Determining Annotation Requirements | Ahmet Yiğit Özdoğan | 27.03.2022 Sunday 23.59 | [#68](https://github.com/bounswe/bounswe2022group2/issues/68) |
 | 3 | Determining Admin Requirements | Onur Kömürcü | 27.03.2022 Sunday 23.59 | [#65](https://github.com/bounswe/bounswe2022group2/issues/65) |
 | 4 | Revising/updating glossary | Ezgi Batı | 27.03.2022 Sunday 23.59 | [#43](https://github.com/bounswe/bounswe2022group2/issues/43)|
 | 5 | Revising/updating profile page requirements | Altay Acar | 27.03.2022 Sunday 23.59 | [#19](https://github.com/bounswe/bounswe2022group2/issues/19)|
