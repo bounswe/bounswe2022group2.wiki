@@ -364,6 +364,20 @@
 </blockquote>
 </details>
 
+<details><summary>1.2.8. 🗒️ Annotations </summary><blockquote>
+
+* 1.2.8.1. Users shall be able to create annotations.
+* 1.2.8.2. Annotations should comply to the [W3 Web Annotation Data Model](https://github.com/bounswe/bounswe2022group2/wiki/W3-Web-Annotation-Data-Model).
+* 1.2.8.3. Owner of the annotations shall be able to set annotations as public or private.
+* 1.2.8.4. Created annotations shall be reachable from both profile page and relevant target resource(s).
+* 1.2.8.5. Annotations may have a body attribute.
+* 1.2.8.6. Annotations shall have a target attribute.
+* 1.2.8.7. Annotations may have more than one body attribute and may have more than one target attribute.
+* 1.2.8.8. Annotations with public visibility should be listed on that annotation's creator's profile page.
+
+</blockquote>
+</details>
+
 ## 2. Non-Functional Requirements
 
 <details><summary>2.1. 🔓 Availability and Accessibility</summary><blockquote>
