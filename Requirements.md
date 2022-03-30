@@ -1,6 +1,7 @@
 # Glossary
 * **Achievement:** _Earnable success token that displays the completion of a course or other general accomplishments._
 * **Activity:** _User behaviour including creating on enrolling in courses, earning badges and achievements. Displayed on user profile for public users._
+* **Administrator:** _User with additional priveleges in a course, determined by the course creator._
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
 * **Authentication:** _The steps of establishing identity and verifying permission to access the platform._
 * **Avatar:** _A static image that acts as a visual representation for the user._
@@ -32,7 +33,7 @@
 * **Reputation:** _Overall representation of how well a user's courses have been rated._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
 * **Tag:** _Label used to categorize or identify content._
-* **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._._
+* **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._
 * **User:** _A person utilizing the application._
 
 ***
@@ -310,9 +311,9 @@
      * 1.2.3.2.2 The system should suggest users based on full name when search query gives no result for usernames.
   * 1.2.3.3 The system shall allow users to search for courses.
   * 1.2.3.4 The system shall offer filters for search results.
-     * 1.2.3.4.1 The system shall allow users to filter search results as only users, only educator users or only courses.
+     * 1.2.3.4.1 The system shall allow users to filter search results as only users or only courses.
   * 1.2.3.5 The system shall allow users to browse for recommended courses.
-  * 1.2.3.6 The system shall allow users to browse for courses offered by an educator on the educator's profile page.
+  * 1.2.3.6 The system shall allow users to browse for courses offered by a lecturer on the lecturer user's profile page.
   * 1.2.3.7 The system shall allow users to browse their notes.
   * 1.2.3.8 The system shall allow users to browse for notes filtered by their tags.
   * 1.2.3.9 The system shall allow users to browse the activities and achievements of users they follow on the user's profile page.
