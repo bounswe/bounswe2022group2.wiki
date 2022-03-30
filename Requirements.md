@@ -250,35 +250,21 @@
 </details>
 </blockquote></details>
 
-<details><summary> 1.1.4 📝 Lectures</summary><blockquote>
+<details><summary> 1.1.4 📝 Lecture Structure</summary><blockquote>
 
+* 1.1.4.1. Lectures shall deliver lecture material in text, images, and embedded videos.
 
-<details><summary> 1.1.4.1 Lecture Structure</summary>
+* 1.1.4.2. Lectures shall have an Introduction where the lecturer presents the lecture in a text.
 
-* 1.1.4.1.1. Lectures shall have a unique name.
-
-* 1.1.4.1.2. Lectures shall contain sections either as a group of chapters or as individual sections, each having their own titles.
-
-* 1.1.4.1.3. Sections shall contain texts and hyperlinks within the texts.
-
-* 1.1.4.1.4. Lectures shall have 2 sections named “Introduction” and “Events” that cannot be part of any chapter.
-
-* 1.1.4.1.5. Introduction section shall provide a overview of lecture content consisting of lecturer, description,and topics.
-* 1.1.4.1.6. Description in the introduction shall be a text or video.
-
-* 1.1.4.1.7. Event section shall contain events specific to the sections lecture.
+* 1.1.4.3. Lecturers shall be able to place quiz polls before a section of lecture.
+* 1.1.4.4. Lectures shall have a main page where users can see introduction, events, sections, notes, annotations, and polls.
 
 </details>
-
-<details><summary> 1.1.4.2 Lecture Privacy</summary>
-
-* 1.1.4.2.1. Lecturer shall be able to set lectures, chapters, and sections as private.
-* 1.1.4.2.2. Lecturers shall be able to authorize learners to see private lectures, chapters, or sections.
-* 1.1.4.2.3. Private lectures shall have public chapters and sections meaning that all users who can see the lecture can see these chapters and sections. 
 
 
 </blockquote>
 </details>
+
 
 ### 1.2. 💻 System Requirements
 
