@@ -94,9 +94,9 @@ What I really like to do to make better use of my limited free time is to try le
 |Task|Duration|Type|Link (optional)|
 |:-----|:--------:|:------:|:--------:|
 |Attended to the meetings for Week #4 on Wednesday and Thursday|2 Hours|Communication|[Weekly Meeting #4 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))|
-|Will review the annotation requirements part|-|Review|[Corresponding Issue Will Be Here]()|
+|Reviewed the annotation requirements part|1 Hour|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/68)|
 |Prestudied the user class diagram and reviewed the last years' project repositories|1 Hour 30 Minutes|Research|No Links|
-|Will create the first draft of the notification class diagram|-|Documentation|[Corresponding Issue Will Be Here]()|
+|Will open the issue for the first draft of the notification class diagram|-|Documentation|[Corresponding Issue Will Be Here]()|
 </details>
 
 ***
