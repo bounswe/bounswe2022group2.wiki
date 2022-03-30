@@ -65,6 +65,6 @@
 |Attended weekly meeting | 2 hrs | Communication |
 |Determining the chat requirements | 2 hrs | Documentation |  
 |Research on Figma and its tools to create mockups | 2 hrs | Research |
-|Providing mockups for the creating community event | 3 hrs | Research|
+|Providing mockups for the creating community event | 3 hrs | Design |
 
 </details>
