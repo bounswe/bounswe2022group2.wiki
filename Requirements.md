@@ -253,14 +253,20 @@
 <details><summary> 1.1.4 📝 Lecture Structure</summary><blockquote>
 
 * 1.1.4.1. Lectures shall deliver lecture material in text, images, and embedded videos.
-
 * 1.1.4.2. Lectures shall have an Introduction where the lecturer presents the lecture in a text.
-
 * 1.1.4.3. Lecturers shall be able to place quiz polls before a section of lecture.
 * 1.1.4.4. Lectures shall have a main page where users can see introduction, events, sections, notes, annotations, and polls.
 
 </details>
 
+<details><summary> 1.1.5 🛂 Administration</summary><blockquote>
+
+* 1.1.5.1. Admin shall evaluate reports and takes action accordingly.
+* 1.1.5.2. Admin shall be able to ban users permanently and temporarily.
+* 1.1.5.3. Admin shall be able to view all contents.
+* 1.1.5.4. Admin shall be able to remove any content.
+
+</details>
 
 </blockquote>
 </details>
