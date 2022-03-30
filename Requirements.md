@@ -231,7 +231,7 @@
 
 * 1.1.3.2.5.2. These events shall include currently enrolled learners.
 
-* 1.1.3.2.5.3. These events are only specified for various courses.
+* 1.1.3.2.5.3. These events are only specified for various courses, which means some courses may not have an event-creating ability.
 
 * 1.1.3.2.5.4. These events have a specific date, duration, and limit for the number of participants.
 
