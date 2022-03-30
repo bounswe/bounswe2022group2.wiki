@@ -34,7 +34,7 @@ Ai is a highschool student who has been going to golfing with her parents and ad
 ## Scenario
 1. Initially, she opens the website.
 2. In the homepage, she clicks "Sign Up" button to create a new account.
-3. She fills the required information, makes his profile private and reads and accepts the privacy policy.
+3. She fills the required information, makes her profile private and reads and accepts the privacy policy.
 4. The system sends a verification email to the given email address. 
 5. She verifies her email address and logins into her account.
 6. At the first login, she have to select one or more topic that she interests. System directs her to the home page.
@@ -50,41 +50,42 @@ Ai is a highschool student who has been going to golfing with her parents and ad
 16. Finally, she can see her first badge here.
 
 ## Acceptance Criteria
-* 1.1.1.1 Signup
-     * Guests shall enter their full name, username, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
-     * Guests shall check the checkbox which indicates the agreement text of the privacy policy and terms&conditions to be able to signup. It is a required action.
+* **Signup**
+     * 1.1.1.1.1. Guests shall enter their username, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
+     * 1.1.1.1.2. Guests shall check the checkbox which indicates the agreement text of the privacy policy and terms&conditions to be able to signup. It is a required action.
 
-* 1.1.1.4 Email Verification
-     * A verification code with 2 minutes expiry time will be sent to the email addresses with which users signed up with.
-     * Users shall enter those received verification codes to complete the process and verify themselves.
+* **Email Verification**
+     * 1.1.1.3.1. Users shall enter the received verification codes (via their registered email addresses) to complete the email verification process.
 
-* 1.1.3.3 Browsing
-     * Users should search for each other using full names.
+* **Searching and Browsing**
+     * 1.2.3.2 The system shall allow users to search for other users.
+          * 1.2.3.2.1 The system shall allow searching for users by their username.
+          * 1.2.3.2.2 The system should suggest users based on full name when search query gives no result for usernames.
 
-* 1.1.2.2.11. Recommendations
-     * Comments received from the ratings of the student users who have taken the courses shall be displayed in the recommendations section of the profile page.
+* **Recommendation**
+     * 1.1.2.13.2.1. Users shall be able to see the feedback they have received for the courses they provide teaching material in the recommendations section.
+     * 1.1.2.13.2.2. Users shall be able to view comment and star rating for each feedback, alongside the commentator’s name and first letter of their surname, a basic profile picture with their initials, and the name of the course.
 
-* 1.1.3.2.3. Taking Lectures
-     * User shall see the content within sections as lecturer intended.
-     * Users shall navigate between sections.
-     * Users shall see which sections they completed clearly.
-     * Users shall be notified type of the poll they are taking beforehand.
-     * Users shall receive confirmation of their expertise on the topic upon completion of a lecture.
+* **Taking Lectures**
+     * 1.1.3.2.3.1. Users shall see the content within sections as lecturer intended.
+     * 1.1.3.2.3.2. Users shall navigate in lecture material.
+     * 1.1.3.2.3.3. Users shall see which parts of the lecture they completed.
+     * 1.1.3.2.3.5. Users shall receive confirmation of their expertise on the topic upon completion of a lecture.
+     * 1.1.3.2.4.4. Users shall annotate lecture content by matching lecture content to notes.
 
-* 1.1.3.2.4. Taking Notes
-     * Users shall create notes.
-     * Notes shall link to each other.
-     * Users shall annotate lecture content by matching them to notes.
+* **Notes and Annotation**
+     * 1.1.3.2.4.1. Each user shall have his/her notes section under each lecture.
+     * 1.1.3.2.4.2. User shall create and edit notes under notes section via typing.
 
-* 1.1.2.1.11. Achievements
-     * Achievements earned from the courses shall be displayed in the achievements section of the profile page.
+* **Achievements**
+     * 1.1.2.11.1. Users shall view the achievements they earned from the courses they have studied in the achievements section of their profile pages
 
 ## Mockup  
 1. She has already downloaded the app. Initially, she launches the app.
 2. In the homepage, she clicks "Sign Up" button to create a new account.
 <img width="793" alt="1" src="https://user-images.githubusercontent.com/68481602/159768813-a49e87ca-35cd-410e-a597-aebc94194fd2.png">
 
-3. She fills the required information, makes his profile private and reads and accepts the privacy policy.
+3. She fills the required information, makes her profile private and reads and accepts the privacy policy.
 <img width="818" alt="2" src="https://user-images.githubusercontent.com/68481602/159774261-31a6bd1e-4483-4b9f-b03e-2459e9ea924e.png">
 <img width="818" alt="3" src="https://user-images.githubusercontent.com/68481602/159774287-0f3f0bee-8c75-430a-ab5d-e965f6a16dbb.png">
 
