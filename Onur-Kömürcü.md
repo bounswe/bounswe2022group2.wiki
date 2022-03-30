@@ -90,6 +90,6 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |-----|:--------:|:------:|:--------:|
 |Attended to the 4th meeting with the team|1 hour|Communication|[Meeting #4 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))|
 |Documented meeting notes - week #4|2 hours|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/64)|
-|Determined admin requirements|-|Documentation|-
+|Determined admin requirements|30 minutes|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/65)
 
 </details>
