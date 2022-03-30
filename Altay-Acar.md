@@ -83,6 +83,16 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Providing mockups for the [unregistered user scenario](https://github.com/bounswe/bounswe2022group2/wiki/Unregistered-Learner-Scenario,-Ai-Zheng)|3h|Design|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/54)|
 </details>
 
+<details open><summary>Week 4</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #3|2h|Meeting|[Meeting Notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))|
+|Revised the profile page requirements in the light of the feedbacks provided|2h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/19)|
+|Research on sequence diagrams and specifically user-case diagrams|1h 30m|Research|Link unavailable|
+</details>
+
+
 ***
 
 
