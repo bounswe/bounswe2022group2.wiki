@@ -94,66 +94,66 @@
 * 1.1.2.5. Users shall be able to change their avatars.
 * 1.1.2.6. Users shall have a bio in their profile pages.
 * 1.1.2.7. Users shall have a "My Events" section on their profile pages.
-* 1.1.2.7. Users who are qualified as "Lecturer" will see the events they have organized on their "My Events" section with the headline: "You are the organizer!".
-* 1.1.2.7. Users who are qualified as "Learners" will see the events they are participating in on their "My Events" section with the headline: "You are participating!".
+* 1.1.2.8. Users who are qualified as "Lecturer" will see the events they have organized on their "My Events" section with the headline: "You are the organizer!".
+* 1.1.2.9. Users who are qualified as "Learners" will see the events they are participating in on their "My Events" section with the headline: "You are participating!".
 
-<details><summary>1.1.2.8. Interests and Knowledge</summary>
+<details><summary>1.1.2.10. Interests and Knowledge</summary>
 
-* 1.1.2.8.1. Users shall identify their interest areas and display them in their profile pages.
-* 1.1.2.8.2. Users shall view the knowledge base, consisting the courses, they have successfully completed.
-* 1.1.2.8.3. Users shall view the total number of badges they have earned for each course in their knowledge base.
-* 1.1.2.8.4. Users shall view the total number of completed courses and earned badges in their knowledge base.
-
-</details>
-
-<details><summary>1.1.2.9. Achievements</summary>
-
-* 1.1.2.9.1. Users shall view the achievements they earned from the courses they have studied in the achievements section of their profile pages.
-* 1.1.2.9.2. Users shall be able to change the achievements, which are displayed in the achievements section of their profile pages.
-* 1.1.2.9.3. Users shall be able to view the most rare achievement they have earned based on the earning rate of this achievement across the whole platform, from the achievements section.
+* 1.1.2.10.1. Users shall identify their interest areas and display them in their profile pages.
+* 1.1.2.10.2. Users shall view the knowledge base, consisting the courses, they have successfully completed.
+* 1.1.2.10.3. Users shall view the total number of badges they have earned for each course in their knowledge base.
+* 1.1.2.10.4. Users shall view the total number of completed courses and earned badges in their knowledge base.
 
 </details>
 
-<details><summary>1.1.2.10. Learner Profile</summary><blockquote>
+<details><summary>1.1.2.11. Achievements</summary>
 
-<details><summary>1.1.2.10.1. Progress Tracking</summary>
-
-* 1.1.2.10.1.1. Users shall keep track of their progress in each course from their profile page.
-* 1.1.2.10.1.2. Users shall view both the completed and incomplete courses with their completeness status in the progress tracking section.
-
-</details>
-
-<details><summary>1.1.2.10.2. Lecture Notes</summary>
-
-* 1.1.2.10.2.1. Users shall view their notes taken from the courses in the lecture notes section of their profile pages.
-* 1.1.2.10.2.2. Users shall view the most recent time of edit for each lecture note.
+* 1.1.2.11.1. Users shall view the achievements they earned from the courses they have studied in the achievements section of their profile pages.
+* 1.1.2.11.2. Users shall be able to change the achievements, which are displayed in the achievements section of their profile pages.
+* 1.1.2.11.3. Users shall be able to view the most rare achievement they have earned based on the earning rate of this achievement across the whole platform, from the achievements section.
 
 </details>
 
-<details><summary>1.1.2.10.3. Annotations</summary>
+<details><summary>1.1.2.12. Learner Profile</summary><blockquote>
 
-* 1.1.2.10.3.1. Users shall access the annotations they have added for course material from the annotations section of their profile pages.
-* 1.1.2.10.3.2. Users shall be able to browse their annotations by category, by course, by history, and by upvotes they have received.
-* 1.1.2.10.3.3. Users shall be able to see how many annotations they have and from how many categories, from how many courses and the total number of upvotes they have received.
+<details><summary>1.1.2.12.1. Progress Tracking</summary>
+
+* 1.1.2.12.1.1. Users shall keep track of their progress in each course from their profile page.
+* 1.1.2.12.1.2. Users shall view both the completed and incomplete courses with their completeness status in the progress tracking section.
+
+</details>
+
+<details><summary>1.1.2.12.2. Lecture Notes</summary>
+
+* 1.1.2.12.2.1. Users shall view their notes taken from the courses in the lecture notes section of their profile pages.
+* 1.1.2.12.2.2. Users shall view the most recent time of edit for each lecture note.
+
+</details>
+
+<details><summary>1.1.2.12.3. Annotations</summary>
+
+* 1.1.2.12.3.1. Users shall access the annotations they have added for course material from the annotations section of their profile pages.
+* 1.1.2.12.3.2. Users shall be able to browse their annotations by category, by course, by history, and by upvotes they have received.
+* 1.1.2.12.3.3. Users shall be able to see how many annotations they have and from how many categories, from how many courses and the total number of upvotes they have received.
 
 </details>
 
 </blockquote></details>
 
-<details><summary>1.1.2.11. Lecturer Profile</summary><blockquote>
+<details><summary>1.1.2.13. Lecturer Profile</summary><blockquote>
 
-<details><summary>1.1.2.11.1. Courses and Reputation</summary>
+<details><summary>1.1.2.13.1. Courses and Reputation</summary>
 
-* 1.1.2.11.1.1. Users shall be able to see the courses they have provided teaching material as a lecturer and their reputation in their profile pages.
-* 1.1.2.11.1.2. Users shall view the cover photo, a basic bar chart that shows the rate of stars and the average rating they have received for each course in the lecturer profile section.
-* 1.1.2.11.1.3. Users should be able to enroll a course, which is provided by the owner of the profile page from the lecturer profile section.
+* 1.1.2.13.1.1. Users shall be able to see the courses they have provided teaching material as a lecturer and their reputation in their profile pages.
+* 1.1.2.13.1.2. Users shall view the cover photo, a basic bar chart that shows the rate of stars and the average rating they have received for each course in the lecturer profile section.
+* 1.1.2.13.1.3. Users should be able to enroll a course, which is provided by the owner of the profile page from the lecturer profile section.
 
 </details>
 
-<details><summary>1.1.2.11.2. Recommendation</summary>
+<details><summary>1.1.2.13.2. Recommendation</summary>
 
-* 1.1.2.11.2.1. Users shall be able to see the feedback they have received for the courses they provide teaching material in the recommendations section.
-* 1.1.2.11.2.2. Users shall be able to view comment and star rating for each feedback, alongside the commentator’s name and first letter of their surname, a basic profile picture with their initials, and the name of the course.
+* 1.1.2.13.2.1. Users shall be able to see the feedback they have received for the courses they provide teaching material in the recommendations section.
+* 1.1.2.13.2.2. Users shall be able to view comment and star rating for each feedback, alongside the commentator’s name and first letter of their surname, a basic profile picture with their initials, and the name of the course.
 
 </details>
 
