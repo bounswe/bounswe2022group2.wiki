@@ -393,7 +393,7 @@ App Store: 4.8/5
 </details>
 </details>
 
-<details open><summary>Week 3</summary>
+<details><summary>Week 3</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
@@ -411,8 +411,7 @@ App Store: 4.8/5
 |Attended to the fourth meeting with the team|1.5 hours |Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022)))|
 |Revise User Interaction Requirement|1 hours |Documentation|[Corresponding Issue: 62](https://github.com/bounswe/bounswe2022group2/issues/62)|
 |Revise Lecture Requirements| 1 hour | Documentation |[Corresponding Issue: 63](https://github.com/bounswe/bounswe2022group2/issues/63)|
-|Review  Issues 66 67 | 30 minutes | Documentation |[ Issue 66](https://github.com/bounswe/bounswe2022group2/issues/66)
-[ Issue 67](https://github.com/bounswe/bounswe2022group2/issues/67)|
+|Review  Issues 60 61 66 67 | 30 minutes | Documentation |[60](https://github.com/bounswe/bounswe2022group2/issues/60)/[61](https://github.com/bounswe/bounswe2022group2/issues/61)/[66](https://github.com/bounswe/bounswe2022group2/issues/66)/[67](https://github.com/bounswe/bounswe2022group2/issues/67)|
 
 
 
