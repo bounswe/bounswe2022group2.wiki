@@ -230,11 +230,11 @@
 
 * 1.1.3.2.5.1. Users who are qualified as lecturers shall create community events.
 
-* 1.1.3.2.5.2. These events shall include currently enrolled learners.
+* 1.1.3.2.5.2. Created events shall include currently enrolled learners.
 
-* 1.1.3.2.5.3. These events are only specified for various courses, which means some courses may not have an event-creating ability.
+* 1.1.3.2.5.3. Created events are only specified for various courses, which means some courses may not have an event-creating ability.
 
-* 1.1.3.2.5.4. These events have a specific date, duration, and limit for the number of participants.
+* 1.1.3.2.5.4. Created events have a specific date, duration, and limit for the number of participants.
 
 * 1.1.3.2.5.5. Lecturers can give a brief description of the topics of discussion for the event.
 
