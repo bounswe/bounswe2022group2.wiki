@@ -17,11 +17,11 @@
 Hasan is an experienced mobile app developer. He has various experiences in different companies previously and currently working in a company as a full time mobile app developer. Contrary to what is believed about software developers, he is an extrovert and social person. In time off from work, he wants to share his knowledge, some programming tips with junior developers. Since he has a busy business life, he wants to share what he knows in the easiest and fastest way without having to allocate so much time. He cannot allocate enough time to prepare, record, edit and share course videos. Just because of this, he cannot use some popular educational platforms that allow lecturers to share course videos and learners to watch them. He is using our application's website since he can easily collect his notes, tips, explanations in time and share them whenever they are ready with the learners as a course.
 
 ## Goals
-- He wants to create notes, explanations about course topics whenever he is available and store them privately.
-- After enough notes and explanations are accumulated and being revised, he wants to publicly share them with the learners as courses.
-- He also aims to create some optional quizzes for the learners to evaluate themselves and also the course itself.
-- Since he is already a lecturer in the app and gained some reputation, he wants to take his learners to an even higher level.
-- According to the data of the previous courses/quizzes, he detects the weak points of the learners and focuses to increase the quality of those parts by detailing them.
+- He wants to create a course by providing required information for a course creation.
+- Since he is already registered to the app, he will just press the "create" button to start the course creation process after he logged in.
+- He wants to set a course name, indicates a topic, provides a description and define the pre-requirements for this course.
+- He wants to create separate sections for the course to have a learning progress step by step.
+- He wants to set the privacy status of some sections of the created course as private because those sections are not ready to publish yet and still under construction.
 
 ## Pre-Conditions
 - He has already signed up, has an account, and a filled profile.
@@ -39,17 +39,19 @@ Hasan is an experienced mobile app developer. He has various experiences in diff
 7) Finally, he creates the course.
 
 ## Acceptance Criteria
-* 1.1.1.2 
-     * Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
-* 1.1.3.2.1 
-     * Lecturer shall state the courses topic in a specified field for browsing and searching purposes.
-     * Lecturers shall create “sections” under courses.
-     * Sections shall deliver course material in text, visuals, and embedded videos.
-     * Lecturers shall be able to edit material in sections in an online, in-platform editor.
-     * Lecturer should be able to group sections under “chapters”.
-* 1.1.3.2.2
-     * Lecturer should be able to set his/her course as private or public.
-     * Lecturer should be able to set his/her sections as private or public.
+* **Login**
+    * 1.1.1.2.1. Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
+
+* **Lecture Creation**
+    * 1.1.3.2.1.1. Lectures shall be given a unique title during creation.
+    * 1.1.3.2.1.2. Lecturer shall state the lectures topic in a specified field for sake of categorization.
+
+* **Lecture Structure**
+    * 1.1.4.1. Lectures shall deliver lecture material in text, images, and embedded videos.
+    * 1.1.4.2. Lectures shall have an Introduction where the lecturer presents the lecture in a text.
+
+* **Lecture Privacy**
+    * 1.1.3.2.2.3. Lecturer should be able to set a part of the lecture as hidden to be able to edit in different times.
 
 ## Mock-up
 1. He has already created an account and logged in.<br/>
