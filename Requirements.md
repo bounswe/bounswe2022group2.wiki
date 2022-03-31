@@ -222,7 +222,7 @@
 
 * 1.1.3.2.4.3. User shall be able to  mention other notes from other lectures or/and other users in his/her.
 
-* 1.1.3.2.4.5. Users shall annotate lecture content by matching lecture content to notes.
+* 1.1.3.2.4.4. Users shall annotate lecture content by matching lecture content to notes.
 
 </details>
 
