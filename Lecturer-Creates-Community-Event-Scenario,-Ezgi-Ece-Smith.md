@@ -24,7 +24,6 @@ Ezgi Ece has been a lecturer for the last 20 years at Bogazici University. She h
 - She thinks she can accomplish this by hosting a meeting event.
 - She wants to make sure the details for the meeting are shared by all students so that no one misses out.
 - She would like to answer her students' questions instantly.
-- She also aims to give out group tasks so that the students can do peer learning.  
 
 ## Pre-Conditions
 - She is signed up for the platform.  
