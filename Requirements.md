@@ -343,7 +343,7 @@
 
 <details><summary>1.2.6. 🏁 Almost Done </summary><blockquote>
 
-* 1.2.6.1. System shall allow users to optionally provide additional information about their full names, birth date, state of education, location, gender just after the signup stage.
+* 1.2.6.1. System shall allow users to optionally provide additional information about their full names, birth date, state of education, gender just after the signup stage.
 * 1.2.6.2. System should allow users to select some lessons, educational topics, and titles which they are interested in in the almost done stage.
 
 </blockquote>
