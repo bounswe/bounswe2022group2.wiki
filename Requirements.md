@@ -204,7 +204,7 @@
 
 * 1.1.3.2.3.3. Users shall see which parts of the lecture they completed.
 
-* 1.1.3.2.3.4. Users shall be notified type of the poll they are taking beforehand.
+* 1.1.3.2.3.4. Users shall know type of the poll they are participating in beforehand.
 
 * 1.1.3.2.3.5. Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
 
