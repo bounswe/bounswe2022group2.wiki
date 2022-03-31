@@ -39,7 +39,7 @@ Ai is a highschool student who has been going to golfing with her parents and ad
 5. She verifies her email address and logins into her account.
 6. At the first login, she have to select one or more topic that she interests. System directs her to the home page.
 7. At the home page, she clicks the search button and types a lecturer name.
-8. She reads the learner feedbacks about the courses the lecturer profile.
+8. She reads the learner feedbacks about the courses from the lecturer profile.
 9. She chooses and enrolls one of the courses which she is looking for.
 10. She accesses this course under the "Enrolled Courses" page.
 11. She starts to learn the topic from the course contents.
