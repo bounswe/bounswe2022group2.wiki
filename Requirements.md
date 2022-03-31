@@ -240,7 +240,7 @@
 
 * 1.1.3.2.5.6. Lecturers are able to cancel events that they have created.
 
-* 1.1.3.2.5.7. These events will be visible on the course info page along with the date, duration, and the number of participants.
+* 1.1.3.2.5.7. Created events will be visible on the course info page along with the date, duration, and the number of participants.
 
 * 1.1.3.2.5.8. Enrolled students will be able to notify that they will be joining community events with a button click.
 
