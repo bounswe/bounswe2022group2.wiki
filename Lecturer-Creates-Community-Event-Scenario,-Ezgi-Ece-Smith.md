@@ -41,17 +41,20 @@ Ezgi Ece has been a lecturer for the last 20 years at Bogazici University. She h
 6) The event is created and displayed on the course info page.
 
 
-## Acceptance Criteria
+## Acceptance Criteria  
 * 1.1.1.2. Login  
-     * Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
-* 1.1.3.2.5. Community Events
-     * Users who are qualified as lecturers shall create community events.
+    * 1.1.1.2.1. Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.  
+* 1.1.3.2.5. Community Events  
+    * 1.1.3.2.5.1. Users who are qualified as lecturers shall create community events.
 
-     * These events shall include currently enrolled students.
+    * 1.1.3.2.5.2. Created events shall include currently enrolled learners.
 
-     * These events are only specified to various courses.  
+    * 1.1.3.2.5.4. Events have a specific date, duration, and limit for the number of participants.
 
-     * These events have a specific date, duration and limit for the number of participants.  
+    * 1.1.3.2.5.7. These events will be visible on the course info page along with the date, duration, and the number of participants.
+
+    * 1.1.3.2.5.9. The number of students who will join the event will be visible to both lecturers and students. 
+
 
 ## Mockup  
 1) She has already launched the website and has navigated to the course page.
