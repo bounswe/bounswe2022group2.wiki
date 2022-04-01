@@ -167,12 +167,10 @@
 <details><summary>1.1.3.1. User-User Interaction</summary>
 
 * 1.1.3.1.1. Users shall see each others profiles. 
-
 * 1.1.3.1.2. Users shall be able to track each other.
-
 * 1.1.3.1.3. Users shall see information regarding people they track such as tracked persons profile, achievements, and activities.
-
 * 1.1.3.1.4. Users shall be able to share notes with each other.
+* 1.1.3.1.5. Users shall be able to block other users to decide who can see their profile pages.
 
 </details>
 
