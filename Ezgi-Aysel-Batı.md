@@ -96,3 +96,11 @@ _Note:_ We decided to create the entire scenario together instead of dividing th
 |Researched use case diagrams, compared 2 tools | 1 hour | Research, Learning |  
 |Reviewed changes made to irequirements, gave feeedback under the relevant issues | 2 hours | Review / Enhancement |  
 </details>
+
+<details open><summary>Week 5</summary>  
+
+|Task|Duration|Type|  
+|-----|:--------:|:------:|  
+|Attended weekly meeting #5 | 2 hours | Communication - Team Meeting |  
+|Created new label type-design to better classify design related work | 2 mins | Classification - Github Management |
+</details>
