@@ -162,7 +162,7 @@
 
 </blockquote></details>
 
-<details><summary> 1.1.3 👩🏼‍💻 User Interaction</summary><blockquote>
+<details><summary>1.1.3 👩🏼‍💻 User Interaction</summary><blockquote>
 
 <details><summary>1.1.3.1. User-User Interaction</summary>
 
@@ -175,11 +175,12 @@
 </details>
 
 <details><summary> 1.1.3.2. User-Lecture Interaction</summary>
+
 <blockquote>
-<details><summary> 1.1.3.2.1. Creating Lectures</summary>
+
+<details><summary>1.1.3.2.1. Creating Lectures</summary>
 
 * 1.1.3.2.1.1. Lectures shall be given a unique title during creation.
-
 * 1.1.3.2.1.2. Lecturer shall state the lectures topic in a specified field for sake of categorization.
 
 </details>
@@ -187,69 +188,51 @@
 <details><summary>1.1.3.2.2. Editing Lectures</summary>
 
 * 1.1.3.2.2.1. Lecturer shall be able to edit lecture material.
-
 * 1.1.3.2.2.2. Lecturer shall be able to delete lectures.
-
 * 1.1.3.2.2.3. Lecturer should be able to set a part of the lecture as hidden to be able to edit in different times.
 
 </details>
 
-<details><summary> 1.1.3.2.3. Taking Lectures</summary>
+<details><summary>1.1.3.2.3. Taking Lectures</summary>
 
 * 1.1.3.2.3.1. Users shall see the content within sections as lecturer intended.
-
 * 1.1.3.2.3.2. Users shall navigate in lecture material.
-
 * 1.1.3.2.3.3. Users shall see which parts of the lecture they completed.
-
 * 1.1.3.2.3.4. Users shall know type of the poll they are participating in beforehand.
-
 * 1.1.3.2.3.5. Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
-
 * 1.1.3.2.3.6. Users shall be able to review lectures by giving stars and optionally providing feedback.
-
 * 1.1.3.2.3.7. Users may need to complete some polls for unlocking some sections of the lecture. 
 
 </details>
 
-<details><summary> 1.1.3.2.4. Notes and Annotation</summary>
+<details><summary>1.1.3.2.4. Notes and Annotation</summary>
 
 * 1.1.3.2.4.1. Each user shall have his/her notes section under each lecture.
-
 * 1.1.3.2.4.2. User shall create and edit notes under notes section via typing.
-
 * 1.1.3.2.4.3. User shall be able to  mention other notes from other lectures or/and other users in his/her.
-
 * 1.1.3.2.4.4. Users shall annotate lecture content by matching lecture content to notes.
 
 </details>
 
-<details><summary> 1.1.3.2.5. Community Events</summary>
+<details><summary>1.1.3.2.5. Community Events</summary>
 
 * 1.1.3.2.5.1. Users who are qualified as lecturers shall create community events.
-
 * 1.1.3.2.5.2. Created events shall include currently enrolled learners.
-
 * 1.1.3.2.5.3. Created events are only specified for various courses, which means some courses may not have an event-creating ability.
-
 * 1.1.3.2.5.4. Created events have a specific date, duration, and limit for the number of participants.
-
 * 1.1.3.2.5.5. Lecturers can give a brief description of the topics of discussion for the event.
-
 * 1.1.3.2.5.6. Lecturers are able to cancel events that they have created.
-
 * 1.1.3.2.5.7. Created events will be visible on the course info page along with the date, duration, and the number of participants.
-
 * 1.1.3.2.5.8. Enrolled students will be able to notify that they will be joining community events with a button click.
-
 * 1.1.3.2.5.9. The number of students who will join the event will be visible to both lecturers and students. 
 
 </details>
 
 </details>
+
 </blockquote></details>
 
-<details><summary> 1.1.4 📝 Lecture Structure</summary><blockquote>
+<details><summary>1.1.4 📝 Lecture Structure</summary><blockquote>
 
 * 1.1.4.1. Lectures shall deliver lecture material in text, images, and embedded videos.
 * 1.1.4.2. Lectures shall have an Introduction where the lecturer presents the lecture in a text.
@@ -258,7 +241,7 @@
 
 </details>
 
-<details><summary> 1.1.5 🛂 Administration</summary><blockquote>
+<details><summary>1.1.5 🛂 Administration</summary><blockquote>
 
 * 1.1.5.1. Admin shall evaluate reports and takes action accordingly.
 * 1.1.5.2. Admin shall be able to ban users permanently and temporarily.
@@ -280,9 +263,8 @@
 * 1.2.1.3. The recommendations will be displayed on the courses' page.
 
 </blockquote></details>
-<details><summary>1.2.2. 🔔 Notifications</summary><blockquote>
 
-<br />
+<details><summary>1.2.2. 🔔 Notifications</summary><blockquote>
 
   * 1.2.2.1 Users shall get notifications from the system.
   * 1.2.2.2 The system shall notify users regarding incoming messages from their communication channels.
@@ -299,9 +281,8 @@
      * 1.2.2.11.1 These notifications should be on the activities or accomplishments of the people they follow.
 
 </blockquote></details>
-<details><summary>1.2.3. 🔎 Searching and Browsing </summary><blockquote>
 
-<br />
+<details><summary>1.2.3. 🔎 Searching and Browsing </summary><blockquote>
 
   * 1.2.3.1 The system shall implement semantic searching.
   * 1.2.3.2 The system shall allow users to search for other users.
@@ -367,6 +348,7 @@
 * 1.2.8.8. Annotations with public visibility should be listed on that annotation's creator's profile page.
 
 </blockquote>
+
 </details>
 
 ## 2. Non-Functional Requirements
