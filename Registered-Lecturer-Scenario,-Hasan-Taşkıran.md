@@ -18,7 +18,6 @@ Hasan is an experienced mobile app developer. He has various experiences in diff
 
 ## Goals
 - He wants to create a course by providing required information for a course creation.
-- Since he is already registered to the app, he will just press the "create" button to start the course creation process after he logged in.
 - He wants to set a course name, indicates a topic, provides a description and define the pre-requirements for this course.
 - He wants to create separate sections for the course to have a learning progress step by step.
 - He wants to set the privacy status of some sections of the created course as private because those sections are not ready to publish yet and still under construction.
