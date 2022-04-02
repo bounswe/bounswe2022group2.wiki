@@ -103,4 +103,9 @@ _Note:_ We decided to create the entire scenario together instead of dividing th
 |-----|:--------:|:------:|  
 |Attended weekly meeting #5 | 2 hours | Communication - Team Meeting |  
 |Created new label type-design to better classify design related work | 2 mins | Classification - Github Management |
+|Managed Issues : |- | Github Management, organisation|
+|Worked on admin operations part of use case diagram | 1 hour | design |
+|Reviewed use case diagram proposals | 40 minutes |Feedback, Design |
+|Attended use case diagram review and class diagram planning meeting | 3 hours | Planning, Communication, Design |
+
 </details>
