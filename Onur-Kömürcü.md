@@ -65,7 +65,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
 |Attended to the second meeting with the team|2 hours|Communication|[Meeting #2 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))|
-|Identified and documented Security & Performance and Reliability requirements related Non-Functional [requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|1 hour|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/33)
+|Identified and documented Security & Performance and Reliability <br /> requirements related Non-Functional [requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|1 hour|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/33)
 |Competitor analysis of [Udemy](https://www.udemy.com)|1 hour|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/27)
 |Research on semantic search|40 minutes|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25)
 |Research on W3 Web Annotation Model|40 minutes|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)
@@ -77,13 +77,13 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
 |Attended to the third meeting with the team|2 hours|Communication|[Meeting #3 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
-|Determined the scenario and acceptance criteria for the [unregistered learner scenario](https://github.com/bounswe/bounswe2022group2/wiki/Unregistered-Learner-Scenario,-Ai-Zheng)|3 hours|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/51)
+|Determined the scenario and acceptance criteria for the <br /> [unregistered learner scenario](https://github.com/bounswe/bounswe2022group2/wiki/Unregistered-Learner-Scenario,-Ai-Zheng)|3 hours|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/51)
 |[Glossary](https://github.com/bounswe/bounswe2022group2/wiki/Requirements) terms are revised and missing terms are added|1h 30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/43)
 |Reviewed the [registered lecturer scenario](https://github.com/bounswe/bounswe2022group2/wiki/Registered-Lecturer-Scenario,-Hasan-Taşkıran)|50 minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/42)
 |Reviewed chat requirements|20 minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/55)
 
 </details>
-<details open><summary>Week 4</summary>
+<details><summary>Week 4</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 |Task|Duration|Type|Link (optional)|
@@ -91,5 +91,16 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Attended to the 4th meeting with the team|1 hour|Communication|[Meeting #4 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))|
 |Documented meeting notes - week #4|2 hours|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/64)|
 |Determined admin requirements|30 minutes|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/65)
+|Unregistered learner scenario revise according to our TA's feedback|1h 30m|Scenario|-|
 
+</details>
+<details open><summary>Week 5</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the 5th meeting with the team|2 hour|Communication|[Meeting #5 Notes]
+|Attended to use case diagram review meeting|3 hours|Communication|[Corresponding Meeting Notes]
+|Events are specified in use case diagram according to requirements <br /> and scenarios to make convenient work.|2 hours|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/82)|
+|View course content section is specified in the use case diagram according <br /> to requirements and scenarios to make convenient work.|1h 30m|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/85)
 </details>
