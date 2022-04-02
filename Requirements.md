@@ -206,7 +206,7 @@
 
 * 1.1.3.2.3.5. Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
 
-* 1.1.3.2.3.6. Users shall be able to rate lectures. 
+* 1.1.3.2.3.6. Users shall be able to review lectures by giving stars and optionally providing feedback.
 
 * 1.1.3.2.3.7. Users may need to complete some polls for unlocking some sections of the lecture. 
 
