@@ -119,6 +119,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Revised the registered lecturer scenario according to the feedbacks|30m|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/83)|
 |Edited the main issue for enrolled course actions part of the use-case diagram|20m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/69)|</details>
 </details>
+
 ***
 
 
