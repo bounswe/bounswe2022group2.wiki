@@ -174,7 +174,7 @@
 
 </details>
 
-<details><summary> 1.1.3.2. User-Lecture Interaction</summary>
+<details><summary>1.1.3.2. User-Lecture Interaction</summary>
 
 <blockquote>
 
