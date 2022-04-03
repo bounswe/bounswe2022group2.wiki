@@ -96,9 +96,10 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
-|Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting Notes for the meeting will be provided|
+|Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting notes for the meeting will be provided|
 |Prepared course creation part of the use-case diagram|1h 30m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/77)|
 |Reviewed use-case diagram's non-lecture related sections|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/70)|
+|Attended to the use-case diagram review meeting|3h|Meeting|Meeting notes for the meeting will be provided|
 </details>
 
 ***
