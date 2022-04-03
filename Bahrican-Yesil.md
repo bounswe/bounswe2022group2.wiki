@@ -117,7 +117,12 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Created the note actions part of the use-case diagram (includes creating, editing, viewing notes). Before starting, checked all requirements and mockups related to this part.|2h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/80)|
 |Created the reviewing course part of the use-case diagram. Before starting, checked all requirements and mockups related to this part.|1h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/81)|
 |Revised the registered lecturer scenario according to the feedbacks|30m|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/83)|
-|Edited the main issue for enrolled course actions part of the use-case diagram|20m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/69)|</details>
+|Edited the main issue for enrolled course actions part of the use-case diagram|20m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/69)|
+|Attended to the use-case diagram review meeting|3h|Meeting|Meeting notes for the meeting will be provided|
+|Reviewed the events part of the use-case diagram|15m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/82)|
+|Reviewed the view course content part of the use-case diagram|15m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/85)|
+|Reviewed the annotations part of the use-case diagram|15m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/84)|
+</details>
 </details>
 
 ***
