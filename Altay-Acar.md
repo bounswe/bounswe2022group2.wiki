@@ -61,7 +61,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Researched about Git and its functionalities|1h|Research|Link unavailable|
 </details>
 
-<details open><summary>Week 2</summary>
+<details><summary>Week 2</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -73,7 +73,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Documenting the results of our research on W3 Web Annotation Data Model|1h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
 </details>
 
-<details open><summary>Week 3</summary>
+<details><summary>Week 3</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -83,7 +83,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Providing mockups for the [unregistered user scenario](https://github.com/bounswe/bounswe2022group2/wiki/Unregistered-Learner-Scenario,-Ai-Zheng)|3h|Design|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/54)|
 </details>
 
-<details open><summary>Week 4</summary>
+<details><summary>Week 4</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -92,14 +92,17 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Research on sequence diagrams and specifically user-case diagrams|1h 30m|Research|Link unavailable|
 </details>
 
-<details open><summary>Week 5</summary>
+<details><summary>Week 5</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting notes for the meeting will be provided|
 |Prepared course creation part of the use-case diagram|1h 30m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/77)|
 |Reviewed use-case diagram's non-lecture related sections|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/70)|
-|Attended to the use-case diagram review meeting|3h|Meeting|Meeting notes for the meeting will be provided|
+|Attended to the use-case diagram review meeting|3h|Meeting|[Meeting notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))|
+|Provided final reviews for the use case diagram's non-lecture related sections|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/70)|
+|Prepared Annotation class of the class diagram|1h 15m|System-Design: Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/87)|
+|Reviewed User class of the class diagram|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/88)|
 </details>
 
 ***
