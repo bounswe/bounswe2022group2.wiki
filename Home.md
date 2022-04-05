@@ -59,5 +59,6 @@ You can see the details of our communication plan by clicking [this link](https:
 
   * [Use Case Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Class-Diagram)
+  * [Sequence Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Sequence-Diagram)
 
 </details>
