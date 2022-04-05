@@ -1,0 +1,1 @@
+Lucidchart link and screenshot of the sequence diagrams will be provided.
