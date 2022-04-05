@@ -51,6 +51,48 @@
 |Researched about Git and GitHub in general|1h 15m|Research|[Git and GitHub Research](#report-about-git-research)|
 </details>
 
+<details><summary>Week 2</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the second meeting with the team|2hrs|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))|
+|Determining System Requirements - Notification|2 hour 30 min|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/32)|
+|Researched about w3 web annotation model|1h 15m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
+|Reviewing Glossary| 20 min|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
+|Research about Semantic Search|1 hour|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25)|
+|Research on Software from Rival Companies|1 hour|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25)|
+
+</details>
+
+<details><summary>Week 3</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the third meeting with the team|2hrs|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
+|Determining Community Event Requirements|2 hour 30 min|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/41)|
+|Creating Persona and Scenario for Community Event|1h 40m|Scenario|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/50)|
+|Reviewing issues| 20 min|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/39)|
+
+
+</details>
+
+<details><summary>Week 4</summary>
+
+<!---Note the **double enter** or else Markdown won't work--->
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the fourth meeting with the team|2hrs|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
+|Revising Community Event Requirements|2 hour 30 min|Documentation|No basic changes were advised by our TBA on the requirements I worked on, so no issue was created|
+|Reviewing issues| 20 min|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/63)|
+
+
+</details>
+
 
 ***
 
