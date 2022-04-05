@@ -99,8 +99,11 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 <!---Note the **double enter** or else Markdown won't work--->
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
-|Attended to the 5th meeting with the team|2 hour|Communication|[Meeting #5 Notes]
-|Attended to use case diagram review meeting|3 hours|Communication|[Corresponding Meeting Notes]
+|Attended to the 5th meeting with the team|2 hours|Communication|[Meeting #5 Notes]
+|Attended to use case diagram review meeting|3 hours|Communication|[Corresponding Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
+|Attended to class diagram review meeting|2h 15m|Communication|[Corresponding Meeting Notes]
 |Events are specified in use case diagram according to requirements <br /> and scenarios to make convenient work.|2 hours|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/82)|
 |View course content section is specified in the use case diagram according <br /> to requirements and scenarios to make convenient work.|1h 30m|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/85)
+|Specified lecture admin class and its relations with other classes|2 hours|Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/99)
+|Addition of all diagrams to corresponding wiki pages|-|Documentation|[Corresponding Issue]()
 </details>
