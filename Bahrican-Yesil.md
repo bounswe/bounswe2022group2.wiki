@@ -125,6 +125,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Created the User part of the class diagram|2h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/88)|
 |Created the Token part of the class diagram|1h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/89)|
 |Reviewed the Course part of the class diagram and written all my feedbacks as comments. There are many sub-classes under this issue and I also reviewed those ones.|1h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/91)|
+|Reviewed the Lecture Admin part of the class diagram and written all my feedbacks as comments. There are some sub-classes under this issue and I also reviewed those ones.|30m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/99)|
 </details>
 </details>
 
