@@ -81,6 +81,9 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Attended weekly meeting #4 | 2 hours | Communication - Team Meeting | [Meeting #4](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022)) | 
 |Updated Privacy Requirements, checked if there are misused words in our requirements page, if so corrected them, checked if every entry under requirements has an entry number, if not added corresponding one | 1 hour 30m | Enhancement, Requirements, Documentation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/53) |  
 |Reviewed changes made to requirements, gave feeedback under the relevant issues | 1 hour 30m | Review / Enhancement | [Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/43) | 
+|Reviewed Admin Requirements | 30m | Review / Enhancement | [Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/65) | 
+
+
 </details>
 
 <details open><summary>Week 5</summary>
