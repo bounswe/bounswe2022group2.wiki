@@ -68,3 +68,29 @@
 |Providing mockups for the creating community event | 3 hrs | Design |
 
 </details>
+
+<details><summary>Week 4</summary>
+
+|Task|Duration|Type|
+|-----|:--------:|:------:|
+|Attended weekly meeting | 2 hrs | Communication |
+|Revising the mockups | 15 min | Design |  
+|Research on the lucid.app and its tools to create use case and class diagrams | 1 hrs | Research |
+
+</details>
+
+
+<details><summary>Week 5</summary>
+
+|Task|Duration|Type|
+|-----|:--------:|:------:|
+|Attended weekly meeting | 2h | Communication |
+|Checked all the requirements and mockups related to annotations | 30m | Research - Use Case Diagrams |
+|Created annotations part of the use case diagram | 1h | Design - Use Case Diagrams |
+|Attended second meeting for reviewing use case diagram and planning class diagram | 3h | Communication, Design |  
+|Revised use case diagram according to the feedback | 15m | Design - Use Case Diagrams |
+|Created class diagram of AppInfo | 30m | Design - Class Diagram |
+|Contributed and revised Course part of the class diagram | 2h | Design - Class Diagram |
+|Reviwed Token part of the class diagram | 10m | Review - Class Diagram |
+
+</details>
