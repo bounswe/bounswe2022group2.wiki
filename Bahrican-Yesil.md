@@ -122,6 +122,9 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Reviewed the events part of the use-case diagram|15m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/82)|
 |Reviewed the view course content part of the use-case diagram|15m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/85)|
 |Reviewed the annotations part of the use-case diagram|15m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/84)|
+|Created the User part of the class diagram|2h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/88)|
+|Created the Token part of the class diagram|1h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/89)|
+|Reviewed the Course part of the class diagram and written all my feedbacks as comments. There are many sub-classes under this issue and I also reviewed those ones.|1h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/91)|
 </details>
 </details>
 
