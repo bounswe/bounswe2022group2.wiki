@@ -101,9 +101,12 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Reviewed use-case diagram's non-lecture related sections|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/70)|
 |Attended to the use-case diagram review meeting|3h|Meeting|[Meeting notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))|
 |Provided final reviews for the use case diagram's non-lecture related sections|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/70)|
-|Prepared Annotation class of the class diagram|1h 15m|System-Design: Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/87)|
+|Prepared Annotation class of the class diagram|1h 15m|System Design: Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/87)|
 |Reviewed User class of the class diagram|40m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/88)|
 |Reviewed viewing course page part of the use case diagram|10m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/78)|
+|Attended to the class diagram review meeting|2h 30m|Meeting|Meeting notes for the meeting will be provided|
+|Prepared SearchEngine and SearchHandler classes of the class diagram|1h 20m|System Design: Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/103)|
+|Added course enrollment action to the Use-Case Diagram|15m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/106)|
 </details>
 
 ***
