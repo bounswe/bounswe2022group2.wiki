@@ -62,7 +62,7 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 
 </details>
 
-<details open><summary>Week 3</summary>
+<details><summary>Week 3</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -82,6 +82,20 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Updated Privacy Requirements, checked if there are misused words in our requirements page, if so corrected them, checked if every entry under requirements has an entry number, if not added corresponding one | 1 hour 30m | Enhancement, Requirements, Documentation | [Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/53) |  
 |Reviewed changes made to requirements, gave feeedback under the relevant issues | 1 hour 30m | Review / Enhancement | [Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/43) | 
 </details>
+
+<details open><summary>Week 5</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting Notes for the meeting will be provided|
+|Created the chat related part of the use-case diagram. Before starting, checked all requirements and mockups related to this part.|2h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/76)|
+|Attended to the use-case diagram review/class diagram meeting|2h 30m|Meeting|[Meeting #5.1-Class Diagram Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))|
+|Documented Meeting#5.1-Class Diagram Meeting Notes|1h|Documentation|[Meeting #5.1-Class Diagram Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))|
+|Created the event related part of the class diagram. Before starting, checked use-case diagram related to this part.|2h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/95)|
+|Created the participant related part of the class diagram. Before starting, checked use-case diagram related to this part.|1h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/97)|
+</details>
+</details>
+
 
 ## Favorite GitHub Repositories
 
