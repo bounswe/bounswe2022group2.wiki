@@ -56,7 +56,8 @@ You can see the details of our communication plan by clicking [this link](https:
     * [Creating Event Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Lecturer-Creates-Community-Event-Scenario,-Ezgi-Ece-Smith)
 
 ## 📈 Diagrams
-  
+
+  * [Use Case Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Class-Diagram)
 
 </details>
