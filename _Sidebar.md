@@ -71,6 +71,7 @@
 
 ## 📈 Diagrams
   
+  * [Use Case Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Class-Diagram)
 
 </details>
