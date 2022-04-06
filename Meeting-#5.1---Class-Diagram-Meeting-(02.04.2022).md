@@ -46,7 +46,7 @@ Discord
 Action items are listed in the order they were discussed during the meeting.
 | # | Details | Assignee(s) | Due Date | Issue |
 |:-:|:--------|:-----------:|:---:|-------|
-| 1 | Class-Chat | Ahmet | 05.04.2022 Tuesday 10:00 |-|
+| 1 | Class-Chat | Ahmet | 05.04.2022 Tuesday 10:00 |[#105](https://github.com/bounswe/bounswe2022group2/issues/105)|
 | 2 | Class-Message | Ecenur | 05.04.2022 Tuesday 10:00 | [#93](https://github.com/bounswe/bounswe2022group2/issues/93)|
 | 3 | Class-Event | Egemen | 05.04.2022 Tuesday 10:00 | [#95](https://github.com/bounswe/bounswe2022group2/issues/95)| 
 | 4 | Class-Tag | Ezgi | 05.04.2022 Tuesday 10:00 | [#98](https://github.com/bounswe/bounswe2022group2/issues/98)|
