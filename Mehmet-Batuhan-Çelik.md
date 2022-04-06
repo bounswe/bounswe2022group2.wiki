@@ -404,7 +404,7 @@ App Store: 4.8/5
 </details>
 
 
-<details open><summary>Week 4</summary>
+<details><summary>Week 4</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
@@ -413,6 +413,24 @@ App Store: 4.8/5
 |Revise Lecture Requirements| 1 hour | Documentation |[Corresponding Issue: 63](https://github.com/bounswe/bounswe2022group2/issues/63)|
 |Review  Issues 60 61 66 67 | 30 minutes | Documentation |[60](https://github.com/bounswe/bounswe2022group2/issues/60)/[61](https://github.com/bounswe/bounswe2022group2/issues/61)/[66](https://github.com/bounswe/bounswe2022group2/issues/66)/[67](https://github.com/bounswe/bounswe2022group2/issues/67)|
 
+
+
+</details>
+<details open><summary>Week 5</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the regular meeting with the team|2.5 hours |Meeting|Notes are not added yet|
+|Attended to the use case diagrams meeting with the team|3 hours |Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))|
+|Issue management for non course related use cases|1 hour|System Design|[#70](https://github.com/bounswe/bounswe2022group2/issues/70)|
+|Use Case diagram for authentication|2 hours|System Design|[#72](https://github.com/bounswe/bounswe2022group2/issues/72)|
+|Class diagram for Chat|1.5 hours|System Design|[#105](https://github.com/bounswe/bounswe2022group2/issues/105)|
+|Class diagram for Course|3 hours|System Design|[#91](https://github.com/bounswe/bounswe2022group2/issues/91)|
+|Sequence diagram for Chat: Sending message|2 hours|System Design|[#114](https://github.com/bounswe/bounswe2022group2/issues/114)|
+|Reviewing Lecture Admin Class Diagram |20 minutes|System Design|[#99](https://github.com/bounswe/bounswe2022group2/issues/99)|
+|Reviewing Enrolled Actions Class Diagram |40 minutes|System Design|[#100](https://github.com/bounswe/bounswe2022group2/issues/100)|
+
+Sums up to 16 hours!
 
 
 </details>
