@@ -422,6 +422,7 @@ App Store: 4.8/5
 |-----|:--------:|:------:|:--------:|
 |Attended to the regular meeting with the team|2.5 hours |Meeting|Notes are not added yet|
 |Attended to the use case diagrams meeting with the team|3 hours |Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))|
+|Attended to the class diagram meeting with the team|2 hours |Meeting|Notes are not added yet|
 |Issue management for non course related use cases|1 hour|System Design|[#70](https://github.com/bounswe/bounswe2022group2/issues/70)|
 |Use Case diagram for authentication|2 hours|System Design|[#72](https://github.com/bounswe/bounswe2022group2/issues/72)|
 |Class diagram for Chat|1.5 hours|System Design|[#105](https://github.com/bounswe/bounswe2022group2/issues/105)|
@@ -430,7 +431,7 @@ App Store: 4.8/5
 |Reviewing Lecture Admin Class Diagram |20 minutes|System Design|[#99](https://github.com/bounswe/bounswe2022group2/issues/99)|
 |Reviewing Enrolled Actions Class Diagram |40 minutes|System Design|[#100](https://github.com/bounswe/bounswe2022group2/issues/100)|
 
-Sums up to 16 hours!
+Sums up to 18 hours!
 
 
 </details>
