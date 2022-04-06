@@ -96,8 +96,11 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Documented Meeting#5.1-Class Diagram Meeting Notes|1h|Documentation|[Meeting #5.1-Class Diagram Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))|
 |Created the event related part of the class diagram. Before starting, checked use-case diagram related to this part.|2h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/95)|
 |Created the participant related part of the class diagram. Before starting, checked use-case diagram related to this part.|1h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/97)|
+|Reviewed the Tag part of the class diagram and written all my feedbacks as comments.|30m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/98)|
+|Attended to the class diagram review and sequence diagram planning meeting.|2h 30m|Meeting - Class and Sequence Diagrams|Meeting notes for the meeting will be provided|
+|Watched beneficial diagram tutorials from Lucidchart's official account.|45m|System Design - Diagrams|[Youtube Channel](https://www.youtube.com/channel/UCnd94o169CbOIJyiEUkTL2A)|
 </details>
-</details>
+
 
 
 ## Favorite GitHub Repositories
