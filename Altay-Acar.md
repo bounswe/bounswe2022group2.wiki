@@ -108,6 +108,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Prepared SearchEngine and SearchHandler classes of the class diagram|1h 20m|System Design: Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/103)|
 |Added course enrollment action to the Use-Case Diagram|15m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/106)|
 |Visually edited class diagram for a more modular and clear look, avoiding crossing connection lines|45m|System Design: Class Diagrams|Link unavailable|
+|Created search parts (user and course) of the sequence diagram|1h 30m|System Design: Sequence Diagrams|[Corresponding Issue 1](https://github.com/bounswe/bounswe2022group2/issues/112) & [Corresponding Issue 2](https://github.com/bounswe/bounswe2022group2/issues/113)|
 </details>
 
 ***
