@@ -42,6 +42,9 @@
 9. After creating the list of sequence diagrams we assigned a member of our team to each item.
 10. We have created an action plan to submit our work done related to the UML software design diagrams.
 
+## Important Notice
+Since the deadline for the submission of PDF file consisting our work done about the UML diagrams is extended to the next week, deadlines specified below are no longer valid. Below deadlines were so near in time to finish the work for submission and submission of the PDF file is no longer necessary. So, item #18 is not necessary anymore.
+
 ## Action Items 
 
 | # | Details | Assignee(s) | Due | Issue |
