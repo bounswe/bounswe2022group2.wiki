@@ -34,6 +34,7 @@
 * [Meeting #4 (24.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))
 * [Meeting #5.1 - Class Diagram Meeting (02.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
 * [Meeting #5.2 - Sequence Diagram Meeting (05.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
+* [Meeting #6 (07.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))
 
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
