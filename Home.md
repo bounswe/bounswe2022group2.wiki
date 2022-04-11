@@ -28,6 +28,7 @@ Hi there! We are junior software developers and computer engineering students at
 4. [Meeting #4 (24.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))
 5. [Meeting #5.1 - Class Diagram Meeting (02.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
 6. [Meeting #5.2 - Sequence Diagram Meeting (05.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
+7. [Meeting #6 (07.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))
 
 ## 💬 Communication Plan
 You can see the details of our communication plan by clicking [this link](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
