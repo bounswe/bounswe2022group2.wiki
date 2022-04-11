@@ -48,7 +48,7 @@ Discord
 ## Action Items 
 Action items are listed in the order they were discussed during the meeting.
 | # | Details | Assignee(s) | Due Date | Issue |
-|:-:|:--------|:-----------:|:---:|-------|
+|:-:|:--------|:-----------:|:--------:|-------|
 | 1 | Document the meeting notes on the wiki | Hasan Can | 12.04.2022 Tuesday 23:59 | [#125](https://github.com/bounswe/bounswe2022group2/issues/125)
 | 2 | Closing all the issues deadlines already expired by their reviewer | Everyone | 12.04.2022 Tuesday 23.59 |
 | 3 | Creating Milestone-1 document | Altay | 13.04.2022 Wednesday 17.00 | 
