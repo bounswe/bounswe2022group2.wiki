@@ -92,7 +92,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Research on sequence diagrams and specifically user-case diagrams|1h 30m|Research|Link unavailable|
 </details>
 
-<details open><summary>Week 5</summary>
+<details><summary>Week 5</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -110,6 +110,14 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Visually edited class diagram for a more modular and clear look, avoiding crossing connection lines|45m|System Design: Class Diagrams|Link unavailable|
 |Created search parts (user and course) of the sequence diagram|1h 30m|System Design: Sequence Diagrams|[Corresponding Issue 1](https://github.com/bounswe/bounswe2022group2/issues/112) & [Corresponding Issue 2](https://github.com/bounswe/bounswe2022group2/issues/113)|
 |Reviewed login and registration parts of the sequence diagram|45m|Review|[Corresponding Issue 1](https://github.com/bounswe/bounswe2022group2/issues/108) & [Corresponding Issue 2](https://github.com/bounswe/bounswe2022group2/issues/109)|
+</details>
+
+<details open><summary>Week 6</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #6|2h|Meeting|Meeting notes for the meeting will be provided|
+|Documented the meeting notes of sequence diagram meeting|1h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/111)|
 </details>
 
 ***
