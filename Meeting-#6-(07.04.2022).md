@@ -62,3 +62,4 @@ Action items are listed in the order they were discussed during the meeting.
 | 11 | Determining Scenarios, Diagrams, Discord, Slack, Google Docs, and GitHub | Ezgi | 13.04.2022 Wednesday 17.00 |
 | 12 | Project Status | Hasan Can | 13.04.2022 Wednesday 17.00 |
 | 13 | Communication Plan, Meeting Notes, Scenarios and MockUps | Ecenur | 13.04.2022 Wednesday 17.00 |
+| 14 | A summary of work done by each team member (in tabular format). Include URIs for relevant issues and Wiki pages. | Everyone | 13.04.2022 Wednesday 17.00 |
