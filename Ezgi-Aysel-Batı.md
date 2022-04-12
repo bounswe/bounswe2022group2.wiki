@@ -36,7 +36,7 @@ Feel free to contact me for any help you need or even just to chat!
 * [Linkedin](https://www.linkedin.com/in/ezgi-aysel-bati/)
 
 ## Contributions
-<details><summary>Week 1</summary>
+<details><summary>Week 1 (04.03- 10.03)</summary>
 
 |Task|Duration|Type|
 |-----|:--------:|:------:|
@@ -51,7 +51,7 @@ _Note:_ It was nice to meet everyone this week, hopefully, we'll make a good tea
 
 </details>
 
-<details><summary>Week 2</summary>
+<details><summary>Week 2 (10.03- 17.03)</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 
@@ -70,7 +70,7 @@ _Note:_ It was nice to meet everyone this week, hopefully, we'll make a good tea
 
 </details>
 
-<details><summary>Week 3</summary>
+<details><summary>Week 3(17.03- 24.03)</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 
@@ -87,7 +87,7 @@ _Note:_ We decided to create the entire scenario together instead of dividing th
 
 </details>
 
-<details><summary>Week 4</summary>  
+<details><summary>Week 4(24.03- 31.03)</summary>  
 
 |Task|Duration|Type|  
 |-----|:--------:|:------:|  
