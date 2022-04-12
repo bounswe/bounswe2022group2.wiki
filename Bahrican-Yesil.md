@@ -113,8 +113,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
-|Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting Notes for the meeting will be provided|
-|Created the note actions part of the use-case diagram (includes creating, editing, viewing notes). Before starting, checked all requirements and mockups related to this part.|2h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/80)|
+|Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting Notes will be prepared|Created the note actions part of the use-case diagram (includes creating, editing, viewing notes). Before starting, checked all requirements and mockups related to this part.|2h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/80)|
 |Created the reviewing course part of the use-case diagram. Before starting, checked all requirements and mockups related to this part.|1h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/81)|
 |Revised the registered lecturer scenario according to the feedbacks|30m|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/83)|
 |Edited the main issue for enrolled course actions part of the use-case diagram|20m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/69)|
@@ -127,12 +126,21 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Reviewed the Course part of the class diagram and written all my feedbacks as comments. There are many sub-classes under this issue and I also reviewed those ones.|1h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/91)|
 |Reviewed the Lecture Admin part of the class diagram and written all my feedbacks as comments. There are some sub-classes under this issue and I also reviewed those ones.|30m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/99)|
 |Reviewed the Participant part of the class diagram.|20m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/97)|
-|Attended to the class diagram review and sequence diagram planning meeting.|2h 30m|Meeting - Class and Sequence Diagrams|Meeting notes for the meeting will be provided|
+|Attended to the class diagram review and sequence diagram planning meeting.|2h 30m|Meeting - Class and Sequence Diagrams|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))|
 |Watched beneficial diagram tutorials from Lucidchart's official account.|45m|System Design - Diagrams|[Youtube Channel](https://www.youtube.com/channel/UCnd94o169CbOIJyiEUkTL2A)|
 |Checked the relations in the class diagram, edited it for a more modular and clear look.|45m|System Design - Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/104)|
+</details>
+
+<details open><summary>Week 6</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #6|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))|
 |Created the registration part of the sequence diagram|2h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/108)|
 |Created the login part of the sequence diagram|1h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/109)|
-</details>
+|Revised the registration part of the sequence diagram according to the feedbacks received in the PS from our TA, Egemen|1h 15m|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/108)|
+|Revised the login part of the sequence diagram according to the feedbacks received in the PS from our TA, Egemen|40m|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/109)|</details>
+
 </details>
 
 ***
