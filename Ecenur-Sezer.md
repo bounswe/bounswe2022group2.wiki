@@ -94,6 +94,24 @@
 </details>
 
 
+<details open><summary>Week 5</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting Notes will be prepared|
+Involved in the Non lecture related part of the use-case diagram (includes creating, editing, viewing notes). Before starting, checked all requirements and mockups related to this part.|2h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/71)|
+|Created the Search, Browse and View Homepage parts of the use-case diagram. Before starting, checked all requirements and mockups related to this part.|3h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/74)|
+|Reviewed the course creation use case diagram|30m|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/77)|
+|Created the Viewing Course part of the use-case diagram|1h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/78)|
+|Attended to the use-case diagram review and class diagram planning meeting|3h|Meeting - Class and Use-Case Diagrams|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))|
+|Created the Class Diagram general issue|30m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/86)|
+|Created the Message and Profile parts of the class diagram|2h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/93)|
+|Reviewed the Search part of the class diagram and written all my feedbacks as comments. |1h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/103)|
+|Detailed the Profile and Message classes after our meeting for class diagrams.|30m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/104)|
+|Attended to the class diagram review and sequence diagram planning meeting.|2h 30m|Meeting - Class and Sequence Diagrams|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))|
+|Watched beneficial diagram tutorials from Lucidchart's official account.|45m|System Design - Diagrams|[Youtube Channel](https://www.youtube.com/channel/UCnd94o169CbOIJyiEUkTL2A)|
+</details>
+
 ***
 
 
