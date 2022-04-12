@@ -99,6 +99,8 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Reviewed the Tag part of the class diagram and written all my feedbacks as comments.|30m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/98)|
 |Attended to the class diagram review and sequence diagram planning meeting.|2h 30m|Meeting - Class and Sequence Diagrams|Meeting notes for the meeting will be provided|
 |Watched beneficial diagram tutorials from Lucidchart's official account.|45m|System Design - Diagrams|[Youtube Channel](https://www.youtube.com/channel/UCnd94o169CbOIJyiEUkTL2A)|
+|Created the Create Event part of the sequence diagram. Before starting, checked use-case diagram and class diagram related to this part.|1h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/121)|
+|Created the Join Event related part of the sequence diagram. Before starting, checked use-case diagram and class diagram related to this part.|1h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/122)|
 </details>
 
 
