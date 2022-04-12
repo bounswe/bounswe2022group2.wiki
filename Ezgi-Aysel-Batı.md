@@ -97,7 +97,7 @@ _Note:_ We decided to create the entire scenario together instead of dividing th
 |Reviewed changes made to irequirements, gave feeedback under the relevant issues | 2 hours | Review / Enhancement |  
 </details>
 
-<details open><summary>Week 5</summary>  
+<details><summary>Week 5 (31.03- 07.04)</summary>  
 
 |Task|Duration|Type|  
 |-----|:--------:|:------:|  
@@ -110,4 +110,15 @@ _Note:_ We decided to create the entire scenario together instead of dividing th
 |Worked on class diagram for Note and Tag classes | 1 hour | design |
 |Attended class diagram planning meeting - had to leave before planning part due to severe connection issues | 1 hour | Planning, Communication, Design |
 
+</details>
+
+<details open><summary>Week 6 (07.04- 14.04)</summary>  
+
+|Task|Duration|Type|  
+|-----|:--------:|:------:|  
+|Review lecture slides about sequence diagram|30 minutes|learning|  
+|Worked on Create Note sequence diagram | 45 minutes |design, documentation |
+|Attended additional meeting(meeting 6.1) ||communiation, planning |
+
+_Note_: I couldn't be too attentive this week due to health reasons, but I tried to stay up to date with work done by my team via meeting notes and created issues. 
 </details>
