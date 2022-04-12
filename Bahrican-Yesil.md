@@ -141,7 +141,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Revised the registration part of the sequence diagram according to the feedbacks received in the PS from our TA, Egemen|1h 15m|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/108)|
 |Revised the login part of the sequence diagram according to the feedbacks received in the PS from our TA, Egemen|40m|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/109)|
 |Revised the indicated parts (you can see them via clicking the issue link) of the use-case diagram after we received feedbacks from our TA, Egemen in the PS.|40m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/124)|
-</details>
+|Reviewed the chat part of the sequence diagram|45m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/114)|</details>
 </details>
 
 ***
