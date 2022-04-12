@@ -116,9 +116,10 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
-|Attended to the weekly meeting - Week #6|2h|Meeting|Meeting notes for the meeting will be provided|
+|Attended to the weekly meeting - Week #6|2h|Meeting|[Meeting notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))|
 |Documented the meeting notes of sequence diagram meeting|1h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/111)|
 |Updated use-case diagram according to the feedback given|45m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/124)|
+|Created the online document for Milestone Report 1 and provided a title page, alongside a table of contents page|45m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/130)|
 </details>
 
 ***
