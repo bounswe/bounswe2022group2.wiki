@@ -147,6 +147,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Wrote the personal Summary of Work Done part of the Milestone Report - 1|1h 15m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
 |Filled the RAM part of the Milestone Report - 1|Will be filled|Milestone Report - 1|Link will be given|
 |Filled the Project Plan of the Milestone Report - 1|Will be filled|Milestone Report - 1|Link will be given|
+|Attended to the sequence-diagram review & milestone-1 planning meeting|2h 30m|Meeting - Sequence Diagram & Milestone-1|Meeting Notes will be provided.|
 </details>
 </details>
 
