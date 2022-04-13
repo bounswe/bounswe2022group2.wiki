@@ -416,7 +416,7 @@ App Store: 4.8/5
 
 
 </details>
-<details open><summary>Week 5</summary>
+<details><summary>Week 5</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
@@ -432,6 +432,18 @@ App Store: 4.8/5
 |Reviewing Enrolled Actions Class Diagram |40 minutes|System Design|[#100](https://github.com/bounswe/bounswe2022group2/issues/100)|
 
 Sums up to 18 hours!
+
+
+</details>
+<details open><summary>Week 6</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the regular meeting with the team|2.5 hours |Meeting|Notes are not added to the wiki  yet|
+|Attended to the sequence diagrams meeting|2.5 hours |Meeting| Meeting 6.1|
+|Reviewing sequence diagram for Chat: Sending message|1 hours|System Design|[#114](https://github.com/bounswe/bounswe2022group2/issues/114)|
+|Creating R.A.M|2.5 hours|Project Planning|[#114](https://github.com/bounswe/bounswe2022group2/issues/123)|
+|Filling R.A.M|1.5 hours|Project Planning|[#114](https://github.com/bounswe/bounswe2022group2/issues/129)|
 
 
 </details>
