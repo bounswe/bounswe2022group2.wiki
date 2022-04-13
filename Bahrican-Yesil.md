@@ -113,7 +113,8 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
-|Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting Notes will be prepared|Created the note actions part of the use-case diagram (includes creating, editing, viewing notes). Before starting, checked all requirements and mockups related to this part.|2h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/80)|
+|Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting Notes will be prepared|
+|Created the note actions part of the use-case diagram (includes creating, editing, viewing notes). Before starting, checked all requirements and mockups related to this part.|2h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/80)|
 |Created the reviewing course part of the use-case diagram. Before starting, checked all requirements and mockups related to this part.|1h|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/81)|
 |Revised the registered lecturer scenario according to the feedbacks|30m|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/83)|
 |Edited the main issue for enrolled course actions part of the use-case diagram|20m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/69)|
