@@ -123,6 +123,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Reviewed create course section of the sequence diagram|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/115)|
 |Filled my personal fields in the RAM|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/129)|
 |Reviewed the communication plan under the evaluation of deliverables part of the Milestone Report 1|15m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/132)|
+|Provided the Evaluation of Processes part of the Milestone Report 1|1h 15m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/136)|
 </details>
 
 ***
