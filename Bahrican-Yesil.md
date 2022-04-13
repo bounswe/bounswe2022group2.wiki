@@ -155,6 +155,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Filled the RAM part of the Milestone Report - 1 by checking all previous issues and effort tables|1h 10m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
 |Filled the Project Plan of the Milestone Report - 1|Will be filled|Milestone Report - 1|Link will be given|
 |Attended to the sequence-diagram review & milestone-1 planning meeting|2h 30m|Meeting - Sequence Diagram & Milestone-1|Meeting Notes will be provided.|
+|Reviewed the RAM of the milestone - 1 report|30m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
 </details>
 </details>
 
