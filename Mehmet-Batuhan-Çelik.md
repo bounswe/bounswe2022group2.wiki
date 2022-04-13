@@ -442,8 +442,8 @@ Sums up to 18 hours!
 |Attended to the regular meeting with the team|2.5 hours |Meeting|Notes are not added to the wiki  yet|
 |Attended to the sequence diagrams meeting|2.5 hours |Meeting| Meeting 6.1|
 |Reviewing sequence diagram for Chat: Sending message|1 hours|System Design|[#114](https://github.com/bounswe/bounswe2022group2/issues/114)|
-|Creating R.A.M|2.5 hours|Project Planning|[#114](https://github.com/bounswe/bounswe2022group2/issues/123)|
-|Filling R.A.M|1.5 hours|Project Planning|[#114](https://github.com/bounswe/bounswe2022group2/issues/129)|
+|Creating R.A.M|2.5 hours|Project Planning|[#123](https://github.com/bounswe/bounswe2022group2/issues/123)|
+|Filling R.A.M|1.5 hours|Project Planning|[#129](https://github.com/bounswe/bounswe2022group2/issues/129)|
 
 
 </details>
