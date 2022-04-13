@@ -86,7 +86,7 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 
 </details>
 
-<details open><summary>Week 5</summary>
+<details><summary>Week 5</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -99,10 +99,21 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Reviewed the Tag part of the class diagram and written all my feedbacks as comments.|30m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/98)|
 |Attended to the class diagram review and sequence diagram planning meeting.|2h 30m|Meeting - Class and Sequence Diagrams|Meeting notes for the meeting will be provided|
 |Watched beneficial diagram tutorials from Lucidchart's official account.|45m|System Design - Diagrams|[Youtube Channel](https://www.youtube.com/channel/UCnd94o169CbOIJyiEUkTL2A)|
-|Created the Create Event part of the sequence diagram. Before starting, checked use-case diagram and class diagram related to this part.|1h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/121)|
-|Created the Join Event related part of the sequence diagram. Before starting, checked use-case diagram and class diagram related to this part.|1h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/122)|
+|Checked the relations in the class diagram, edited it for a more modular and clear look.|45m|System Design - Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/104)|
 </details>
 
+<details open><summary>Week 6</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #6|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))|
+|Created the Create Event part of the sequence diagram. Before starting, checked use-case diagram and class diagram related to this part.|2h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/121)|
+|Created the Join Event related part of the sequence diagram. Before starting, checked use-case diagram and class diagram related to this part.|1h 30m|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/122)|
+|Reviewed the Take Note part of the sequence diagram|1h|System Design - Sequence Diagrams/Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/117)|
+|Wrote the personal Summary of Work Done part of the Milestone Report - 1|2h 15m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
+|Filled the RAM part of the Milestone Report - 1 by checking all previous issues and effort tables|1h 10m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
+|Attended to the sequence-diagram review & milestone-1 planning meeting|2h 30m|Meeting - Sequence Diagram & Milestone-1|Meeting Notes will be provided.|
+</details>
 
 
 ## Favorite GitHub Repositories
