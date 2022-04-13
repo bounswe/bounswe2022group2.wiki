@@ -83,6 +83,8 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Created the authentication-related user requirements and documented them under the [requirements wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)|1h|Documentation-Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/17)|
 |Competitor analysis of [Socrative app](https://www.socrative.com)|1h|Research-Competitor Analysis|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/27)|
 |Reviewed the user requirements|1h|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/16)|
+|Determined the almost done requirements|20m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/17)|
+|Determined the delete account requirements|20m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/17)|
 |Reviewed the system requirements|1h|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/22)|
 |Research on semantic search|1h|Research-Semantic Search|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/25)|
 |Research on W3 Web Annotation Model|1h|Research-W3 Web Annotation Model|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/20)|
@@ -97,7 +99,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Created 3 Issue Templates (Generic-Research-Group)|2h 30m|Issue Templates|[Corresponding Issue - Template links are also added as comments](https://github.com/bounswe/bounswe2022group2/issues/37)|
 |Created an issue and a separate wiki page for the registered lecturer scenario (also linked in the required places)|40 min|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/42)|
 |Determined the persona, user story, goals and preconditions for the registered lecturer scenario|2h|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/44)|
-|Reviewed the non-registered learner scenario|40 min|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/47)|
+|Reviewed the creting event scenario|40 min|Scenario & Mockups|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/47)|
 </details>
 
 <details><summary>Week 4</summary>
@@ -129,6 +131,8 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Reviewed the Course part of the class diagram and written all my feedbacks as comments. There are many sub-classes under this issue and I also reviewed those ones.|1h|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/91)|
 |Reviewed the Lecture Admin part of the class diagram and written all my feedbacks as comments. There are some sub-classes under this issue and I also reviewed those ones.|30m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/99)|
 |Reviewed the Participant part of the class diagram.|20m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/97)|
+|Reviewed the AppInfo part of the class diagram.|20m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/94)|
+|Reviewed the Authentication part of the use-case diagram.|20m|System Design - Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/72)|
 |Attended to the class diagram review and sequence diagram planning meeting.|2h 30m|Meeting - Class and Sequence Diagrams|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))|
 |Watched beneficial diagram tutorials from Lucidchart's official account.|45m|System Design - Diagrams|[Youtube Channel](https://www.youtube.com/channel/UCnd94o169CbOIJyiEUkTL2A)|
 |Checked the relations in the class diagram, edited it for a more modular and clear look.|45m|System Design - Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/104)|
