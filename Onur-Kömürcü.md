@@ -18,9 +18,8 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 <details>
 <summary>Skills</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 
@@ -28,12 +27,11 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 
 
 </details>
-
 <details><summary>Interests</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
 * New technological features and devices 
 * Cars
+* Cooking
 
 </details>
 
@@ -47,7 +45,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 ## CMPE 352 Weekly Work
 <details><summary>Week 1</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
+
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
 |Attended to the first meeting with the team|1h 15m|Communication|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/2#issue-1160034106)|
@@ -61,7 +59,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 </details>
 <details><summary>Week 2</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
+
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
 |Attended to the second meeting with the team|2 hours|Communication|[Meeting #2 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))|
@@ -73,7 +71,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 </details>
 <details><summary>Week 3</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
+
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
 |Attended to the third meeting with the team|2 hours|Communication|[Meeting #3 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))|
@@ -85,7 +83,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 </details>
 <details><summary>Week 4</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
+
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
 |Attended to the 4th meeting with the team|1 hour|Communication|[Meeting #4 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))|
@@ -94,16 +92,29 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Unregistered learner scenario revise according to our TA's feedback|1h 30m|Scenario|-|
 
 </details>
-<details open><summary>Week 5</summary>
+<details><summary>Week 5</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
+
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
-|Attended to the 5th meeting with the team|2 hours|Communication|[Meeting #5 Notes]
-|Attended to use case diagram review meeting|3 hours|Communication|[Corresponding Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
-|Attended to class diagram review meeting|2h 15m|Communication|[Corresponding Meeting Notes]
-|Events are specified in use case diagram according to requirements <br /> and scenarios to make convenient work.|2 hours|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/82)|
-|View course content section is specified in the use case diagram according <br /> to requirements and scenarios to make convenient work.|1h 30m|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/85)
+|Attended to the 5th meeting with the team|2 hours|Communication|[Meeting #5 Notes]()
+|Attended to use case diagram review meeting|3 hours|Communication & Review|[Corresponding Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
+|Attended to class diagram review meeting|2h 15m|Communication & Review|[Corresponding Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
+|Events are specified in use case diagram according to requirements <br /> and scenarios to make convenient work|2 hours|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/82)|
+|View course content section is specified in the use case diagram according <br /> to requirements and scenarios to make convenient work|1h 30m|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/85)
 |Specified lecture admin class and its relations with other classes|2 hours|Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/99)
-|Addition of all diagrams to corresponding wiki pages|-|Documentation|[Corresponding Issue]()
+
+</details>
+<details open><summary>Week 6</summary>
+
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the 6th meeting with the team|1h 45m|Communication|[Meeting #6 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))
+|Attended to the meeting 6.1|2 hours|Communication & Review|[Meeting #6.1 Notes]()
+|Created annotation related sequence diagram|3 hours|Sequence Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/118)
+|Created edit course related sequence diagram|2 hours|Sequence Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/119)
+|Added all diagrams to corresponding wiki pages|1 hour|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/110)
+
+
 </details>
