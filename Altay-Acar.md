@@ -127,7 +127,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Reviewed the RAM and suggested new rows for our works|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/123)|
 |Filled the personal section of the table of work done by each member part of the Milestone Report 1|2h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
 |Revised and finalized use-case diagram|20m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/124)|
-|Provided the Project Repository part of the Milestone Report 1|40m|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/139)|
+|Provided the Project Repository part of the Milestone Report 1|40m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/139)|
 </details>
 
 ***
