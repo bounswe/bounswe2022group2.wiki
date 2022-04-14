@@ -138,7 +138,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Checked the relations in the class diagram, edited it for a more modular and clear look.|45m|System Design - Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/104)|
 </details>
 
-<details open><summary>Week 6</summary>
+<details><summary>Week 6</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
