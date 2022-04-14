@@ -112,13 +112,25 @@ _Note:_ We decided to create the entire scenario together instead of dividing th
 
 </details>
 
-<details open><summary>Week 6 (07.04- 14.04)</summary>  
+<details><summary>Week 6 (07.04- 14.04)</summary>  
 
 |Task|Duration|Type|  
 |-----|:--------:|:------:|  
 |Review lecture slides about sequence diagram|30 minutes|learning|  
 |Worked on Create Note sequence diagram | 45 minutes |design, documentation |
-|Attended additional meeting(meeting 6.1) ||communiation, planning |
+|Attended additional meeting(meeting 6.1) |3 hours|communiation, planning |
+|Revised Create Note sequence diagram in accordance to feedback|1 hour|enhancement, documentation, design|  
+|Filled Responsibility Assignment Matrix (RAM)|30 minutes|documentation|
+|Wrote evaluation of tools used for milestone 1|2 hours|documentation|
+|Reviewed milestone report work done by my teammates|1 hour|review |
+
 
 _Note_: I couldn't be too attentive this week due to health reasons, but I tried to stay up to date with work done by my team via meeting notes and created issues. 
+</details>
+
+<details open><summary>Week 7(14.04- 21.04)</summary>  
+
+|Task|Duration|Type|  
+|-----|:--------:|:------:|  
+
 </details>
