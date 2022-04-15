@@ -33,7 +33,41 @@ Discord
 5. Assigning the tasks and determining the assignees for the use-case diagram
 
 ## Discussion
-Will be filled
+**1.** We went over the software design assignment pdf and ordered the given diagrams according to the most logical completion order as use-case diagram, class diagram, and sequence diagram.
+ 
+**2.** Iterated over the software design assignment pdf to create a task list for the use-case diagram, and assigned people on a volunteering or random basis.
+ 
+**3.** For common tasks that affect others' work or requires a review of another person (such as the revision, requirements, scenarios), the deadline was decided to be 02.04.2022 - Saturday - 14.00.
+ 
+**4.** For the reviewers and documenters, the deadline was decided to be 02.04.2022 - Saturday - 15.00.
+ 
+**5.** To have an objective review process, we also decided to select the reviewer among the people who are not assigned to an issue. This both will help us to complete each other and track what's going around in the other issues.
+ 
+**6.** It was decided that we should create separate titles and subtitles for the use-case diagram and then assign different people to determine these specified diagram parts. We have separated the use-case diagram as:
+ 
+   * Enrolled Course Actions
+       * Note Actions (Creating, editing, viewing them) 
+       * Annotation Actions
+       * Reviewing a Course
+       * Attending and Viewing Events
+       * Viewing Content
+   * Lecturer and Admin Actions
+       * Course Creation
+       * Admin Operations
+   * Non-Lecture Related Sections
+       * Authentication
+       * Viewing Profiles
+       * Chat
+       * Viewing Homepage
+       * Searching - Browsing
+ 
+**7.** We went over the requirements one last time and discussed about improper parts and definitions that our TA was indicated in the last P.S.. It is decided that the parts which should be revised will be issued to whom prepared these requirements in the previous weeks. We will re-open the issues that were related to corresponding requirements and continue from these issues. These can be seen from Meeting #2 notes from [here](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022)).
+ 
+**8.** We went over the scenarios and mockups and discussed about improper parts and definitions that our TA was indicated in the last P.S.. It is decided that the parts which should be revised will be issued to whom prepared these scenarios and mockups in the previous weeks. We will create new revision issues for this purpose if there are no previous issues, or re-open the issues that were related to corresponding scenarios and mockups and continue from these issues. These can be seen from Meeting #3 notes from [here](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022)).
+ 
+**9.** Previous years' repos were analyzed to understand the concept of the diagrams. It was discussed that which diagrams have more priority and which diagrams are depending each other. From these discussions, it was decided that use case should be started to be done. Class diagram and Sequence diagram will be done later on in the given order because they were considered to have strict connections to the use-case diagram.
+
+**10.** Our main weekly task is creating the diagrams according to the software design rules. We picked a very convenient free basic drawing tool for creating the use-case diagram, class diagram, and sequence diagram, namely [Lucidchart App](https://www.lucidchart.com/pages/).
 
 ## Action Items 
 Action items are listed in the order they were discussed during the meeting.
