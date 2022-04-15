@@ -26,7 +26,11 @@ Discord
 - [x] Onur Kömürcü
 
 ## Agenda
-Will be filled
+1. Going over the software design assignment pdf, talking about it in general
+2. Review of the previous week's feedbacks about the requirements, scenarios, and mockups pages
+3. Deciding the use-case diagram parts to create, and sub-sections to work on
+4. Deciding the tool with the help of which we will create the diagrams
+5. Assigning the tasks and determining the assignees for the use-case diagram
 
 ## Discussion
 Will be filled
