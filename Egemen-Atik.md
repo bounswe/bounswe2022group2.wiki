@@ -113,6 +113,8 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Wrote the personal Summary of Work Done part of the Milestone Report - 1|2h 15m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
 |Filled the RAM part of the Milestone Report - 1 by checking all previous issues and effort tables|1h 10m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
 |Attended to the sequence-diagram review & milestone-1 planning meeting|2h 30m|Meeting - Sequence Diagram & Milestone-1|Meeting Notes will be provided.|
+|Reviewed the RAM of the milestone - 1 report|30m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
+|Created project plan and filled it until Class Diagrams|4h 30m|Milestone Report - 1|[Project Plan]()|
 </details>
 
 
