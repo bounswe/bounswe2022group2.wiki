@@ -8,7 +8,7 @@
 📍 **Location:** 
 Discord
 
-🕐 **Duration:** 20:15 - 22:15
+🕐 **Duration:** 20:00 - 22:15
 
 📝 **Note Taker:** Ahmet Yiğit Özdoğan
 
