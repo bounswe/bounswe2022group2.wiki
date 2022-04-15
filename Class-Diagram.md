@@ -1,11 +1,2 @@
-Single screenshot will be added after all tables are created and connected to each other. For now, we can add the ones we created one by one.
-
-## User
-<img width="689" alt="Screen Shot 2022-03-26 at 20 53 08" src="https://user-images.githubusercontent.com/60237280/160252164-0c991a7e-0c7c-4375-8db1-5c8ea50c58ae.png">
-
-
-***
-
-
-## Token
-<img width="709" alt="Screen Shot 2022-03-26 at 21 03 03" src="https://user-images.githubusercontent.com/60237280/160252172-65d110b7-01c0-46ad-b6fc-f3fefef5248d.png">
+Class diagram can also be seen from this [link](https://lucid.app/lucidchart/8688dac0-de02-48d2-bed7-f1ef8d62aba6/edit?invitationId=inv_26b91b21-bb1b-47cd-96e4-a1a28fc9b0ce&page=0_0#).
+![Spring2022Group2_ Class Diagram ](https://user-images.githubusercontent.com/92719802/163504927-7e72841f-ccff-4e62-a2f2-ab191308c7b7.png)
