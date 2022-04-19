@@ -96,7 +96,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
-|Attended to the weekly meeting - Week #5|2h 15m|Meeting|Meeting notes for the meeting will be provided|
+|Attended to the weekly meeting - Week #5|2h 15m|Meeting|[Meeting notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-(31.03.2022))|
 |Prepared course creation part of the use-case diagram|1h 30m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/77)|
 |Reviewed use-case diagram's non-lecture related sections|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/70)|
 |Attended to the use-case diagram review meeting|3h|Meeting|[Meeting notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))|
@@ -128,7 +128,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Filled the personal section of the table of work done by each member part of the Milestone Report 1|2h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
 |Revised and finalized use-case diagram|20m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/124)|
 |Provided the Project Repository part of the Milestone Report 1|40m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/139)|
-|Attended to the sequence-diagram review & Milestone Report 1 planning meeting|2h 30m|Meeting|Meeting notes for the meeting will be provided.|
+|Attended to the sequence-diagram review & Milestone Report 1 planning meeting|2h 30m|Meeting|[Meeting notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))|
 |Reviewed the requirements section of the Milestone Report 1|20m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/142)|
 </details>
 
