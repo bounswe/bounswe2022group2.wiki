@@ -111,6 +111,23 @@ Involved in the Non lecture related part of the use-case diagram (includes creat
 |Attended to the class diagram review and sequence diagram planning meeting.|2h 30m|Meeting - Class and Sequence Diagrams|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))|
 |Watched beneficial diagram tutorials from Lucidchart's official account.|45m|System Design - Diagrams|[Youtube Channel](https://www.youtube.com/channel/UCnd94o169CbOIJyiEUkTL2A)|
 </details>
+<details open><summary>Week 6</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #6|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))|
+|Created the Edit Profile part of the sequence diagram|2h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/120)|
+|Revised the Edit Profile part of the sequence diagram according to the feedbacks received in the PS from our TA, Egemen|1h 15m|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/120)|
+|Revised the indicated parts of the class diagram after we received feedbacks from our TA, Egemen in the PS. I have added a update comment related to my changes.|40m|System Design - Class Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/93)|
+|Closed the main issue of class diagram.|45m|System Design - Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/86)|
+|Created the Communication Plan Evaluation of Deliverables and Deliverables part of the Milestone Report-1|2h|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/132)|
+|Created the Scenarios&Mockups Evaluation of Deliverables and Deliverables part of the Milestone Report-1|2h|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/135)|
+|Wrote the personal Summary of Work Done part of the Milestone Report - 1|2h 15m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
+|Filled the RAM part of the Milestone Report - 1 by checking all previous issues and effort tables|1h 10m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
+|Attended to the sequence-diagram review & milestone-1 planning meeting|2h 30m|Meeting - Sequence Diagram & Milestone-1|Meeting Notes will be provided.|
+|Reviewed the RAM of the milestone - 1 report|30m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
+</details>
+</details>
 
 ***
 
