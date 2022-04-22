@@ -1,14 +1,15 @@
 # CMPE 352 Group 2 - 2022 Spring
 
-## ℹ️ About
+## ℹ️ About Us
 Hi there! We are junior software developers and computer engineering students at Bogazici University. You can find the members of our team below the screenshot.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/60237280/156875994-bf95ca92-67c0-400e-96d7-f99b3ad16b86.png" width="80%">
 </p>
 
+## [📭 Communication Plan](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
 
-## 🙋 Team Members
+## 🎓 Group Members
 
 - [Altay Acar](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)
 - [Egemen Atik](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)
@@ -21,18 +22,18 @@ Hi there! We are junior software developers and computer engineering students at
 - [Muhammed Enes Sürmeli](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)
 - [Bahrican Yesil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
 
-## 👥 Meeting Notes
-1. [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
-2. [Meeting #2 (10.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))
-3. [Meeting #3 (17.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))
-4. [Meeting #4 (24.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))
-5. [Meeting #5 (31.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-(31.03.2022))
-6. [Meeting #5.1 - Class Diagram Meeting (02.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
-7. [Meeting #5.2 - Sequence Diagram Meeting (05.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
-8. [Meeting #6 (07.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))
+## ✍️ Meeting Notes
 
-## 💬 Communication Plan
-You can see the details of our communication plan by clicking [this link](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
+* [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
+* [Meeting #2 (10.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))
+* [Meeting #3 (17.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))
+* [Meeting #4 (24.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))
+* [Meeting #5 (31.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-(31.03.2022))
+* [Meeting #5.1 (02.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
+* [Meeting #5.2 (05.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
+* [Meeting #6 (07.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))
+* Meeting #7 (14.04.2022)
+* Meeting #8 (21.04.2022)
 
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
@@ -40,7 +41,7 @@ You can see the details of our communication plan by clicking [this link](https:
 * [Similar Projects](https://github.com/bounswe/bounswe2022group2/wiki/Similar-Projects)
 * [Base Features](https://github.com/bounswe/bounswe2022group2/wiki/Base-Features)
 
-## 🧐 Research
+## 🕵 Researches
 * Git Related
     * [Git Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)
     * [Git Commands](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands)
@@ -59,7 +60,7 @@ You can see the details of our communication plan by clicking [this link](https:
     * [Creating Event Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Lecturer-Creates-Community-Event-Scenario,-Ezgi-Ece-Smith)
 
 ## 📈 Diagrams
-
+* Diagrams
   * [Use Case Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Class-Diagram)
   * [Sequence Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Sequence-Diagram)
