@@ -97,24 +97,48 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
-|Attended to the 5th meeting with the team|2 hours|Communication|[Meeting #5 Notes]()
-|Attended to use case diagram review meeting|3 hours|Communication & Review|[Corresponding Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
-|Attended to class diagram review meeting|2h 15m|Communication & Review|[Corresponding Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
+|Attended to the 5th meeting with the team|2 hours|Communication|[Meeting #5 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-(31.03.2022))
+|Attended to use case diagram review Meeting #5.1|3 hours|Communication & Review|[Corresponding Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
+|Attended to class diagram review Meeting #5.2|2h 15m|Communication & Review|[Corresponding Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
 |Events are specified in use case diagram according to requirements <br /> and scenarios to make convenient work|2 hours|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/82)|
 |View course content section is specified in the use case diagram according <br /> to requirements and scenarios to make convenient work|1h 30m|Use Case Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/85)
 |Specified lecture admin class and its relations with other classes|2 hours|Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/99)
 
 </details>
-<details open><summary>Week 6</summary>
+<details><summary>Week 6</summary>
 
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
 |Attended to the 6th meeting with the team|1h 45m|Communication|[Meeting #6 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))
-|Attended to the meeting 6.1|2 hours|Communication & Review|[Meeting #6.1 Notes]()
+|Attended to the meeting 6.1|2 hours|Communication & Review|[Meeting #6.1 Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))
 |Created annotation related sequence diagram|3 hours|Sequence Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/118)
 |Created edit course related sequence diagram|2 hours|Sequence Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/119)
-|Added all diagrams to corresponding wiki pages|1 hour|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/110)
+
+
+</details>
+<details><summary>Week 7</summary>
+
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the 7th meeting with the team|2 hours|Communication|[Meeting #7 Notes]()
+|Sequence diagram was adjusted to have the same template across the all diagrams|3 hours|Design|[Sequence Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Sequence-Diagram)
+|Some adjustments were done in use case diagram before documented to wiki page|1 hour|Design|[Use Case Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Use-Case-Diagram)
+|Created wiki pages for diagrams and diagrams were provided afterwards|1 hour|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/110)
+|Filled my section in RAM|20 minutes|Milestone-1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/129)
+|Filled my section in Table of Work Done by Each Team Member|1h 30m|Milestone-1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)
+|Created project plan with @egemenatikk and documented to Milestone-1 report|2h 30m|Milestone-1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/137)
+|Reviewed Introduction & Project Description part of the Milestone-1 report|20 minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/126)
+|Reviewed Forward Plan part of the Milestone-1 report|20 minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/127)
+
+</details>
+<details><summary>Week 8</summary>
+
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the 8th meeting with the team|1h 30m|Communication|[Meeting #8 Notes]()
 
 
 </details>
