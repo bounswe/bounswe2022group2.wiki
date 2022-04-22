@@ -4,39 +4,44 @@
 
 ## [📭 Communication Plan](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
 
-## 💭 Templates
-
-* [Personal Information Page Template](https://github.com/bounswe/bounswe2022group2/wiki/Personal-Information-Page-Template)
-* [Meeting Notes Template](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template)
-</details>
-
 ## 🎓 Group Members
 
-* [Altay Acar](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)
-* [Egemen Atik](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)
-* [Ezgi Aysel Batı](https://github.com/bounswe/bounswe2022group2/wiki/Ezgi-Aysel-Bat%C4%B1)
-* [Mehmet Batuhan Çelik](https://github.com/bounswe/bounswe2022group2/wiki/Mehmet-Batuhan-%C3%87elik)
-* [Hasan Can Erol](https://github.com/bounswe/bounswe2022group2/wiki/Hasan-Can-Erol)
-* [Onur Kömürcü](https://github.com/bounswe/bounswe2022group2/wiki/Onur-K%C3%B6m%C3%BCrc%C3%BC)
-* [Ahmet Yiğit Özdoğan](https://github.com/bounswe/bounswe2022group2/wiki/Ahmet-Yi%C4%9Fit-%C3%96zdo%C4%9Fan)
-* [Ecenur Sezer ](https://github.com/bounswe/bounswe2022group2/wiki/Ecenur-Sezer)
-* [Muhammed Enes Sürmeli](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)
-* [Bahrican Yeşil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
+* [Personal Information Page Template](https://github.com/bounswe/bounswe2022group2/wiki/Personal-Information-Page-Template)
+
+<details open><summary>Group Members</summary>
+
+  * [Altay Acar](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)
+  * [Egemen Atik](https://github.com/bounswe/bounswe2022group2/wiki/Egemen-Atik)
+  * [Ezgi Aysel Batı](https://github.com/bounswe/bounswe2022group2/wiki/Ezgi-Aysel-Bat%C4%B1)
+  * [Mehmet Batuhan Çelik](https://github.com/bounswe/bounswe2022group2/wiki/Mehmet-Batuhan-%C3%87elik)
+  * [Hasan Can Erol](https://github.com/bounswe/bounswe2022group2/wiki/Hasan-Can-Erol)
+  * [Onur Kömürcü](https://github.com/bounswe/bounswe2022group2/wiki/Onur-K%C3%B6m%C3%BCrc%C3%BC)
+  * [Ahmet Yiğit Özdoğan](https://github.com/bounswe/bounswe2022group2/wiki/Ahmet-Yi%C4%9Fit-%C3%96zdo%C4%9Fan)
+  * [Ecenur Sezer ](https://github.com/bounswe/bounswe2022group2/wiki/Ecenur-Sezer)
+  * [Muhammed Enes Sürmeli](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)
+  * [Bahrican Yeşil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
 
 </details>
-
 
 ## ✍️ Meeting Notes
 
-* [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
-* [Meeting #2 (10.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))
-* [Meeting #3 (17.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))
-* [Meeting #4 (24.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))
-* [Meeting #5 (31.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-(31.03.2022))
-* [Meeting #5.1 - Class Diagram Meeting (02.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
-* [Meeting #5.2 - Sequence Diagram Meeting (05.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
-* [Meeting #6 (07.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))
-* [Meeting #6.1(12.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))
+* [Meeting Notes Template](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template)
+</details>
+
+<details open><summary>Meeting Notes</summary>
+
+  * [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
+  * [Meeting #2 (10.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))
+  * [Meeting #3 (17.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-(17.03.2022))
+  * [Meeting #4 (24.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-(24.03.2022))
+  * [Meeting #5 (31.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-(31.03.2022))
+  * [Meeting #5.1 (02.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.1---Class-Diagram-Meeting-(02.04.2022))
+  * [Meeting #5.2 (05.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
+  * [Meeting #6 (07.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))
+  * [Meeting #6.1 (12.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))
+  * Meeting #7 (14.04.2022)
+  * Meeting #8 (21.04.2022)
+</details>
 
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
@@ -48,8 +53,8 @@
 
 * [Semantic Search](https://github.com/bounswe/bounswe2022group2/wiki/Semantic-Search)
 * [W3C Web Annotation Model](https://github.com/bounswe/bounswe2022group2/wiki/W3-Web-Annotation-Data-Model)
-
-<details><summary>ℹ️ About Git</summary>
+* [GitHub Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
+<details open><summary>About Git</summary>
   
   * [Git Commands](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands)
   * [Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)
@@ -57,16 +62,9 @@
 
 </details>
 
-<details><summary>📁 GitHub Repos</summary>
-
-  * [👍 Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
-
-</details>
-
-
 ## 🖼️ Scenarios & Mockups
 
-<details><summary>Scenarios</summary>
+<details open><summary>Scenarios</summary>
   
   * [Registered Lecturer Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Registered-Lecturer-Scenario,-Hasan-Ta%C5%9Fk%C4%B1ran)
   * [Unregistered Learner Scenario](https://github.com/bounswe/bounswe2022group2/wiki/Unregistered-Learner-Scenario,-Ai-Zheng)
@@ -75,6 +73,8 @@
 
 ## 📈 Diagrams
   
+<details open><summary>Diagrams</summary>
+
   * [Use Case Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Use-Case-Diagram)
   * [Class Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Class-Diagram)
   * [Sequence Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Sequence-Diagram)
