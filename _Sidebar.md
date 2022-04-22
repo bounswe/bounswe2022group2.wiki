@@ -39,7 +39,7 @@
   * [Meeting #5.2 (05.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235.2-Sequence-Diagram-Meeting-(05.04.2022))
   * [Meeting #6 (07.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))
   * [Meeting #6.1 (12.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))
-  * [Meeting #7 (14.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/_new?wiki%5Bname%5D=_Footer)
+  * [Meeting #7 (14.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%237-(14.04.2022))
   * Meeting #8 (21.04.2022)
 </details>
 
