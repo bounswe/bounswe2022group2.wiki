@@ -53,12 +53,12 @@
 
 * [Semantic Search](https://github.com/bounswe/bounswe2022group2/wiki/Semantic-Search)
 * [W3C Web Annotation Model](https://github.com/bounswe/bounswe2022group2/wiki/W3-Web-Annotation-Data-Model)
-* [GitHub Repos We Liked](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
-<details open><summary>About Git</summary>
-  
+* [Favorite Repos](https://github.com/bounswe/bounswe2022group2/wiki/Repos-We-Liked)
+<details open><summary>Git Related</summary>
+
+  * [Git Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)  
   * [Git Commands](https://github.com/bounswe/bounswe2022group2/wiki/Git-Commands)
-  * [Summary](https://github.com/bounswe/bounswe2022group2/wiki/Git-Summary)
-  * [History](https://github.com/bounswe/bounswe2022group2/wiki/Git-History)
+  * [Git History](https://github.com/bounswe/bounswe2022group2/wiki/Git-History)
 
 </details>
 
