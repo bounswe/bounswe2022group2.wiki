@@ -170,9 +170,13 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Attended to the weekly meeting - Week #8|1h 30m|Weekly Meeting|Meeting Notes will be provided.|
-|Created the practice app folder & practiced first commit and pull request with the practice app|30m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/143)|
-|Created .gitignore file for Django (at inital step for Javascript but then converted)|45m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/143)|
-|Researched about the branch protection rules, determined the ones that we need and communicated with our TA via Slack to implement|1h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/143)|
+|Created the practice app folder & practiced the first commit and pull request with the practice app|30m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/143)|
+|Created .gitignore file for Django (at initial step for Javascript but then converted)|1h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/143)|
+|Researched the branch protection rules, determined the ones that we need, and communicated with our TA via Slack to implement|1h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/143)|
+|Read and analyzed the practice app assignment description PDF and researched the given topics.|1h 15m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/146)|
+|Determined the base features of the API that we will develop|1h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/146)|
+|Craeted a to-do list for the whole team about the practice app. We will be extracting some specific issues in the upcoming days from this list of tasks.|1h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/146)|
+|Researched a collective list of free and public APIs. Then, I detailly analyzed and chose some of them as favorites.|1h 30m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/147)|
 </details>
 </details>
 
