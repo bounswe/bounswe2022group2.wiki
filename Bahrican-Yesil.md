@@ -138,11 +138,11 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Checked the relations in the class diagram, edited it for a more modular and clear look.|45m|System Design - Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/104)|
 </details>
 
-<details open><summary>Week 6</summary>
+<details><summary>Week 6</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
-|Attended to the weekly meeting - Week #6|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))|
+|Attended to the weekly meeting - Week #6|1h 45m|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-(07.04.2022))|
 |Created the registration part of the sequence diagram|2h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/108)|
 |Created the login part of the sequence diagram|1h|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/109)|
 |Revised the registration part of the sequence diagram according to the feedbacks received in the PS from our TA, Egemen|1h 15m|System Design - Sequence Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/108)|
@@ -150,11 +150,19 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Revised the indicated parts (you can see them via clicking the issue link) of the use-case diagram after we received feedbacks from our TA, Egemen in the PS.|40m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/124)|
 |Reviewed the chat part of the sequence diagram|45m|System Design - Use Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/114)|
 |Created the Introduction&Project Description part of the Milestone Report-1|2h|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/126)|
-|Wrote the Forward Plan part of the Milestone Report - 1|1h 10m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/127)|
-|Created the Table of Work Done by Each Team Member and wrote the personal Summary of Work Done part of the Milestone Report - 1|2h 15m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
+|Attended to the sequence-diagram review & milestone-1 planning meeting|2h|Meeting - Sequence Diagram & Milestone-1|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))|
+</details>
+<details open><summary>Week 7</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #7|1h 15m|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%237-(14.04.2022))|
+|Created the Table of Work Done by Each Team Member|1h|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
+|Filled the personal Summary of Work Done part of the Milestone Report - 1|2h|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
 |Filled the RAM part of the Milestone Report - 1 by checking all previous issues and effort tables|1h 10m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
-|Attended to the sequence-diagram review & milestone-1 planning meeting|2h 30m|Meeting - Sequence Diagram & Milestone-1|Meeting Notes will be provided.|
 |Reviewed the RAM of the milestone - 1 report|30m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
+|Wrote the Forward Plan part of the Milestone Report - 1|1h 10m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/127)|
+|Reviewed the whole milestone report-1 and the works done by other team members|1h 15m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/128)|
 </details>
 </details>
 
