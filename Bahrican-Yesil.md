@@ -164,6 +164,16 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Wrote the Forward Plan part of the Milestone Report - 1|1h 10m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/127)|
 |Reviewed the whole milestone report-1 and the works done by other team members|1h 15m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/128)|
 </details>
+
+<details open><summary>Week 8</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #8|1h 30m|Weekly Meeting|Meeting Notes will be provided.|
+|Created the practice app folder & practiced first commit and pull request with the practice app|30m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/143)|
+|Created .gitignore file for Django (at inital step for Javascript but then converted)|45m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/143)|
+|Researched about the branch protection rules, determined the ones that we need and communicated with our TA via Slack to implement|1h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/143)|
+</details>
 </details>
 
 ***
