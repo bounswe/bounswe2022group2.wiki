@@ -41,6 +41,7 @@
   * [Meeting #6.1 (12.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))
   * [Meeting #7 (14.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%237-(14.04.2022))
   * Meeting #8 (21.04.2022)
+  * [Meeting #9 (12.04.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%239-(01.05.2022))
 </details>
 
 ## 🛣 Milestones
