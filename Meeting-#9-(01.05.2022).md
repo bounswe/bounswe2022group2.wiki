@@ -85,13 +85,13 @@ We decided to focus on these parts in the next weeks after the built of base str
 
 **5.** Branch Name Convention
 We decided to have a common branch name convention among the team. We discussed possible conventions we may follow and finally we decided to use the following one:
-> practice-app/(type)/(topic detail)-(issue number)
+> practice-app/(type)/(topic detail)-#(issue number)
 
 Examples:
 
-> practice-app/feature/login-41
+> practice-app/feature/login-#41
 
-> practice-app/bug/login-credential-error-43
+> practice-app/bug/login-credential-error-#43
 
 Additionally, we decided the obey the following rules:
 1. We will create a corresponding issue for each branch we will create.
