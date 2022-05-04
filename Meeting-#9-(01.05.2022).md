@@ -90,6 +90,7 @@ We decided to have a common branch name convention among the team. We discussed 
 Examples:
 
 > practice-app/feature/login-41
+
 > practice-app/bug/login-credential-error-43
 
 Additionally, we decided the obey the following rules:
