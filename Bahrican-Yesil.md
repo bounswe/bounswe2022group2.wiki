@@ -152,7 +152,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Created the Introduction&Project Description part of the Milestone Report-1|2h|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/126)|
 |Attended to the sequence-diagram review & milestone-1 planning meeting|2h|Meeting - Sequence Diagram & Milestone-1|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))|
 </details>
-<details open><summary>Week 7</summary>
+<details><summary>Week 7</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -165,7 +165,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Reviewed the whole milestone report-1 and the works done by other team members|1h 15m|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/128)|
 </details>
 
-<details open><summary>Week 8</summary>
+<details><summary>Week 8</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -177,6 +177,14 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Determined the base features of the API that we will develop|1h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/146)|
 |Craeted a to-do list for the whole team about the practice app. We will be extracting some specific issues in the upcoming days from this list of tasks.|1h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/146)|
 |Researched a collective list of free and public APIs. Then, I detailly analyzed and chose some of them as favorites.|1h 30m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/147)|
+</details>
+
+<details open><summary>Week 9</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #9|2h 5m|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%239-(01.05.2022))|
+|Documented weekly meeting notes - Week #9|2h|Weekly Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/148)|
 </details>
 </details>
 
