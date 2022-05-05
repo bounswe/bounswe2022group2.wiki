@@ -170,5 +170,5 @@ Action items are listed in the order they were discussed during the meeting.
 | 38 | Implement the get specific event details endpoint | Muhammed Enes Sürmeli | 08.05.2022 Sunday @ 23:59 ||
 | 39 | Write all unit tests related to the get specific event details endpoint | Muhammed Enes Sürmeli | 08.05.2022 Friday @ 23:59 ||
 | 40 | Everyone will be implementing the front-end part of the API that s/he developed. | Everyone | 13.05.2022 Sunday @ 23:59 ||
-| 41 | Integrate the weather condition tracker API | Altay Acar (Supporters: Bahrican Yeşil, Onur Kömürcü) | 08.05.2022 Sunday @ 23:59 ||
-| 42 | Integrate the geolocation API | Muhammed Enes Sürmeli (Supporters: Egemen Atik, Hasan Can Erol) | 08.05.2022 Friday @ 23:59 ||
+| 41 | Integrate the weather condition tracker API | Muhammed Enes Sürmeli (Supporters: Bahrican Yeşil, Onur Kömürcü) | 08.05.2022 Sunday @ 23:59 ||
+| 42 | Integrate the geolocation API | Altay Acar (Supporters: Egemen Atik, Hasan Can Erol) | 08.05.2022 Friday @ 23:59 ||
