@@ -194,6 +194,16 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Research unit test packages for Node.js&Express.js, integrate the Mocha package.|1h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/153)|
 |Write the unit tests of the signup endpoint, and run the tests.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/153)|
 </details>
+
+<details open><summary>Week 10</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Create the lesson and category models, connect them with category_id field in the back-end of the practice app.|1h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
+|Implement the get lessons by category endpoint in the back-end of the practice app.|1h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
+|Test the get lessons by category endpoint with Postman and create both automatic and manual documentation.|1h 15m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
+|Write the unit tests of the get lessons by category endpoint, and run the tests.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/160)|
+</details>
 </details>
 
 ***
