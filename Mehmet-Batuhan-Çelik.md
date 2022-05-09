@@ -435,7 +435,7 @@ Sums up to 18 hours!
 
 
 </details>
-<details open><summary>Week 6</summary>
+<details><summary>Week 6</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
@@ -445,5 +445,31 @@ Sums up to 18 hours!
 |Creating R.A.M|2.5 hours|Project Planning|[#123](https://github.com/bounswe/bounswe2022group2/issues/123)|
 |Filling R.A.M|1.5 hours|Project Planning|[#129](https://github.com/bounswe/bounswe2022group2/issues/129)|
 
+
+</details>
+<details open><summary>Weeks 7 8 9</summary>
+
+### This was the point everything in my curriculum collided and sadly I forgot to write my weekly efforts for a month.
+You can find them in a cumulative way bellow, in a chronological order.
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the meeting 6.1 with the team, I was the notetaker for this meeting|2 hours |Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))|
+|Attended to the meeting 7 with the team|2 hours |Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%237-(14.04.2022))|
+|Added requirements to milestone report and wrote evaluation about them|1 hours|Meeting|[#142](https://github.com/bounswe/bounswe2022group2/issues/142)|
+|Attended to the meeting 8 with the team|1 hour |Meeting| Meeting notes are not added yet.|
+
+</details>
+<details open><summary>Week 10</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|:------:|:--------:|
+|Attended to the meeting 9 with the team|2 hours 5 minutes|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%239-(01.05.2022))|
+|Studied Node.js for practice app| 10 hours | Studying | No issue created for this task|
+|Reviewed PR request for base setup of practice app backend| 20 minutes| Reviewing | [PR request](https://github.com/bounswe/bounswe2022group2/pull/154)|
+|Implemented Category Model for practice app backend| 1 hour | Implementing Feature | [#163](https://github.com/bounswe/bounswe2022group2/issues/163)|
+|Implemented POST /api/category endpoint| 7 hours | Implementing Feature | [#165](https://github.com/bounswe/bounswe2022group2/issues/165)|
+|Implemented GET /api/category endpoint| 1 hour | Implementing Feature | [#167](https://github.com/bounswe/bounswe2022group2/issues/167)|
+
+Time spend on POST /api/category may seem superficial but this was my first JS experience and instead of implementing createCategory function, I tried to add a filter to mongoose to apply required wikipedia API searches automatically. This resulted in lots of issues who still haunt me in my dreams. 
 
 </details>
