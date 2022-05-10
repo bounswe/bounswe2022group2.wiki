@@ -185,14 +185,14 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |-----|:--------:|------:|--------:|
 |Attended to the weekly meeting - Week #9|2h 5m|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%239-(01.05.2022))|
 |Documented weekly meeting notes - Week #9|2h|Weekly Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/148)|
-|Set up the base structure of the back-end of the practice app.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/149)|
-|Integrate express.js framework and all related functions.|1h 15m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/149)|
-|Install MongoDB, create a local DB, and build the connection with the MongoDB database of the back-end of the practice app.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/150)|
+|Set up the base structure of the back-end of the practice app.|2h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/149)|
+|Integrate express.js framework and all related functions.|1h 45m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/149)|
+|Install MongoDB, create a local DB, and build the connection with the MongoDB database of the back-end of the practice app.|2h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/150)|
 |Create the user model and validators in the back-end of the practice app.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/151)|
-|Implement the signup endpoint in the back-end of the practice app.|1h 15m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/152)|
-|Test the signup endpoint with Postman and create both automatic and manual documentation.|1h 15m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/152)|
-|Research unit test packages for Node.js&Express.js, integrate the Mocha package.|1h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/153)|
-|Write the unit tests of the signup endpoint, and run the tests.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/153)|
+|Implement the signup endpoint in the back-end of the practice app.|2h 15m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/152)|
+|Test the signup endpoint with Postman and create both automatic and manual documentation.|1h 55m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/152)|
+|Research unit test packages (such as Jest, Mocha, and so on) for Node.js&Express.js, integrate the Mocha package.|2h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/153)|
+|Write the unit tests of the signup endpoint, and run the tests.|2h 15m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/153)|
 </details>
 
 <details open><summary>Week 10</summary>
@@ -200,9 +200,9 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Create the lesson and category models, connect them with category_id field in the back-end of the practice app.|1h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
-|Implement the get lessons by category endpoint in the back-end of the practice app.|1h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
-|Test the get lessons by category endpoint with Postman and create both automatic and manual documentation.|1h 15m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
-|Write the unit tests of the get lessons by category endpoint, and run the tests.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/160)|
+|Implement the get lessons by category endpoint in the back-end of the practice app.|1h 45m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
+|Test the get lessons by category endpoint with Postman and create both automatic and manual documentation.|2h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
+|Write the unit tests of the get lessons by category endpoint, and run the tests.|1h 50m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/160)|
 </details>
 </details>
 
