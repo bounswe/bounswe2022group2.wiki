@@ -126,7 +126,7 @@ _Note:_ We decided to create the entire scenario together instead of dividing th
 _Note_: I couldn't be too attentive this week due to health reasons, but I tried to stay up to date with work done by my team via meeting notes and created issues. 
 </details>
 
-<details open><summary>Week 7(14.04- 21.04)</summary>  
+<details><summary>Week 7(14.04- 21.04)</summary>  
 
 |Task|Duration|Type|  
 |-----|:--------:|:------:|  
@@ -134,5 +134,44 @@ _Note_: I couldn't be too attentive this week due to health reasons, but I tried
 |Wrote evaluation of tools used for milestone 1|2 hours|documentation|
 | Filled Work done by each member table's relevant parts | 3 hours | documentation |  
 |Reviewed milestone report work done by my teammates|1 hour|review |
+
+</details>
+
+<details><summary>Week 8(21.04 - 28.04)</summary>  
+
+|Task|Duration|Type|  
+|-----|:--------:|:------:|  
+|Attended weekly meeting #8 | 1hr 30 mins | Communication - Team Meeting |  
+|Took meeting notes | within meeting | Documentation |  
+|Research & Study on how to use 3rd party API | 1hr | Research, Learning |  
+|Research & Study on how to write an API | 1hr | Research, Learning |  
+|Course material review, investigating details of practice app assignment | 1hr | Lecture catch-up, Learning |
+
+
+</details>
+
+<details open><summary>Week 9(28.04 - 05.05)</summary>  
+
+|Task|Duration|Type|  
+|-----|:--------:|:------:|  
+|Attended weekly meeting #9| 2hr 5 mins | Communication - Team Meeting | 
+
+
+</details>
+
+<details open><summary>Week 10(05.05 - 12.05 )</summary>  
+
+|Task|Duration|Type|  
+|-----|:--------:|:------:|  
+| Watch Node.js course & try the practices | ???? A LOT | Learning | 
+|Attended weekly meeting #10| 1hr 5 mins | Communication - Team Meeting | 
+
+</details>
+
+<details open><summary>Week 11(12.05 - 19.05 )</summary>  
+
+|Task|Duration|Type|  
+|-----|:--------:|:------:|  
+
 
 </details>
