@@ -47,6 +47,7 @@
 
 ## 🛣 Milestones
 * [Milestone 1](https://github.com/bounswe/bounswe2022group2/blob/master/deliverables/M1-Group-2-Milestone%20Report%201%20(3).pdf)
+* [Milestone 2]()
 
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
