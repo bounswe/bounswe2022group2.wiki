@@ -112,7 +112,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Reviewed login and registration parts of the sequence diagram|45m|Review|[Corresponding Issue 1](https://github.com/bounswe/bounswe2022group2/issues/108) & [Corresponding Issue 2](https://github.com/bounswe/bounswe2022group2/issues/109)|
 </details>
 
-<details open><summary>Week 6</summary>
+<details><summary>Week 6</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -121,16 +121,69 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Updated use-case diagram according to the feedback given|45m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/124)|
 |Created the online document for Milestone Report 1 and provided a title page, alongside a table of contents page|45m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/130)|
 |Reviewed create course section of the sequence diagram|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/115)|
+|Revised and finalized use-case diagram|20m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/124)|
+|Attended to the sequence-diagram review & Milestone Report 1 planning meeting|2h 30m|Meeting|[Meeting notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))|
+</details>
+
+<details><summary>Week 7</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #7|1h 15m|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%237-(14.04.2022))|
+|Filled the personal Summary of Work Done part of the Milestone Report - 1|2h|Milestone Report - 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
 |Filled my personal fields in the RAM|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/129)|
 |Reviewed the communication plan under the evaluation of deliverables part of the Milestone Report 1|15m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/132)|
 |Provided the Evaluation of Processes part of the Milestone Report 1|1h 15m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/136)|
 |Reviewed the RAM and suggested new rows for our works|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/123)|
-|Filled the personal section of the table of work done by each member part of the Milestone Report 1|2h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/131)|
-|Revised and finalized use-case diagram|20m|System Design: Use-Case Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/124)|
-|Provided the Project Repository part of the Milestone Report 1|40m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/139)|
-|Attended to the sequence-diagram review & Milestone Report 1 planning meeting|2h 30m|Meeting|[Meeting notes for the meeting](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236.1(12.04.2022))|
 |Reviewed the requirements section of the Milestone Report 1|20m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/142)|
 |Reviewed, finalized, and prepared the Milestone Report 1 for submission and submitted the report|45m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/128)|
+|Provided the Project Repository part of the Milestone Report 1|40m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/139)|
+</details>
+
+<details><summary>Week 8</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #8|1h 30m|Weekly Meeting|Meeting Notes for the meeting will be provided.|
+|Read and analyzed the practice app assignment description PDF and researched the given topics.|1h 15m|Practice App|Link unavailable|
+|Researched a collective list of free and public APIs.|2h|Practice App|Link unavailable|
+</details>
+
+<details><summary>Week 9</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #9|2h 5m|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%239-(01.05.2022))|
+|Researched on public APIs for Geocoding and Geolocation|3h|Research|Link unavailable|
+</details>
+
+<details><summary>Week 10</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Identified the best available public APIs that we can use for geocoding and decided the one we will use|2h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/169)|
+|Create the event model and validators in the back-end of the practice app.|3h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/193)|
+|Implement the geocoding API call for the create event POST endpoint in the back-end of the practice app.|3h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/195)|
+|Implement the create event POST endpoint in the back-end of the practice app.|4h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/195)|
+|Test the create event POST endpoint with Postman and create both automatic and manual documentation.|2h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/195)|
+|Reviewed the pull request about creating the user model|30m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/156)|
+|Reviewed the pull request about get lesson by category endpoint|40m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/161)|
+|Reviewed the pull request about creating the category model|30m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/164)|
+</details>
+
+<details open><summary>Week 11</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #11|2h|Weekly Meeting|Meeting Notes for the meeting will be provided.|
+|Write the unit tests of the create event POST endpoint, and run the tests.|2h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/211)|
+|Implement the get attended events GET endpoint in the back-end of the practice app.|3h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/217)|
+|Test the get attended events GET endpoint with Postman and create both automatic and manual documentation.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/217)|
+|Write the unit tests of the get attended events GET endpoint, and run the tests.|3h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/218)|
+|Revised the unit tests of the create event POST endpoint according to the feedback received.|2h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/211)|
+|Revised the implementation of the create event POST endpoint according to the feedback received.|45m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/195)|
+|Reviewed the pull request about creating category page in frontend|40m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/205)|
+|Reviewed the pull request about creating signup page in frontend|40m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/235)|
 </details>
 
 ***
