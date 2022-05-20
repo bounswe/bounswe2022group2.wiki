@@ -7,14 +7,14 @@
 - **Query Parameters:** None
 - **Body Data:** user_id: ObjectId, lesson_id: ObjectId and all of them are required
 - **Example request body:**
-```
+```json
 {
       "user_id": "6280e289fed5174e18c40848",
       "lesson_id": "62800034ba1d9c19fee948e3"
   }
 ```
 - **Example response body:** 
-```
+```json
       "resultMessage": "Lesson is successfully dropped.",
            "user": {
                  "email": "email1",
@@ -31,7 +31,7 @@
                  "category_id": "62800034ba1d9c19fee948e3",
                  "id": "62800034ba1d9c19fee948e3"
            }
-  }
+  
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/17951279/UyxjFRYY)
 
@@ -42,14 +42,14 @@
 - **Query Parameters:** None
 - **Body Data:** user_id: ObjectId, lesson_id: ObjectId and all of them are required
 - **Example request body:**
-```
+```json
 {
   "user_id": "62875e31bda2ad3f5a542a72",
   "lesson_id": "6287b549fb9a4a0a6de05caf"
 }
 ```
 - **Example response body:** 
-```
+```json
 {
   "resultMessage": "Lesson is successfully dropped.",
   "user": {
@@ -72,6 +72,71 @@
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/20983805/UyxohPhD)
 
+### Fetch Attended Events - POST ###
+
+- **Endpoint:** /user/attendedEvents
+- **Description:** When given a parameter of a valid user_id, fetches all the events that the user with that user_id attends.
+A JSON object with two keys: resultMessage and events is returned upon request, where events is an array of JSON objects. Each element in the events array is a JSON object for events and has the structure:
+```json
+{
+        "_id": "",
+        "title": "",
+        "date": "",
+        "location": "",
+        "host_id": "",
+        "lesson_id": "",
+        "__v": 0
+}
+```
+- **Query Parameters:** user_id: string
+- **Body Data:** None
+- **Example Request Query Parameter:**
+```json
+{
+        "user_id": "6283b4abb2bfe69a7025f2f8"
+}
+```
+- **Example Response Body:**
+```json
+{
+  "resultMessage": "Events are successfully fetched.",
+  "events": [
+    [
+      {
+        "_id": "6284e90a4677d5f44115e84f",
+        "title": "Top of the Alps",
+        "date": "2023-10-21T21:00:00.000Z",
+        "location": "Mont Blanc",
+        "host_id": "6283b4abb2bfe69a7025f2f6",
+        "lesson_id": "6283b6deb5a032a244f75018",
+        "__v": 0
+      }
+    ],
+    [
+      {
+        "_id": "6285069d3a913991af6f0e9d",
+        "title": "Visiting the British Museum",
+        "date": "2022-12-11T21:00:00.000Z",
+        "location": "Great Russell St, London WC1B 3DG, UK",
+        "host_id": "6283b4abb2bfe69a7025f2f6",
+        "lesson_id": "6283b6deb5a032a244f75018",
+        "__v": 0
+      }
+    ],
+    [
+      {
+        "_id": "628506c23a913991af6f0ea0",
+        "title": "Picnic & Gathering",
+        "date": "2022-07-20T21:00:00.000Z",
+        "location": "Bebek Yolu Sokağı, 34470 Sarıyer/İstanbul, Turkey",
+        "host_id": "6283b4abb2bfe69a7025f2f6",
+        "lesson_id": "6283b6deb5a032a244f75018",
+        "__v": 0
+      }
+    ]
+  ]
+}
+```
 
 ## Category Related Endpoints ##
 
@@ -82,11 +147,11 @@
 - **Query Parameters:** filter is required
 - **Body Data:** none
 - **Example request query:** 
-```
-'http://localhost:3000/category/filter?title=mat' 
+```json
+http://localhost:3000/category/filter?title=mat
 ```
 - **Example response body:** 
-```
+```json
 {
   "resultMessage": "Categories are successfully filtered by title.",
   "categories": [
@@ -124,7 +189,7 @@ Note that all error messages and result message mentioned above are returned wit
 - **Query Parameters:** none
 - **Body Data:** title: string, description: string, date: string, location: string, host_id: string, lesson_id: string
 - **Example request body:** 
-```
+```json
 {
     "title": "Top of the Alps",
     "description": "We will be testing the edges of our adrenaline levels and climb up to the top of Mont Blanc for our course Introduction to Mountaineering.",
@@ -135,7 +200,7 @@ Note that all error messages and result message mentioned above are returned wit
 }
 ```
 - **Example response body:** 
-```
+```json
 {
   "resultMessage": "Event successfully created.",
   "event": {
@@ -158,11 +223,11 @@ Note that all error messages and result message mentioned above are returned wit
 - **Query Parameters:** None
 - **Body Data:** event_id: ObjectId and it is required
 - **Example request query:**   
-```
-/event/details?event_id=6283cf8e75db501f6c0a7cc6
+```json
+http://localhost:3000/event/details?event_id=6283cf8e75db501f6c0a7cc6
 ```
 - **Example response body:** 
-```
+```json
  {
 "resultMessage": "Event is successfully fetched.",
 "event": {
