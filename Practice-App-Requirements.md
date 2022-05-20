@@ -12,6 +12,12 @@
 
 </details>
 
+<details><summary>1.1.1.2. Login</summary>
+
+* 1.1.1.2.1. Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
+
+</details>
+
 </blockquote>
 
 </details>
@@ -62,5 +68,13 @@
 </details>
 
 ## 2. Non-Functional Requirements
+
+<details><summary>2.1. 🧩 Usability </summary><blockquote>
+
+ 
+* 2.1.1 The system should provide a user-friendly interface. It should contain a basic site map and should not contain a confusing linking system.
+* 2.1.2 The system should provide a direct feedback mechanism. The moment people interact with the system, we should offer an indication of the success or failure of their actions. 
+* 2.1.3 The system should have a well-chosen typeface that should be readable and clean without diverting too much attention from the rest of the design.
+</details>
 
 </details>
