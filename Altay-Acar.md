@@ -184,6 +184,8 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Revised the implementation of the create event POST endpoint according to the feedback received.|45m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/195)|
 |Reviewed the pull request about creating category page in frontend|40m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/205)|
 |Reviewed the pull request about creating signup page in frontend|40m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/235)|
+|Implement the create event page in the front-end of the practice app.|4h|Practice App: Front-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/220)|
+|Implement the attended events page in the front-end of the practice app.|3h|Practice App: Front-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/221)|
 </details>
 
 ***
