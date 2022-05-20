@@ -48,6 +48,7 @@
 ## 📱 Practice App
 * [Practice App Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-Requirements)
 * [Practice App Use Case Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-Use-Case-Diagram)
+* [Practice App Sequence Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-Sequence-Diagram)
 * [Practice App API Documentation](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-API-Documentation)
 
 ## 🛣 Milestones
