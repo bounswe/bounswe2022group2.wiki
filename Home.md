@@ -37,6 +37,9 @@ Hi there! We are junior software developers and computer engineering students at
 * [Meeting #9 (01.05.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%239-(01.05.2022))
 * [Meeting #10 (12.05.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%2310-(12.05.2022))
 
+## 📱 Practice App
+* [Practice App Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-Requirements)
+
 ## 🛣 Milestones
 * [Milestone 1](https://github.com/bounswe/bounswe2022group2/blob/master/deliverables/M1-Group-2-Milestone%20Report%201%20(3).pdf)
 * [Milestone 2]()
