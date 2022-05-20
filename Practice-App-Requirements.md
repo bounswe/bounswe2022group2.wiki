@@ -38,6 +38,18 @@
 
 </details>
 
+<details><summary>1.1.2.1.3. Attending Events</summary>
+
+* 1.1.2.1.3.1. Users shall be able to attend events by providing the event id.
+
+</details>
+
+<details><summary>1.1.2.1.4. Getting Specific Event Details</summary>
+
+* 1.1.2.1.4.1. Users shall be able to see the specific event details, such as “title”, “location”, “host id”, “lesson id”, and “date”, by providing the event id.
+
+</details>
+
 </details>
 
 <details><summary>1.1.2.2. User - Lecture Interaction</summary>
