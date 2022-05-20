@@ -190,6 +190,10 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Filled the basic functionality of the project part in the milestone report 2|1h|Milestone Report 2|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/257)|
 |Provided a use case diagram for our practice application|1h|Practice App: System Design|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/258)|
 |Provided requirements about event creation and viewing attended events for our practice application|1h|Practice App: Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/259)|
+|Reviewed the deployment process of the practice application|45m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/268)|
+|Reviewed the requirements about signup and viewing lessons for practice application|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/271)|
+|Filled my part of the individual work done part of our milestone report 2|30m|Milestone Report 2|Link to the Milestone Report will be provided|
+|Prepared individual milestone report|3h|Individual Milestone Report|Link to the Individual Milestone Report will be provided|
 </details>
 
 ***
