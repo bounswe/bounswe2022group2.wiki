@@ -1,5 +1,34 @@
 ## User Related Endpoints ##
 
+### Login - POST ###
+
+
+- **Endpoint:** /user/login
+- **Definition:** Users will login into the system with their email and password.
+- **Query Parameters:** None
+- **Body Data:** email: string, password: string. All of them are required
+- **Example request body:** 
+```json
+{
+    "email": "example@example.com",
+    "password": "12345678"
+}
+```
+- **Example response body:**
+```json
+{
+    "resultMessage": "Successfully logged in.",
+    "user": {
+        "email": "example@example.com",
+        "name": "example",
+        "createdAt": "2022-05-17T18:47:14.458Z",
+        "updatedAt": "2022-05-17T18:47:14.458Z",
+        "id": "6283edb24da593a8186f5960"
+    }
+}
+```
+[Postman Documentation](https://documenter.getpostman.com/view/21002333/UyxkkRek)
+
 ### Drop Lesson - POST ###
 
 - **Endpoint:** /user/enrolled/drop
@@ -72,71 +101,6 @@
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/20983805/UyxohPhD)
 
-### Fetch Attended Events - POST ###
-
-- **Endpoint:** /user/attendedEvents
-- **Description:** When given a parameter of a valid user_id, fetches all the events that the user with that user_id attends.
-A JSON object with two keys: resultMessage and events is returned upon request, where events is an array of JSON objects. Each element in the events array is a JSON object for events and has the structure:
-```json
-{
-        "_id": "",
-        "title": "",
-        "date": "",
-        "location": "",
-        "host_id": "",
-        "lesson_id": "",
-        "__v": 0
-}
-```
-- **Query Parameters:** user_id: string
-- **Body Data:** None
-- **Example Request Query Parameter:**
-```json
-{
-        "user_id": "6283b4abb2bfe69a7025f2f8"
-}
-```
-- **Example Response Body:**
-```json
-{
-  "resultMessage": "Events are successfully fetched.",
-  "events": [
-    [
-      {
-        "_id": "6284e90a4677d5f44115e84f",
-        "title": "Top of the Alps",
-        "date": "2023-10-21T21:00:00.000Z",
-        "location": "Mont Blanc",
-        "host_id": "6283b4abb2bfe69a7025f2f6",
-        "lesson_id": "6283b6deb5a032a244f75018",
-        "__v": 0
-      }
-    ],
-    [
-      {
-        "_id": "6285069d3a913991af6f0e9d",
-        "title": "Visiting the British Museum",
-        "date": "2022-12-11T21:00:00.000Z",
-        "location": "Great Russell St, London WC1B 3DG, UK",
-        "host_id": "6283b4abb2bfe69a7025f2f6",
-        "lesson_id": "6283b6deb5a032a244f75018",
-        "__v": 0
-      }
-    ],
-    [
-      {
-        "_id": "628506c23a913991af6f0ea0",
-        "title": "Picnic & Gathering",
-        "date": "2022-07-20T21:00:00.000Z",
-        "location": "Bebek Yolu Sokağı, 34470 Sarıyer/İstanbul, Turkey",
-        "host_id": "6283b4abb2bfe69a7025f2f6",
-        "lesson_id": "6283b6deb5a032a244f75018",
-        "__v": 0
-      }
-    ]
-  ]
-}
-```
 
 ## Category Related Endpoints ##
 
@@ -243,3 +207,174 @@ http://localhost:3000/event/details?event_id=6283cf8e75db501f6c0a7cc6
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/21005170/UyxnCiqg)
 
+### Fetch Attended Events - POST ###
+
+- **Endpoint:** /user/attendedEvents
+- **Description:** When given a parameter of a valid user_id, fetches all the events that the user with that user_id attends.
+A JSON object with two keys: resultMessage and events is returned upon request, where events is an array of JSON objects. Each element in the events array is a JSON object for events and has the structure:
+```json
+{
+        "_id": "",
+        "title": "",
+        "date": "",
+        "location": "",
+        "host_id": "",
+        "lesson_id": "",
+        "__v": 0
+}
+```
+- **Query Parameters:** user_id: string
+- **Body Data:** None
+- **Example Request Query Parameter:**
+```json
+{
+        "user_id": "6283b4abb2bfe69a7025f2f8"
+}
+```
+- **Example Response Body:**
+```json
+{
+  "resultMessage": "Events are successfully fetched.",
+  "events": [
+    [
+      {
+        "_id": "6284e90a4677d5f44115e84f",
+        "title": "Top of the Alps",
+        "date": "2023-10-21T21:00:00.000Z",
+        "location": "Mont Blanc",
+        "host_id": "6283b4abb2bfe69a7025f2f6",
+        "lesson_id": "6283b6deb5a032a244f75018",
+        "__v": 0
+      }
+    ],
+    [
+      {
+        "_id": "6285069d3a913991af6f0e9d",
+        "title": "Visiting the British Museum",
+        "date": "2022-12-11T21:00:00.000Z",
+        "location": "Great Russell St, London WC1B 3DG, UK",
+        "host_id": "6283b4abb2bfe69a7025f2f6",
+        "lesson_id": "6283b6deb5a032a244f75018",
+        "__v": 0
+      }
+    ],
+    [
+      {
+        "_id": "628506c23a913991af6f0ea0",
+        "title": "Picnic & Gathering",
+        "date": "2022-07-20T21:00:00.000Z",
+        "location": "Bebek Yolu Sokağı, 34470 Sarıyer/İstanbul, Turkey",
+        "host_id": "6283b4abb2bfe69a7025f2f6",
+        "lesson_id": "6283b6deb5a032a244f75018",
+        "__v": 0
+      }
+    ]
+  ]
+}
+```
+### Attending Events - POST ###
+
+- **Endpoint:** /user/attend
+- **Definition:** Users will attend events they want with their user ids and event ids. 
+- **Query Parameters:** None
+- **Body Data:** user_id: ObjectId, event_id: ObjectId and all of them are required
+- **Example request body:**
+```json
+ {
+      "user_id": "6283d4be1bccda81eb97e793",
+      "event_id": "6283cf8e75db501f6c0a7cc6"
+  }
+```
+- **Example response body:** 
+```json
+{
+  "resultMessage": "Event is successfully attended.",
+  "user": {
+    "email": "helloworld@gmail.com",
+    "name": "John",
+    "enrolledLessons": [],
+    "attendedEvents": [
+      "6283cf8e75db501f6c0a7cc6"
+    ],
+    "createdAt": "2022-05-17T17:00:46.738Z",
+    "updatedAt": "2022-05-17T17:12:16.389Z",
+    "id": "6283d4be1bccda81eb97e793"
+  },
+  "event": {
+    "_id": "6283cf8e75db501f6c0a7cc6",
+    "date": "2022-01-01T00:00:00.000Z",
+    "description": "",
+    "location": "",
+    "title": "",
+    "host_ID": "62823a914cbe43107e565a58",
+    "related_lesson": "628239824cbe43107e565a4e"
+  }
+}
+```
+
+[Postman Documentation](https://documenter.getpostman.com/view/21005170/UyxkkRGh)
+
+## Lesson Related Endpoints ##
+
+### Get Lesson Events - GET ###
+
+- **Endpoint:** /lesson/events
+- **Definition:** Returns all events of a specified lesson. 
+- **Query Parameters:** lesson_id: ObjectId
+- **Body Data:** None
+- **Example request query:**
+```
+ /lesson/events/?lesson_id=628239074cbe43107e565a47'
+```
+- **Example response body:** 
+```json
+{
+  "resultMessage": "Events are successfully fetched.",
+  "events": [
+    {
+      "date": "2022-01-01T00:00:00.000Z",
+      "description": "",
+      "duration": 0,
+      "participation_limit": 100,
+      "host_ID": "62823b054cbe43107e565a59",
+      "geolocation_lat": 0,
+      "geolocation_lon": 0,
+      "participants": [],
+      "num_of_participants": 0,
+      "related_lesson": "628239074cbe43107e565a47",
+      "isCompleted": false,
+      "id": "62823dd34cbe43107e565a78"
+    }
+  ]
+}
+```
+[Postman Documentation](https://documenter.getpostman.com/view/17951279/UyxjHSpB)
+
+### Get Lesson by Name - GET ###
+
+- **Endpoint:** /lesson/byName
+- **Definition:** Fetches the lessons with the given name.
+- **Query Parameters:** name
+- **Body Data:** none
+- **Example request query parameter:**
+```json
+ {
+      "name": "cmpe352"
+  }
+```
+- **Example response body:** 
+```json
+{
+    "resultMessage": "Lessons are successfully fetched.",
+    "lessons": [
+        {
+            "name": "cmpe352",
+            "category_id": "6283c6c2990d3de17b0de51b",
+            "createdAt": "2022-05-17T15:33:58.719Z",
+            "updatedAt": "2022-05-17T15:33:58.719Z",
+            "id": "6283c066a91ea4cbd29f8ffa"
+        }
+    ]
+}
+```
+[Postman Documentation](https://documenter.getpostman.com/view/21002333/UyxkkReh)
