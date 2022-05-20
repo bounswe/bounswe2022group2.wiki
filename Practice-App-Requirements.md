@@ -13,6 +13,28 @@
 </details>
 
 </blockquote>
+
+</details>
+
+<details><summary>1.1.2. 💡 User Interaction</summary><blockquote>
+
+<details><summary>1.1.2.1. User - Event Interaction</summary>
+
+<details><summary>1.1.2.1.1. Creating Events</summary>
+
+* 1.1.2.1.1.1. Users shall be able to create events by providing a title, description, a valid date, a valid location, and a valid lesson ID.
+
+</details>
+
+<details><summary>1.1.2.1.2. Viewing Events</summary>
+
+* 1.1.2.1.2.1. Users shall be able to view events they have attended.
+
+</details>
+
+</details>
+
+</blockquote>
 </details>
 
 
@@ -20,7 +42,7 @@
 
 <details><summary>1.2.1. 🔎 Searching and Browsing </summary><blockquote>
 
-  * 1.2.3.1 The system shall allow to filter the lessons according to their categories.
+  * 1.2.1.1 The system shall allow to filter the lessons according to their categories.
 
 </blockquote>
 
