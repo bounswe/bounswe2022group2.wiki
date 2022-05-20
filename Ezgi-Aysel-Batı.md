@@ -150,7 +150,7 @@ _Note_: I couldn't be too attentive this week due to health reasons, but I tried
 
 </details>
 
-<details open><summary>Week 9(28.04 - 05.05)</summary>  
+<details><summary>Week 9(28.04 - 05.05)</summary>  
 
 |Task|Duration|Type|  
 |-----|:--------:|:------:|  
@@ -159,7 +159,7 @@ _Note_: I couldn't be too attentive this week due to health reasons, but I tried
 
 </details>
 
-<details open><summary>Week 10(05.05 - 12.05 )</summary>  
+<details><summary>Week 10(05.05 - 12.05 )</summary>  
 
 |Task|Duration|Type|  
 |-----|:--------:|:------:|  
@@ -168,10 +168,13 @@ _Note_: I couldn't be too attentive this week due to health reasons, but I tried
 
 </details>
 
-<details open><summary>Week 11(12.05 - 19.05 )</summary>  
+<details><summary>Week 11(12.05 - 19.05 )</summary>  
 
 |Task|Duration|Type|  
 |-----|:--------:|:------:|  
-
+|Implement POST Create Lesson | | |
+|Implement GET Filter Lesson by Lecturer | | |
+|Implement Front End for Create Lesson Page | | |
+|Add sections 4.1 and subsections of 3.2 to Milestone Report 2 |1 hour |Documentation |
 
 </details>
