@@ -20,7 +20,7 @@
 
 <details><summary>1.2.1. 🔎 Searching and Browsing </summary><blockquote>
 
-  * 1.2.3.1 The system shall shall allow to filter the lessons according to their categories.
+  * 1.2.3.1 The system shall allow to filter the lessons according to their categories.
 
 </blockquote>
 
