@@ -1,0 +1,31 @@
+# Practice App Requirements
+
+## 1. Functional Requirements
+
+### 1.1. 🧍 User Requirements
+
+<details><summary>1.1.1. 🔑 Authentication</summary><blockquote>
+
+<details><summary>1.1.1.1. Signup</summary>
+
+* 1.1.1.1.1. Guests shall enter their name, email address and passwords to be able to sign up. These are the required information that users have to provide to enter the app.
+
+</details>
+
+</blockquote>
+</details>
+
+
+### 1.2. 💻 System Requirements
+
+<details><summary>1.2.1. 🔎 Searching and Browsing </summary><blockquote>
+
+  * 1.2.3.1 The system shall shall allow to filter the lessons according to their categories.
+
+</blockquote>
+
+</details>
+
+## 2. Non-Functional Requirements
+
+</details>
