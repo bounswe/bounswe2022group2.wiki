@@ -28,7 +28,7 @@
   }
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/12694000/Uyxbq9MC)
-- Bahrican Yesil
+*** Created By: Bahrican Yesil
 
 ### Login - POST ###
 
@@ -410,7 +410,7 @@ A JSON object with two keys: resultMessage and events is returned upon request, 
 }
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/12694000/Uyxbq9MC)
-- Bahrican Yesil
+*** Created By: Bahrican Yesil
 
 ### Get Lesson Events - GET ###
 
