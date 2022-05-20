@@ -263,7 +263,7 @@ http://localhost:3000/event/details?event_id=6283cf8e75db501f6c0a7cc6
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/21005170/UyxnCiqg)
 
-### Fetch Attended Events - POST ###
+### Fetch Attended Events - GET ###
 
 - **Endpoint:** /user/attendedEvents
 - **Description:** When given a parameter of a valid user_id, fetches all the events that the user with that user_id attends.
