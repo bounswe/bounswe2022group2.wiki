@@ -34,6 +34,17 @@
 
 </details>
 
+<details><summary>1.1.2.2. User - Lecture Interaction</summary>
+
+<details><summary>1.1.2.2.1. Enrolling Lessons</summary>
+
+* 1.1.2.2.1.1. User should provide his/her user_id and lesson_id of the lesson wants to take.
+* 1.1.2.2.1.2. User has to have not taken this lesson before.
+
+</details>
+
+</details>
+
 </blockquote>
 </details>
 
@@ -43,6 +54,8 @@
 <details><summary>1.2.1. 🔎 Searching and Browsing </summary><blockquote>
 
   * 1.2.1.1 The system shall allow to filter the lessons according to their categories.
+  * 1.2.1.2 User should provide keywords wanted to be searched.
+  * 1.2.1.3 User shall be able to see any category if the category includes a keyword on its name.
 
 </blockquote>
 
