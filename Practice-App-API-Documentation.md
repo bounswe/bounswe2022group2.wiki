@@ -240,8 +240,8 @@ Note that all error messages and result message mentioned above are returned wit
 
 - **Endpoint:** /event/details
 - **Definition:** Users can get the details of a specific event with the given event id.
-- **Query Parameters:** None
-- **Body Data:** event_id: ObjectId and it is required
+- **Query Parameters:** event_id: ObjectId and it is required
+- **Body Data:** None
 - **Example request query:**   
 ```json
 http://localhost:3000/event/details?event_id=6283cf8e75db501f6c0a7cc6
@@ -249,16 +249,18 @@ http://localhost:3000/event/details?event_id=6283cf8e75db501f6c0a7cc6
 - **Example response body:** 
 ```json
  {
-"resultMessage": "Event is successfully fetched.",
-"event": {
-"_id": "6283cf8e75db501f6c0a7cc6",
-"date": "2022-01-01T00:00:00.000Z",
-"description": "sss",
-"location": "sss",
-"title": "sss",
-"host_id": "62823a914cbe43107e565a58",
-"lesson_id": "628239824cbe43107e565a4e"
-}
+  "resultMessage": "Event is successfully fetched.",
+  "event": [
+    {
+      "_id": "6283cf8e75db501f6c0a7cc6",
+      "date": "2022-01-01T00:00:00.000Z",
+      "description": "sss",
+      "location": "sss",
+      "title": "sss",
+      "host_id": "62823a914cbe43107e565a58",
+      "lesson_id": "628239824cbe43107e565a4e"
+    }
+  ]
 }
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/21005170/UyxnCiqg)
