@@ -151,5 +151,30 @@ Note that all error messages and result message mentioned above are returned wit
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/21003322/UyxkkRM1)
 
+### Get Event Details - GET ###
 
+- **Endpoint:** /event/details
+- **Definition:** Users can get the details of a specific event with the given event id.
+- **Query Parameters:** None
+- **Body Data:** event_id: ObjectId and it is required
+- **Example request query:**   
+```
+/event/details?event_id=6283cf8e75db501f6c0a7cc6
+```
+- **Example response body:** 
+```
+ {
+"resultMessage": "Event is successfully fetched.",
+"event": {
+"_id": "6283cf8e75db501f6c0a7cc6",
+"date": "2022-01-01T00:00:00.000Z",
+"description": "sss",
+"location": "sss",
+"title": "sss",
+"host_id": "62823a914cbe43107e565a58",
+"lesson_id": "628239824cbe43107e565a4e"
+}
+}
+```
+[Postman Documentation](https://documenter.getpostman.com/view/21005170/UyxnCiqg)
 
