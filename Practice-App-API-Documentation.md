@@ -1,7 +1,35 @@
 ## User Related Endpoints ##
 
-### Login - POST ###
+### Signup - POST ###
 
+- **Endpoint:** /user/signup
+- **Definition:** Users will signup into the system with their email, password, and names.
+- **Query Parameters:** None
+- **Body Data:** email: string, password: string, name: string and all of them are required
+- **Example request body:** 
+```json
+{
+      "email": "bahrican@gmail.com",
+      "password": "bahrideneme123",
+      "name": "Bahrican Yesil"
+  }
+```
+- **Example response body:**
+```json
+ {
+      "resultMessage": "User is successfully signed up.",
+      "user": {
+          "email": "bahrican2@gmail.com",
+          "name": "Bahrican Yesil",
+          "createdAt": "2022-05-05T00:13:32.250Z",
+          "updatedAt": "2022-05-05T00:13:32.250Z",
+          "id": "627316ac45085c7197668fe9"
+      }
+  }
+```
+[Postman Documentation](https://documenter.getpostman.com/view/12694000/Uyxbq9MC)
+
+### Login - POST ###
 
 - **Endpoint:** /user/login
 - **Definition:** Users will login into the system with their email and password.
@@ -103,6 +131,34 @@
 
 
 ## Category Related Endpoints ##
+
+### Create Category - POST ###
+
+- **Endpoint:** /category
+- **Definition:** Creates category
+- **Query Parameters:** none
+- **Body Data:** title is required
+- **Example request body:** 
+```json
+http://localhost:3000/category/filter?title=mat
+```
+{
+    "title" : "sports"
+} 
+```json
+{
+  "resultMessage": "Category successfully created.",
+  "category": {
+    "title": "Calculus",
+    "description": "Calculus, originally called infinitesimal calculus or \"the calculus of infinitesimals\", is the mathematical study of continuous change, in the same way that geometry is the study of shape, and algebra is the study of generalizations of arithmetic operations.",
+    "lectures": [],
+    "_id": "6276a9260688f7bc8dafba22",
+    "__v": 0,
+    "id": "6276a9260688f7bc8dafba22"
+  }
+}
+```
+[Postman Documentation](https://documenter.getpostman.com/view/18740569/UyxdL99r)
 
 ### Search Category by Name - GET ###
 
@@ -315,6 +371,42 @@ A JSON object with two keys: resultMessage and events is returned upon request, 
 [Postman Documentation](https://documenter.getpostman.com/view/21005170/UyxkkRGh)
 
 ## Lesson Related Endpoints ##
+
+### Get Lessons by Category - GET ###
+
+- **Endpoint:** /lesson/byCategory
+- **Definition:** Fetches the lessons with the given category id.
+- **Query Parameters:** category_id
+- **Body Data:** none
+- **Example request query parameter:** 
+```json
+{
+      "category_id": "6273bc3b3a3750aa3aa141af"
+  }
+```
+- **Example response body:**
+```json
+ {
+    "resultMessage": "Lessons are successfully fetched.",
+    "lessons": [
+        {
+            "name": "Basketball",
+            "category_id": "6273bc3b3a3750aa3aa141af",
+            "createdAt": "2022-05-05T11:59:56.001Z",
+            "updatedAt": "2022-05-05T11:59:56.001Z",
+            "id": "6273bc3c3a3750aa3aa141b1"
+        },
+        {
+            "name": "Football",
+            "category_id": "6273bc3b3a3750aa3aa141af",
+            "createdAt": "2022-05-05T11:59:56.026Z",
+            "updatedAt": "2022-05-05T11:59:56.026Z",
+            "id": "6273bc3c3a3750aa3aa141b3"
+        }
+    ]
+}
+```
+[Postman Documentation](https://documenter.getpostman.com/view/12694000/Uyxbq9MC)
 
 ### Get Lesson Events - GET ###
 
