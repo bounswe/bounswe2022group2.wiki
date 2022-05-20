@@ -101,4 +101,55 @@
 ```
 [Postman Documentation](https://documenter.getpostman.com/view/20983805/UyxnEjoj)
 
+## Event Related Endpoints ##
+
+### Create Event - POST ###
+
+- **Endpoint:** /event/createEvent
+- **Definition:** Creates an event with parameters of:
+title : title of the event (required)
+description : description of the event (optional)
+date : date of the event, must be in format of MM-DD-YYY (required)
+location : location of the event, can be detailed or simple (required)
+host_id : id of the user, who is hosting the event (required)
+lesson_id : id of the lesson, which is related to the event (required)
+Given location is converted into a full address, using Google's Geocoding API. Then, an event is created with given properties.
+There might be five different types of return status codes can be encountered:
+* 200: event is successfully created and is returned alongside the result message.
+* 400: any required field in the request body is missing or invalid, an error message is returned.
+* 404: trying to create event for a non-existing lesson (with invalid lesson_id), an error message is returned.
+* 500: internal server error, an error message is returned.
+* 503: there is a problem regarding to the Google API call, expired or invalid API key etc, an error message is returned.
+Note that all error messages and result message mentioned above are returned with "resultMessage" key in JSON object.
+- **Query Parameters:** none
+- **Body Data:** title: string, description: string, date: string, location: string, host_id: string, lesson_id: string
+- **Example request body:** 
+```
+{
+    "title": "Top of the Alps",
+    "description": "We will be testing the edges of our adrenaline levels and climb up to the top of Mont Blanc for our course Introduction to Mountaineering.",
+    "date": "10-22-2022",
+    "location": "Mont Blanc",
+    "host_id": "6283b4abb2bfe69a7025f2f6",
+    "lesson_id": "6283b6deb5a032a244f75018"
+}
+```
+- **Example response body:** 
+```
+{
+  "resultMessage": "Event successfully created.",
+  "event": {
+    "title": "Top of the Alps",
+    "date": "2022-10-21T21:00:00.000Z",
+    "location": "Mont Blanc",
+    "host_id": "6283b4abb2bfe69a7025f2f6",
+    "lesson_id": "6283b6deb5a032a244f75018",
+    "_id": "6283ded144aecdddaa0b0ff6",
+    "__v": 0
+  }
+}
+```
+[Postman Documentation](https://documenter.getpostman.com/view/21003322/UyxkkRM1)
+
+
 
