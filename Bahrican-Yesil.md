@@ -179,7 +179,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Researched a collective list of free and public APIs. Then, I detailly analyzed and chose some of them as favorites.|1h 30m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/147)|
 </details>
 
-<details open><summary>Week 9</summary>
+<details><summary>Week 9</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -193,17 +193,57 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Test the signup endpoint with Postman and create both automatic and manual documentation.|1h 10m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/152)|
 </details>
 
-<details open><summary>Week 10</summary>
+<details><summary>Week 10</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #10|1h 5m|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%2310-(12.05.2022))|
 |Research unit test packages (such as Jest, Mocha, and so on) for Node.js&Express.js, integrate the Mocha package.|2h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/153)|
 |Write the unit tests of the signup endpoint, and run the tests.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/153)|
 |Create the lesson and category models, connect them with category_id field in the back-end of the practice app.|1h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
 |Implement the get lessons by category endpoint in the back-end of the practice app.|1h 15m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
 |Test the get lessons by category endpoint with Postman and create both automatic and manual documentation.|1h 15m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/159)|
 |Write the unit tests of the get lessons by category endpoint, and run the tests.|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/160)|
+|Revised the unit tests of the get lessons by category GET endpoint according to the feedback received.|30m|Practice App: Back-end|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/267)|
+|Model update on the unit tests of the get lessons by category GET endpoint.|30m|Practice App: Back-end|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/230)|
 </details>
+
+<details open><summary>Week 11</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #11|2h|Weekly Meeting|Meeting Notes will be provided|
+|Implement the signup page in the front-end of the practice app.|3h|Practice App: Front-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/232)|
+|Implement the get lessons by category page in the front-end of the practice app.|2h 30m|Practice App: Front-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/233)|
+|Bugfix: update the lesson item in the lessons by category screen with the updated model of the lesson.|30m|Practice App: Front-end|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/283)|
+|Provided requirements about signup and get lessons by category for our practice application|30m|Practice App: Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/271)|
+|Reviewed and communicated with Batuhan about the deployment process|45m|Practice App: Deployment-Dockerization|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/pull/222)|
+|Filled my part of the individual work done part of our milestone report 2|2h|Milestone Report 2 - Group|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/293)|
+|Created the individual milestone report|5h|Milestone Report 2 - Individual|The document is shared via Moodle|
+|Evaluation of Tools - Discord, GitHub, Google Docs, Node.js & Express.js, Vue.js|1h 30m|Milestone Report 2 - Group|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/pull/270)|
+|Reviewed Search Lecture by Name Page PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/294)|
+|Reviewed Enrolled Lessons Page PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/282)|
+|Reviewed Hotfix - Fixing error messages on frontend: Rating PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/280)|
+|Reviewed Bugfix drop lesson and get lesson events test update PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/272)|
+|Reviewed Login endpoint unit tests PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/260)|
+|Reviewed Create Event Page PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/255)|
+|Reviewed changing static localhost to URI PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/252)|
+|Reviewed Front-end initizialition PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/185)|
+|Reviewed bugfix, inserting beforeach to describe body PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/177)|
+|Reviewed unit tests for POST category PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/172)|
+|Reviewed HOTFIX: POST /api/category, adding no title is given to bad request cases PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/171)|
+|Reviewed Generalization of .gitignore and .dockerignore in frontend PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/231)|
+|Reviewed Writing the Unit Tests for the Attend Event Endpoint PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/228)|
+|Reviewed Implementing unit tests for GET api/user/attendedEvents endpoint PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/225)|
+|Reviewed Implementation of GET /api/user/attendedEvents endpoint PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/223)|
+|Reviewed Implementation of POST /api/event/createEvent endpoint PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/209)|
+|Reviewed Practice App: Implementing POST Login Endpoint PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/208)|
+|Reviewed Test for drop lesson endpoint is implemented PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/207)|
+|Reviewed Implementing the Attend Event Endpoint PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/206)|
+|Reviewed Practice app/frontend/categories page 204 PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/205)|
+|Reviewed mocking MongoDB connection during tests PR|10m|Practice App: PR Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/201)|
+</details>
+
 </details>
 
 ***
@@ -310,4 +350,4 @@ Express is a Node.js web app framework that provides a set of features that ease
 
 4. They have a good wiki page that contains separate titles about migrations between the versions, helpful resources (like boilerplates).
 
-</details>
+<details>
