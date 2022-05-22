@@ -146,7 +146,7 @@ Sources:
 - https://www.atlassian.com/git/tutorials/why-git
 - https://guide.quickscrum.com/git-guide/
 
-<details>
+</details>
 
 ## API for our Practice App
 <details><summary>Rating API</summary>
@@ -156,4 +156,4 @@ API I introduced to our practice app is GET/rating and POST/rating. GET/rating A
 
 ***
 
-<details>
+</details>
