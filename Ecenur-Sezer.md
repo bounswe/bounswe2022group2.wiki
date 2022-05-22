@@ -127,6 +127,47 @@ Involved in the Non lecture related part of the use-case diagram (includes creat
 |Attended to the sequence-diagram review & milestone-1 planning meeting|2h 30m|Meeting - Sequence Diagram & Milestone-1|Meeting Notes will be provided.|
 |Reviewed the RAM of the milestone - 1 report|30m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
 </details>
+
+<details open><summary>Week 7&8</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #7|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%2310-(12.05.2022))|
+|Attended to the weekly meeting - Week #8|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%2310-(12.05.2022))|
+|Documented Meeting Notes - Meeting 7|2h|Weekly Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/145)|
+|Made research about API’s and endpoints|4h 15m|Practice App|No issue|
+</details>
+<details open><summary>Week 9</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #9|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%2310-(12.05.2022))|
+|Reviewed POST Category Endpoint|2h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/165)|
+|Implemented POST Rating Endpoint|9h 15m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/181)|
+|Implemented GET Rating Endpoint|9h 35m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/188)|
+|Implemented unit tests for POST/rating|8h 45m|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/196)|
+|Implemented unit tests for GET/rating|8h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/203)|
+|Created manual tests for rating endpoints and documented using Postman|2h|Practice App|-|
+|Fixed bugs & changed the implementation of GET/rating and POST/rating endpoints|4h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/246)|
+|Fixed bugs & changed the implementation of unit tests of  GET/rating and POST/rating endpoints|5h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/247)|
+|Implemented the UI for Rating page of Practice App|8h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/248)|
+|Fixed bugs on error messages of Rating page|4h|Practice App|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/281)|
+Overall, more than 60 hours this week. I remember days I have studied all day and continued until morning. 
+</details>
+<details open><summary>Week 10</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #10|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%2310-(12.05.2022))|
+|Created individual report|2h|Milestone-2|No issue|
+|Reviewed Basic Functionality of the Project Part of Milestone-2|1h 15m|Milestone-2|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/257)|
+|Reviewed bugfix for POST/api/category|40m|Practice App|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pulls/165)|
+|Filled Introduction/Project Description & Project Status Parts|45m|Milestone-2|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/284)|
+|Created and Documented Class Diagram for Practice-App|2h|Milestone-2|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/285)|
+|Filled individual work|2h|Milestone Report - 2|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/288)|
+</details>
+
+
 </details>
 
 ***
