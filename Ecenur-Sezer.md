@@ -147,3 +147,13 @@ Sources:
 - https://guide.quickscrum.com/git-guide/
 
 <details>
+
+## API for our Practice App
+<details><summary>Rating API</summary>
+
+API I introduced to our practice app is GET/rating and POST/rating. GET/rating API takes query parameters and used to filter lessons based on an interval of rating. POST/rating API is used to rate a lesson. Much detailed information with example calls is in my indiviual report.
+\
+
+***
+
+<details>
