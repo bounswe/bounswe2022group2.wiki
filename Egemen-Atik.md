@@ -102,7 +102,7 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Checked the relations in the class diagram, edited it for a more modular and clear look.|45m|System Design - Class Diagram|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/104)|
 </details>
 
-<details open><summary>Week 6</summary>
+<details><summary>Week 6&7</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -116,7 +116,71 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Reviewed the RAM of the milestone - 1 report|30m|Milestone Report - 1|[RAM](https://docs.google.com/spreadsheets/d/1snznWp1hqTykJNHQT01oZ3V-j5Ejx8W2CwYlnXXIs-k/edit#gid=1414268165)|
 |Created project plan and filled it until Class Diagrams|4h 30m|Milestone Report - 1|[Milestone Report-1](https://docs.google.com/document/d/1UD8-7QPV0NNDUppmNQNW438jxSsc8MrYwiKMgWrXKsY/edit)|
 |Write evaluation of project plan to [Milestone Report-1](https://docs.google.com/document/d/1UD8-7QPV0NNDUppmNQNW438jxSsc8MrYwiKMgWrXKsY/edit)|30m|Milestone Report - 1|[Milestone Report-1](https://docs.google.com/document/d/1UD8-7QPV0NNDUppmNQNW438jxSsc8MrYwiKMgWrXKsY/edit)
+|Attended to the weekly meeting - Week #7|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%237-(14.04.2022))|
 </details>
+
+<details><summary>Week 8</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #8|1h 30m|Weekly Meeting|Meeting Notes for the meeting will be provided.|
+|Read and analyzed the practice app assignment description PDF and researched the given topics.|1h 15m|Practice App|Link unavailable|
+|Researched a collective list of free and public APIs.|2h|Practice App|Link unavailable|
+</details>
+
+<details><summary>Week 9</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the weekly meeting - Week #9|2h|Weekly Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%239-(01.05.2022))|
+|Practiced Node.js, Postman, MongoDB, watched tutorial videos for them|10h|Research|Link unavailable|
+</details>
+
+<details><summary>Week 10</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Create the initial event model in the back-end of the practice app.|3h|Practice App: Back-end|[Corresponding file](https://github.com/bounswe/bounswe2022group2/blob/509107f6f74fcbc87e9a3338c81a8cb2c6b30651/practice-app/server/src/models/event.js)|
+|Implement the drop lesson POST endpoint in the back-end of the practice app.|4h|Practice App: Back-end|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/178)|
+|Implement the get lesson events GET endpoint in the back-end of the practice app.|3h|Practice App: Back-end|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/191)|
+|Test the drop lesson POST endpoint with Postman and create both automatic and manual documentation.|2h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/174)|
+|Test the get lesson events GET endpoint with Postman and create both automatic and manual documentation.|2h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/186)|
+|Implemented unit tests for drop lesson POST endpoint|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/199)|
+|Implemented unit tests for get lesson events GET endpoint|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/224)|
+|Reviewed the pull request about unit tests for get categories endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/179)|
+|Reviewed the pull request about updated event model|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/194)|
+|Reviewed the pull request about enroll lesson endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/190)|
+|Reviewed the pull request about get lesson by name endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/210)|
+|Reviewed the pull request about get specific event details endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/216)|
+|Reviewed the pull request about search categories by name endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/229)|
+|Reviewed the pull request about bugfix in get lessons by category unit tests|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/230)|
+|Reviewed the pull request about unit tests of getting specific event details endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/237)|
+|Reviewed the pull request about get lesson by lecturer endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/240)|
+</details>
+
+<details><summary>Week 11</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Implement the GET method for getting enrolled lessons endpoint.|2h|Practice App: Back-end|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/276)|
+|Test the get enrolled lessons GET endpoint with Postman and create both automatic and manual documentation.|2h|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/275)|
+|Implemented unit tests for get enrolled lessons GET endpoint|1h 30m|Practice App: Back-end|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/277)|
+|Implement the frontend part for get enrolled lessons and drop lesson endpoints|4h|Practice App: Front-end|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/282)|
+|Implement the frontend part for get lesson events endpoint|2h 30m|Practice App: Front-end|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/290)|
+|Prepared Milestone-2: Evaluation of Tools - Postman, MongoDB, Lucidchart part|2h|Milestone-2|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/297)|
+|Filling the individual work table|2h|Milestone-2|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/303)|
+|Prepared individual submission file|2h|Milestone-2|No available link|
+|Reviewed the pull request about unit tests of enroll lesson endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/253)|
+|Reviewed the pull request about get categories by name endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/254)|
+|Reviewed the pull request about frontend part of get event details endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/301)|
+|Reviewed the pull request about frontend part of search lesson by name endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/294)|
+|Reviewed the pull request about frontend part of attend event endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/287)|
+|Reviewed the pull request about a bugfix in get lessons by category endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/283)|
+|Reviewed the pull request about a bugfix in unit tests of create event endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/273)|
+|Reviewed the pull request about attend event endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/256)|
+|Reviewed the pull request about unit tests of get lecture by name endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/261)|
+</details>
+
 
 
 ## Favorite GitHub Repositories
