@@ -43,7 +43,7 @@ Hi there! We are junior software developers and computer engineering students at
 
 ## 🛣 Milestones
 * [Milestone 1](https://github.com/bounswe/bounswe2022group2/blob/master/deliverables/M1-Group-2-Milestone%20Report%201%20(3).pdf)
-* [Milestone 2]()
+* [Milestone 2](https://github.com/bounswe/bounswe2022group2/blob/master/deliverables/M2_Report_Group2.pdf)
 
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
