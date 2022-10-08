@@ -57,8 +57,20 @@
 * [Practice App API Documentation](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-API-Documentation)
 
 ## 🛣 Milestones
+
+<details open><summary>CMPE451 Milestones</summary>
+
+* Will be added when ready
+
+</details>
+
+
+<details><summary>CMPE352 Milestones</summary>
+
 * [Milestone 1](https://github.com/bounswe/bounswe2022group2/blob/master/deliverables/M1-Group-2-Milestone%20Report%201%20(3).pdf)
 * [Milestone 2](https://github.com/bounswe/bounswe2022group2/blob/master/deliverables/M2_Report_Group2.pdf)
+
+</details>
 
 ## 📋 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Requirements)
