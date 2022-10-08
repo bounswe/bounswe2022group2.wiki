@@ -34,15 +34,15 @@
 * [Meeting #1 of 451(08.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))
 </details>
 
-<details open><summary>Mobile Team Meeting Notes</summary>
+<details><summary>Mobile Team Meeting Notes</summary>
 
 </details>
 
-<details open><summary>Back-End Team Meeting Notes</summary>
+<details><summary>Back-End Team Meeting Notes</summary>
 
 </details>
 
-<details open><summary>Front-End Team Meeting Notes</summary>
+<details><summary>Front-End Team Meeting Notes</summary>
 
 </details>
 
