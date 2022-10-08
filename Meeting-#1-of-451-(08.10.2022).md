@@ -48,13 +48,12 @@
 | 6 | Update the main wiki page| Ecenur Sezer | 11.10.2022 ||
 | 7 | Update the communication plan| Enes Sürmeli | 11.10.2022 ||
 | 8 | Update the readme | Ezgi Batı | 11.10.2022 ||
-| 9 | Update the readme | Ezgi Batı | 11.10.2022 ||
-| 10 | Update the sidebar | Bahrican Yeşil | 11.10.2022 ||
-| 11 | Issue management for requirements revision discussion | Altay Acar | 11.10.2022 ||
-| 12 | Update the requirements page | Altay Acar | After our customer meeting ||
-| 13 | Issue management for mock-ups revision discussion | Hasan Erol | 11.10.2022 ||
-| 14 | New wiki personal pages for our new members | Gökay Yıldız / Koray Tekin | 11.10.2022 ||
-| 15 | Onboarding for our new members | Gökay Yıldız / Koray Tekin | 11.10.2022 ||
+| 9 | Update the sidebar | Bahrican Yeşil | 11.10.2022 ||
+| 10 | Issue management for requirements revision discussion | Altay Acar | 11.10.2022 ||
+| 11 | Update the requirements page | Altay Acar | After our customer meeting ||
+| 12 | Issue management for mock-ups revision discussion | Hasan Erol | 11.10.2022 ||
+| 13 | New wiki personal pages for our new members | Gökay Yıldız / Koray Tekin | 11.10.2022 ||
+| 14 | Onboarding for our new members | Gökay Yıldız / Koray Tekin | 11.10.2022 ||
 
-Woah, a kickstart meeting with 15 action items. Thats the spirit!
+Woah, a kickstart meeting with 14 action items. Thats the spirit!
 
