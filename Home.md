@@ -1,7 +1,7 @@
 # CMPE 451 Group 2 - 2023 Fall
 
 ## ℹ️ About Us
-Hi there! We are junior software developers and computer engineering students at Bogazici University. You can find the members of our team below the screenshot.
+Hi there! We are junior software developers and computer engineering students at Bogazici University. You can find the members of our team in the picture below, taken on 451 Lab Session.
 
 <p align="center">
 <img src="https://user-images.githubusercontent.com/64018144/194706872-8b4e83cc-503b-4165-a7be-003430276dc9.jpg" width="80%">
