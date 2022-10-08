@@ -56,11 +56,13 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 ## Weekly Work/Contribution - CMPE 451
 
-<details><summary>Week 1</summary>
+<details open><summary>Week 1</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Attended the first meeting with the team|1h 30m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))|
+|Updated the sidebar of the repository and analyzed previous years' sidebars|1h 10m|GitHub Repo|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/313)|
+|Reported the reasons to choose Flutter and found helpful resources&courses|1h 30m|Mobile Team - Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/314)|
 </details>
 
 
