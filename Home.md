@@ -22,7 +22,11 @@ Hi there! We are junior software developers and computer engineering students at
 - [Muhammed Enes Sürmeli](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)
 - [Bahrican Yesil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
 
-## ✍️ Meeting Notes
+## ✍️ Meeting Notes of 451
+
+* [Meeting #1 of 451(08.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))
+
+## ✍️ Meeting Notes of 352
 
 * [Meeting #1 (04.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-(04.03.2022))
 * [Meeting #2 (10.03.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-(10.03.2022))
