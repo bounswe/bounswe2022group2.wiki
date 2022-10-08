@@ -126,3 +126,13 @@
   * [Sequence Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Sequence-Diagram)
 
 </details>
+
+## 📑 Templates
+  
+<details open><summary>Templates</summary>
+
+  * [Issue Templates](https://github.com/bounswe/bounswe2022group2/issues/new/choose)
+  * [Meeting Notes Template](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-Notes-Template)
+  * [Personal Information Page Template](https://github.com/bounswe/bounswe2022group2/wiki/Personal-Information-Page-Template)
+
+</details>
