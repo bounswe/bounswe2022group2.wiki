@@ -50,6 +50,10 @@
   * [Meeting #10 (12.05.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%2310-(12.05.2022))
 </details>
 
+
+## [📅  Project Plan](https://github.com/bounswe/bounswe2022group2/wiki/Project-Plan)
+
+
 ## 📱 Practice App
 * [Practice App Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-Requirements)
 * [Practice App Use Case Diagram](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-Use-Case-Diagram)
