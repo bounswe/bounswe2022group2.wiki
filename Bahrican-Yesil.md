@@ -54,7 +54,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 ***
 
-<details><summary>Weekly Work/Contribution - CMPE 451</summary>
+## Weekly Work/Contribution - CMPE 451
 
 <details><summary>Week 1</summary>
 
