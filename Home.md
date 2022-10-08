@@ -1,13 +1,14 @@
-# CMPE 352 Group 2 - 2022 Spring
+# CMPE 451 Group 2 - 2023 Fall
 
 ## ℹ️ About Us
 Hi there! We are junior software developers and computer engineering students at Bogazici University. You can find the members of our team below the screenshot.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/60237280/156875994-bf95ca92-67c0-400e-96d7-f99b3ad16b86.png" width="80%">
+<img src="https://user-images.githubusercontent.com/64018144/194706872-8b4e83cc-503b-4165-a7be-003430276dc9.jpg" width="80%">
 </p>
 
 ## [📭 Communication Plan](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
+## [:bookmark_tabs: Project Plan](https://github.com/bounswe/bounswe2022group2/wiki/Project-Plan)
 
 ## 🎓 Group Members
 
@@ -17,10 +18,12 @@ Hi there! We are junior software developers and computer engineering students at
 - [Mehmet Batuhan Çelik](https://github.com/bounswe/bounswe2022group2/wiki/Mehmet-Batuhan-%C3%87elik)
 - [Hasan Can Erol](https://github.com/bounswe/bounswe2022group2/wiki/Hasan-Can-Erol)
 - [Onur Kömürcü](https://github.com/bounswe/bounswe2022group2/wiki/Onur-Kömürcü)
-- [Ahmet Yiğit Özdoğan](https://github.com/bounswe/bounswe2022group2/wiki/Ahmet-Yi%C4%9Fit-%C3%96zdo%C4%9Fan)
+- ~~[Ahmet Yiğit Özdoğan](https://github.com/bounswe/bounswe2022group2/wiki/Ahmet-Yi%C4%9Fit-%C3%96zdo%C4%9Fan)~~
 - [Ecenur Sezer](https://github.com/bounswe/bounswe2022group2/wiki/Ecenur-Sezer)
 - [Muhammed Enes Sürmeli](https://github.com/bounswe/bounswe2022group2/wiki/Muhammed-Enes-S%C3%BCrmeli)
 - [Bahrican Yesil](https://github.com/bounswe/bounswe2022group2/wiki/Bahrican-Yesil)
+- [Koray Tekin](https://github.com/bounswe/bounswe2022group2/wiki/Koray-Tekin)
+- [Gökay Yıldız](https://github.com/bounswe/bounswe2022group2/wiki/Gokay-Yildiz)
 
 ## ✍️ Meeting Notes of 451
 
