@@ -54,8 +54,22 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 ***
 
+<details><summary>Weekly Work/Contribution - CMPE 451</summary>
 
-## Weekly Work/Contribution - CMPE 352
+<details><summary>Week 1</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the first meeting with the team|1h 30m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))|
+</details>
+
+
+***
+
+
+
+<details><summary>Weekly Work/Contribution - CMPE 352</summary><blockquote>
+
 <details><summary>Week 1</summary>
 
 |Task|Duration|Type|Link (optional)|
@@ -245,6 +259,9 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 </details>
 
 </details>
+
+</summary>
+</blockquote></details>
 
 ***
 
