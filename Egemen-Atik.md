@@ -1,8 +1,7 @@
 # Egemen Atik
 
 
-<img align="left" src="https://avatars.githubusercontent.com/egemenatikk" width="125" height="125"> 
-Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 course. I am a junior computer engineering student in Bogazici University. I have a small experience in Web Development from the internship I have completed this semester break and an enthusiasm in Game Development which I have not been able to dive deeper into yet. 
+<img align="left" src="https://avatars.githubusercontent.com/egemenatikk" width="125" height="125"> Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 451 course. I am a senior computer engineering student in Bogazici University. I am mostly interested in mobile development, backend development and a little bit game development. You can view my personal [GitHub page](https://github.com/egemenatikk).
 <br/><br/> 
 
 ***
@@ -15,6 +14,9 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 * ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 * ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 * ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+* ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+* ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+* ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 </details>
 
 <details><summary>Interests</summary>
@@ -33,7 +35,19 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 * <a href="https://www.linkedin.com/in/egemen-atik-7aa4761bb/" target="_blank" rel="nofollow"><img alt="Egemen's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 * <a href="mailto:egemenatikk@gmail.com" target="_blank" rel="nofollow"><img alt="Egemen's Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-## Contributions
+***
+## Contribution Tables
+
+<details open><summary>Weekly Contributions for CMPE451</summary><blockquote>
+
+</details>
+
+</summary>
+</blockquote></details>
+
+
+<details><summary>Weekly Contributions for CMPE352</summary><blockquote>
+
 <details><summary>Week 1</summary>
 
 |Task|Duration|Type|Link (optional)|
@@ -181,8 +195,13 @@ Hello everyone, I am Egemen Atik and this is my personal wiki page for CMPE 352 
 |Reviewed the pull request about unit tests of get lecture by name endpoint|20m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/261)|
 </details>
 
+</details>
+
+</summary>
+</blockquote></details>
 
 
+***
 ## Favorite GitHub Repositories
 
 <details><summary>Best websites a programmer should visit</summary>
