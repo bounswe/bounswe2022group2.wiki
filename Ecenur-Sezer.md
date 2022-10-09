@@ -1,7 +1,7 @@
 # About me
 
 
-<img align="left" src="https://avatars.githubusercontent.com/u/64018144?s=400&u=ceebd4e0e5c998fb9e4ac1c1d16d75f7e88605f8&v=4" width="125" height="125"> My name is Ecenur Sezer. I'm a 3rd-year computer engineering student at Bogazici University (Istanbul/Turkey). I am specifically interested in mobile/web/desktop app development with cross-platform frameworks and also back-end development. I am a software-engineering intern at Borusan Logistics since September 2021. You can look at my [GitHub](https://github.com/codingAku) for details.
+<img align="left" src="https://avatars.githubusercontent.com/u/64018144?s=400&u=ceebd4e0e5c998fb9e4ac1c1d16d75f7e88605f8&v=4" width="125" height="125"> My name is Ecenur Sezer. I'm a 4th-year computer engineering student at Bogazici University (Istanbul/Turkey). I am specifically interested in mobile/web/desktop app development with cross-platform frameworks and also back-end development. I am a software-engineering intern at Borusan Logistics since September 2021. You can look at my [GitHub](https://github.com/codingAku) for details.
 
 ***
 
