@@ -63,6 +63,9 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Attended the first meeting with the team|1h 30m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))|
 |Updated the sidebar of the repository and analyzed previous years' sidebars|1h 10m|GitHub Repo|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/313)|
 |Reported the reasons to choose Flutter and found helpful resources&courses|1h 30m|Mobile Team - Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/314)|
+|Read all requirements and the project description. Created a list of revision items for requirements|1h 10m|Requirements|[Corresponding Issue](Link will be given)|
+|Analyzed the class diagrams one by one and pointed out some revision points/possible improvements/changes|1h|Class Diagrams|[Corresponding Issue](Link will be given)|
+|Analyzed the mockups/use-case/sequence diagrams one by one and proposed a general suggestion for all, pointed out some specific points.|50m|Use-case/Sequence Diagrams & Mockups|[Corresponding Issue](Link will be given)|
 </details>
 
 
