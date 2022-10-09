@@ -1,7 +1,7 @@
 # Bahrican Yesil
 
 
-<img align="left" src="https://avatars.githubusercontent.com/u/60237280?v=4" width="125" height="125"> Hi there, I'm Bahrican Yesil. Welcome to my personal page for CMPE 352! I'm a 3rd-year computer engineering student at Bogazici University (Istanbul/Turkey). Besides my educational life, I have several work experiences. I am specifically interested in mobile/web/desktop app development with cross-platform frameworks and also back-end development. Nowadays, I'm working as a remote Flutter developer at [BitHolla](https://bitholla.com) which is located in Seoul, South Korea. Apart from this, I am a part of the team, [Yesil Science](https://www.yesilscience.com) which is a startup focusing on the digital health sector. I also have some personal open-source projects, packages that I work on from time to time. 
+<img align="left" src="https://avatars.githubusercontent.com/u/60237280?v=4" width="125" height="125"> Hi there, I'm Bahrican Yesil. Welcome to my personal page for CMPE 451! I'm a 4th-year computer engineering student at Bogazici University (Istanbul/Turkey). Besides my educational life, I have several work experiences. I am specifically interested in mobile/web/desktop app development with cross-platform frameworks and also back-end development. Nowadays, I'm working as a remote Flutter developer at [BitHolla](https://bitholla.com) which is located in Seoul, South Korea. Apart from this, I am a part of the team, [Yesil Science](https://www.yesilscience.com) which is a startup focusing on the digital health sector. I also have some personal open-source projects, and packages that I work on from time to time. 
 You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 ***
