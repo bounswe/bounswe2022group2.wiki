@@ -50,7 +50,8 @@ I am a backend intern at Carla since September 2022. Beside coding and learning 
 |-----|:--------:|------:|--------:|
 |Attended to the first meeting with the team|1h 30m|Meeting||
 |Created the personal wiki page|3 hours|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Koray-Tekin)|
-|Created an issue to understand the project structure as a newcommer (onboarding)|1h 30m|Discovery||
+|Created an issue to understand the project structure as a newcomer (onboarding)|1h|Discovery|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/320)|
+|Updated the group issue template (added new members to label fields)|20 m|Fix||
 </details>
 
 
