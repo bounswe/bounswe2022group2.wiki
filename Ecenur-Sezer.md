@@ -38,9 +38,19 @@
 
 ***
 
+## CMPE 451 Weekly Work
 
-## CMPE 352 Weekly Work
 <details><summary>Week 1</summary>
+
+
+</details>
+
+***
+
+<details><summary>CMPE 352 Weekly Work</summary><blockquote>
+
+<details><summary>Week 1</summary>
+
 
 <!---Note the **double enter** or else Markdown won't work--->
 
@@ -168,6 +178,7 @@ Overall, more than 60 hours this week. I remember days I have studied all day an
 </details>
 
 
+</blockquote>
 </details>
 
 ***
