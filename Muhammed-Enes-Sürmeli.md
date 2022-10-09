@@ -2,10 +2,10 @@
 
 
 <img align="left" src="https://avatars.githubusercontent.com/u/74325266?v=4" width="125" height="125"> 
-Hi, I am Enes. I am a Junior Computer Engineering Student at Boğaziçi University. This is my personal page which will contain information about me and my contributions to the team throughout CmpE 352 and CmpE 451 courses.
+Hi, I am Enes. I am a Senior Computer Engineering Student at Boğaziçi University. This is my personal page which will contain information about me and my contributions to the team throughout the CmpE 352 and CmpE 451 courses.
 <br />
 <br />
-What I really like to do to make better use of my limited free time is to try learning new skills about the rapidly emerging innovations of the computer science world. In line with these skills, I have gained valuable knowledge and experience in the fields of Conversational AI and Data Science with the help of my previous internships at Softtech and Hybrone.  
+What I really like to do to make better use of my limited free time is to try learning new skills about the rapidly emerging innovations of the computer science world. In line with these skills, I have gained valuable knowledge and experience in the fields of Conversational AI, Software Engineering, and Data Science with the help of my previous internships at Softtech, Hybrone, Nokia, and Dataroid.  
 
 ***
 
@@ -50,7 +50,17 @@ What I really like to do to make better use of my limited free time is to try le
 
 ***
 
-## CMPE 352 Weekly Work
+## CMPE 451 Weekly Work
+
+<details><summary>Week 1</summary>
+
+
+</details>
+
+***
+
+<details><summary>CMPE 352 Weekly Work</summary><blockquote>
+
 <details><summary>Week 1</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
@@ -89,7 +99,7 @@ What I really like to do to make better use of my limited free time is to try le
 |Reviewed the Mockup for Creating Community Events|30 Minutes|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/56)|
 </details>
 
-<details open><summary>Week 4</summary>
+<details><summary>Week 4</summary>
 
 |Task|Duration|Type|Link (optional)|
 |:-----|:--------:|:------:|:--------:|
@@ -98,6 +108,10 @@ What I really like to do to make better use of my limited free time is to try le
 |Prestudied the user class diagram and reviewed the last years' project repositories|1 Hour 30 Minutes|Research|No Links|
 |Will open the issue for the first draft of the notification class diagram|-|Documentation|[Corresponding Issue Will Be Here]()|
 </details>
+</details>
+
+</summary>
+</blockquote></details>
 
 ***
 
