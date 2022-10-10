@@ -46,7 +46,7 @@
 | 3 | Revise the diagrams | All members | 11.10.2022 ||
 | 4 | Create the project plan | Onur Kömürcü / Batuhan Çelik | 11.10.2022 ||
 | 6 | Update the main wiki page| Ecenur Sezer | 11.10.2022 ||
-| 7 | Update the communication plan| Enes Sürmeli | 11.10.2022 ||
+| 7 | Update the communication plan| Enes Sürmeli | 11.10.2022 |[#315](https://github.com/bounswe/bounswe2022group2/issues/315)|
 | 8 | Update the readme | Ezgi Batı | 11.10.2022 ||
 | 9 | Update the sidebar | Bahrican Yeşil | 11.10.2022 ||
 | 10 | Issue management for requirements revision discussion | Altay Acar | 11.10.2022 ||
