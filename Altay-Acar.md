@@ -182,7 +182,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Reviewed the pull request about creating the category model|30m|Review|[Corresponding Pull Request](https://github.com/bounswe/bounswe2022group2/pull/164)|
 </details>
 
-<details open><summary>Week 11</summary>
+<details><summary>Week 11</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
