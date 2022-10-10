@@ -54,6 +54,14 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 
 <details open><summary>Contributions for CMPE 451</summary><blockquote>
 
+<details open><summary>Week 1</summary>
+
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Reviewed last semester's requirements and provided suggestions regarding|2h|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/323)|
+|Updated my personal wiki page according to the changes from the last semester|30m|Documentation|[My Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Altay-Acar)|
+</details>
+
 </details>
 
 </summary>
