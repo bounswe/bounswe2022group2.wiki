@@ -48,7 +48,7 @@
 | 6 | Update the main wiki page| Ecenur Sezer | 11.10.2022 ||
 | 7 | Update the communication plan| Enes Sürmeli | 11.10.2022 |[#315](https://github.com/bounswe/bounswe2022group2/issues/315)|
 | 8 | Update the readme | Ezgi Batı | 11.10.2022 ||
-| 9 | Update the sidebar | Bahrican Yeşil | 11.10.2022 ||
+| 9 | Update the sidebar | Bahrican Yeşil | 11.10.2022 |[#313](https://github.com/bounswe/bounswe2022group2/issues/313)|
 | 10 | Issue management for requirements revision discussion | Altay Acar | 11.10.2022 ||
 | 11 | Update the requirements page | Altay Acar | After our customer meeting ||
 | 12 | Issue management for mock-ups revision discussion | Hasan Erol | 11.10.2022 ||
