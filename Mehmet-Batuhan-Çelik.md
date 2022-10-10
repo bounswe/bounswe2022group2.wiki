@@ -50,8 +50,10 @@ Github Username: mbatuhancelik
 * <a href="https://www.linkedin.com/in/mehmet-batuhan-%C3%A7elik-9a8795172" target="_blank" rel="nofollow"><img alt="Bahrican's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 * <a href="mailto:batuhancelik.boun@gmail.com" target="_blank" rel="nofollow"><img alt="Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
+## CMPE 451 Weekly Work
 
 ## CMPE 352 Weekly Work
+<details><summary>Journal</summary>
 <details><summary>Week 1</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
@@ -459,7 +461,7 @@ You can find them in a cumulative way bellow, in a chronological order.
 |Attended to the meeting 8 with the team|1 hour |Meeting| Meeting notes are not added yet.|
 
 </details>
-<details open><summary>Week 10</summary>
+<details ><summary>Week 10</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|:------:|:--------:|
@@ -472,4 +474,5 @@ You can find them in a cumulative way bellow, in a chronological order.
 
 Time spend on POST /api/category may seem superficial but this was my first JS experience and instead of implementing createCategory function, I tried to add a filter to mongoose to apply required wikipedia API searches automatically. This resulted in lots of issues who still haunt me in my dreams. 
 
+</details>
 </details>
