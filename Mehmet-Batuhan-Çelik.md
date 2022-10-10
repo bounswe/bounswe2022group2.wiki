@@ -1,6 +1,6 @@
 
 <img align="left" src="https://avatars.githubusercontent.com/u/63948452?v=4" width="125" height="125">
-Hello! I am Batuhan Çelik, a computer engineering junior at Boğaziçi University. Welcome to my personal page for CMPE 352! Besides the curriculum I worked at Nokia as a TCP/IP automation intern, worked as a telecommunication engineer for 3 weeks, and learned full stack development and networking. In addition to that I have experience working on DNNs, especially CNNs. In overall, I am interested in theoretical side of CS. 
+Hello! I am Batuhan Çelik, a computer engineering junior at Boğaziçi University. Regarding my experience,  I worked at Nokia as a TCP/IP automation intern, worked as a telecommunication engineer for 3 weeks, and learned full stack development and networking. Then I moved on to Atlassian where I developed a microservice for Jira integration of OpsGenie. Upon that I participated in UskaLab, performing Bitcoin volatility prediction using DNNs. Finally, I joined CoLoRs lab as a research intern under TUBITAK Star program. Currently working on robotic cognition.
 
 
 <br />
@@ -37,9 +37,9 @@ Github Username: mbatuhancelik
 
 <!---Note the **double enter** or else Markdown won't work--->
 * State of art technologies
-* Literature
+* Jet Engines
 * Japanese culture, and society
-* Music(Guitarist)
+* Music(Guitarist myself)
 * Roman history
 
 </details>
