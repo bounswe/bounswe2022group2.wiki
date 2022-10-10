@@ -1,9 +1,9 @@
 # Altay Acar
 
 
-<img align="left" src="https://avatars.githubusercontent.com/u/68481602?v=4" width="125" height="125"> Hello, I am Altay Acar. I am a junior computer engineering student in Bogazici University and this is my personal wiki page for CMPE 352 class. I am a multidisciplinary computer engineering student not limiting myself with one area of interest. Besides my major in computer engineering, I am a professional skier, a digital and sculpture artist, and into electronic music.
+<img align="left" src="https://avatars.githubusercontent.com/u/68481602?v=4" width="125" height="125"> Hello, I am Altay Acar. I am a senior computer engineering student in Bogazici University and this is my personal wiki page for both CMPE 451 and CMPE 352 classes. I am a multidisciplinary computer engineering student not limiting myself with one area of interest. Besides my major in computer engineering, I am a professional skier, a digital and sculpture artist, and into electronic music.
 
-I have work experience about autonomous driving modules for cars in Eatron Technologies mostly using C++ and Python, besides simulation based testing in Unreal Engine 4 platform. I can also skillfully use Adobe applications such as Illustrator, Photoshop, or Indesign.
+I have work experience about autonomous driving modules for cars in [Eatron Technologies](https://eatron.com) mostly using C++ and Python, besides simulation based testing in Unreal Engine 4 platform. I have also worked as a strategist, analyst, and designer in [Studio Wino](https://studiowino.com). I have redesigned the UI and UX of a mobile application, which will be published in near future. Right now, I am working as a frontend developer intern at [Inveon](https://www.inveon.com). I can also skillfully use Adobe applications such as Illustrator, Photoshop, or Indesign.
 
 ***
 
@@ -18,6 +18,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 * <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"><img>
 * <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"><img>
 * <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white"><img>
+* <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"><img>
 
 </details>
 
@@ -50,6 +51,16 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 
 
 ## Contributions
+
+<details open><summary>Contributions for CMPE 451</summary><blockquote>
+
+</details>
+
+</summary>
+</blockquote></details>
+
+<details><summary>Contributions for CMPE 352</summary><blockquote>
+
 <details><summary>Week 1</summary>
 
 |Task|Duration|Type|Link (optional)|
@@ -195,6 +206,7 @@ I have work experience about autonomous driving modules for cars in Eatron Techn
 |Filled my part of the individual work done part of our milestone report 2|30m|Milestone Report 2|Link to the Milestone Report will be provided|
 |Prepared individual milestone report|3h|Individual Milestone Report|Link to the Individual Milestone Report will be provided|
 </details>
+
 
 ***
 
