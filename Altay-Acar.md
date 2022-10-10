@@ -207,6 +207,10 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Prepared individual milestone report|3h|Individual Milestone Report|Link to the Individual Milestone Report will be provided|
 </details>
 
+</details>
+
+</summary>
+</blockquote></details>
 
 ***
 
