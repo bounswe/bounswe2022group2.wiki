@@ -1,7 +1,7 @@
 # Hasan Can Erol
 
 <img align="left" src="https://avatars.githubusercontent.com/hasancan-code" width="125" height="125">
- Hello, I'm Hasan Can and this is my personal page for the CMPE352 course. I'm a junior computer engineering student at Bogazici University. I'm interested in blockchain development and trying to learn Solidity. 
+ Hello, I'm Hasan Can and this is my personal page for the CMPE451 course. I'm a 4th-grade computer engineering student at Bogazici University.  
 <br/><br/><br/><br/> 
 
 ***
@@ -31,7 +31,10 @@
 * [GitHub](https://github.com/hasancan-code)
 * [Linkedin](https://www.linkedin.com/in/hasan-can-erol-b1223b176/)
 
-## Contributions 
+## Contributions on CMPE451
+
+
+## Contributions on CMPE352
 <details><summary>Week 1</summary>
 
 |Task|Duration|Type|
