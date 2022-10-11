@@ -2,7 +2,7 @@
 
 
 <img align="left" src="https://c.tenor.com/Dr5sZCODJ50AAAAj/mochi-mochi-hello-grey-cat-mochi-mochi.gif" width="125" height="125"> 
-Hello, I'm Ezgi and this is my personal page for CMPE 352 and CMPE 451 courses. I'm a senior computer engineering student at Bogazici University. While I have limited experience as a backend developer from my internship, I have since moved on to different areas. Currently, I work part-time as a Penetration Tester in a security firm. I'm also interested in cognitive science and am working at the BUVIAR lab to develop cognitive science experiment environments in Virtual Reality. 
+Hello, I'm Ezgi and this is my personal page for CMPE 352 and CMPE 451 courses. I'm a senior computer engineering student at Bogazici University. While I have limited experience as a backend developer from my internship, I have since moved on to different areas. 
 
 ***
 ## Skills and Interests
@@ -36,6 +36,8 @@ Feel free to contact me for any help you need or even just to chat!
 * [Linkedin](https://www.linkedin.com/in/ezgi-aysel-bati/)
 
 ## Contributions
+
+<details><summary>CMPE 352 </summary>
 <details><summary>Week 1 (04.03- 10.03)</summary>
 
 |Task|Duration|Type|
@@ -176,5 +178,20 @@ _Note_: I couldn't be too attentive this week due to health reasons, but I tried
 |Implement GET Filter Lesson by Lecturer | | |
 |Implement Front End for Create Lesson Page | | |
 |Add sections 4.1 and subsections of 3.2 to Milestone Report 2 |1 hour |Documentation |
+
+</details>
+</details>
+
+<details><summary>CMPE 451 </summary>
+<details><summary>Week 1 (04.11- 10.11)</summary>
+
+|Task|Duration|Type|
+|-----|:--------:|:------:|
+|Attended weekly meeting |1  hr 30 min | Communication |
+|Update README| 20 min| Documentation |
+|Edited personal wiki page | 10 min | Documentation |  
+|Revise Requirements and 352 work | 1 hr | Revision|
+
+</details>
 
 </details>
