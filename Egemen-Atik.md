@@ -46,7 +46,7 @@
 |-----|:--------:|------:|--------:|
 |Attended to the first meeting with the team|1h 30m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))|
 |Updated the personal wiki page|1 hour|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/324)|
-|Revised the requirements from last year and came up with suggestions|2h|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/323)|
+|Read all the requirements from last semester and came up with a list of suggestions|2h|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/323)|
 |Researched about mobile development languages and frameworks|1h|Mobile Team - Research|[No link]()|
 |Reviewed issue named Report and Resource Research on Flutter(Mobile Team)|1h|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/314)|
 
