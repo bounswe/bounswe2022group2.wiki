@@ -54,7 +54,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 
 <details open><summary>Contributions for CMPE 451</summary><blockquote>
 
-<details open><summary>Week 1</summary>
+<details><summary>Week 1</summary>
 
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
@@ -63,6 +63,14 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Reviewed wiki home page update|15m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/310)|
 |Reviewed project plan proposal|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/316)|
 |Conducted research on possible frontend technologies that we can use throughout this semester|1h 30m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/327)|
+</details>
+
+<details open><summary>Week 2</summary>
+
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Attended our weekly meeting #2|2h 15m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))|
+|Documented the meeting notes for the meeting #2|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/328)|
 </details>
 
 </details>
