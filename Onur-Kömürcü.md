@@ -11,19 +11,24 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 
 <br />
 
+***
 
+### [Personal GitHub Account](https://github.com/onurkomurcu) - Username: onurkomurcu
+
+***
 
 ## Skills and Interests
 
-<details>
+<details open>
 <summary>Skills</summary>
 
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+* <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"></img>
+* <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"></img>
+* <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"></img>
 
 
 </details>
@@ -32,6 +37,9 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 * New technological features and devices 
 * Cars
 * Cooking
+* Philosophy
+* Economy
+* Computer science :)
 
 </details>
 
@@ -41,8 +49,31 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 * <a href="https://www.linkedin.com/in/onur-kömürcü-407692168/" target="_blank" rel="nofollow"><img alt="Bahrican's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 * <a href="mailto:konur2727@gmail.com" target="_blank" rel="nofollow"><img alt="Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
+***
+## Weekly Work/Contribution - CMPE 451
+<details open><summary>Week 1</summary>
 
-## CMPE 352 Weekly Work
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the first meeting with the team|1h 30m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))|
+|Attended the class and lab|3 hours|Lecture & Lab||
+|Take role on deciding project plan|2 hour|Project Plan|[Wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Project-Plan)|
+|Reviewed requirements|1 hour|Requirements|[Issue #323](https://github.com/bounswe/bounswe2022group2/issues/323)|
+|Reviewed mockups|30 minutes|Requirements|[Issue #326](https://github.com/bounswe/bounswe2022group2/issues/326)|
+|Reviewed designs|1h 30m|Requirements|[Issue #322](https://github.com/bounswe/bounswe2022group2/issues/322)|
+</details>
+
+<details open><summary>Week 2</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the second meeting with the team|2h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))|
+|Attended the class and lab|3 hours|Lecture & Lab||
+</details>
+
+***
+
+<details><summary>Weekly Work/Contribution - CMPE 352</summary><blockquote>
 <details><summary>Week 1</summary>
 
 
@@ -141,4 +172,4 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Attended to the 8th meeting with the team|1h 30m|Communication|[Meeting #8 Notes]()
 
 
-</details>
+</blockquote></details>
