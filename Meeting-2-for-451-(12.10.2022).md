@@ -43,6 +43,16 @@
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
 | 1 | Revisions on glossary | Ecenur Sezer | 15.10.2022 ||
-||||||
-||||||
-||||||
+| 2 | Revisions on chat/forum update (requirements & design) | Koray Tekin | 15.10.2022 ||
+| 3 | Revisions on profile page| Gökay Yıldız & Hasan Can Erol | 15.10.2022 ||
+| 4 | Revisions on authentication (requirements & design) | Bahrican Yeşil | 15.10.2022 ||
+| 5 | Revisions on achievements/badges (requirements & design) | Onur Kömürcü | 15.10.2022 ||
+| 6 | Revisions on user-user interaction (requirements & design) | Ecenur Sezer | 15.10.2022 ||
+| 7 | Revisions on user-lecture interaction (requirements & design) | Ezgi Aysel Batı | 15.10.2022 | [#330](https://github.com/bounswe/bounswe2022group2/issues/330) |
+| 8 | Revisions on lecture structure (requirements & design) | Egemen Atik | 15.10.2022 ||
+| 9 | Revisions on notifications (requirements & design) | Altay Acar & Enes Sürmeli | 15.10.2022 | [#329](https://github.com/bounswe/bounswe2022group2/issues/329) |
+| 10 | Revisions on non-functional requirements (requirements & design) | Batuhan Çelik | 15.10.2022 ||
+| 11 | Adding final project plan to the wiki | Onur Kömürcü | 16.10.2022 ||
+| 12 | Finalizing the technology for frontend | Frontend Team | 14.10.2022 | [#327](https://github.com/bounswe/bounswe2022group2/issues/327) |
+| 13 | Finalizing the technology for backend | Backend Team | 14.10.2022 | [#321](https://github.com/bounswe/bounswe2022group2/issues/321) |
+| 12 | Finalizing the technology for mobile | Mobile Team | 14.10.2022 | [#314](https://github.com/bounswe/bounswe2022group2/issues/314) |
