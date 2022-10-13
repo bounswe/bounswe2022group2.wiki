@@ -59,8 +59,10 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Attended the class and lab|3 hours|Lecture & Lab||
 |Take role on deciding project plan|2 hour|Project Plan|[Wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Project-Plan)|
 |Reviewed requirements|1 hour|Requirements|[Issue #323](https://github.com/bounswe/bounswe2022group2/issues/323)|
-|Reviewed mockups|30 minutes|Requirements|[Issue #326](https://github.com/bounswe/bounswe2022group2/issues/326)|
-|Reviewed designs|1h 30m|Requirements|[Issue #322](https://github.com/bounswe/bounswe2022group2/issues/322)|
+|Reviewed mockups|30 minutes|Mockup|[Issue #326](https://github.com/bounswe/bounswe2022group2/issues/326)|
+|Reviewed designs|1h 30m|Design|[Issue #322](https://github.com/bounswe/bounswe2022group2/issues/322)|
+|Answered the questions of newcomers|20 minutes|Discussion|[Issue #320](https://github.com/bounswe/bounswe2022group2/issues/320)|
+|Reviewed updated sidebar|15 minutes|Review|[Issue #313](https://github.com/bounswe/bounswe2022group2/issues/313)|
 </details>
 
 <details open><summary>Week 2</summary>
