@@ -27,7 +27,8 @@ Hi there! We are junior software developers and computer engineering students at
 
 ## ✍️ Meeting Notes of 451
 
-* [Meeting #1 of 451(08.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))
+* [Meeting #1 of 451 (08.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))
+* [Meeting #2 of 451 (12.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))
 
 ## ✍️ Meeting Notes of 352
 
