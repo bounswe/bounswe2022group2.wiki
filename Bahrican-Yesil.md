@@ -78,6 +78,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Updated issue templates, did research on possible auto-assignee/condition features in the form issue type of GitHub|2 hours|Issue Templates|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/338)|
 |Reviewed authentication-related requirements and made the necessary revisions|1h 40m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/331)|
 |Reviewed revision of diagrams based on user-user interaction requirement updates|30m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/336)|
+|Revised the class, use-case, and sequence diagrams acc. to the updates in the authentication requirements|40m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/337)|
 </details>
 
 
