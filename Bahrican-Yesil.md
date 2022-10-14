@@ -56,16 +56,26 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 ## Weekly Work/Contribution - CMPE 451
 
-<details open><summary>Week 1</summary>
+<details><summary>Week 1</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Attended the first meeting with the team|1h 30m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))|
+|Attended the lecture and lab|3 hours|Lecture & Lab|-|
 |Updated the sidebar of the repository and analyzed previous years' sidebars|1h 10m|GitHub Repo|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/313)|
 |Reported the reasons to choose Flutter and found helpful resources&courses|1h 30m|Mobile Team - Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/314)|
 |Read all requirements and the project description. Created a list of revision items for requirements|1h 45m|Requirements|[Corresponding Issue](Link will be given)|
 |Analyzed the class diagrams one by one and pointed out some revision points/possible improvements/changes|1h 10m|Class Diagrams|[Corresponding Issue](Link will be given)|
 |Analyzed the mockups/use-case/sequence diagrams one by one and proposed a general suggestion for all, pointed out some specific points.|1h|Use-case/Sequence Diagrams & Mockups|[Corresponding Issue](Link will be given)|
+</details>
+
+<details open><summary>Week 2</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the second meeting with the team|2h 15m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))|
+|Attended the class and lab|3 hours|Lecture & Lab||
+|Updated issue templates, did research on possible auto-assignee/condition features in the form issue type of GitHub|2 hours|Issue Templates|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/338)|
 </details>
 
 
