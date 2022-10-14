@@ -45,8 +45,8 @@
 | 1 | Revisions on glossary | Ecenur Sezer | 15.10.2022 ||
 | 2 | Revisions on chat/forum update (requirements & design) | Koray Tekin | 15.10.2022 ||
 | 3 | Revisions on profile page| Gökay Yıldız & Hasan Can Erol | 15.10.2022 ||
-| 4 | Revisions on authentication (requirements & design) | Bahrican Yeşil | 15.10.2022 ||
-| 5 | Revisions on achievements/badges (requirements & design) | Onur Kömürcü | 15.10.2022 ||
+| 4 | Revisions on authentication (requirements & design) | Bahrican Yeşil | 15.10.2022 | [#331](https://github.com/bounswe/bounswe2022group2/issues/331) |
+| 5 | Revisions on achievements/badges (requirements & design) | Onur Kömürcü | 15.10.2022 | [#333](https://github.com/bounswe/bounswe2022group2/issues/333) |
 | 6 | Revisions on user-user interaction (requirements & design) | Ecenur Sezer | 15.10.2022 ||
 | 7 | Revisions on user-lecture interaction (requirements & design) | Ezgi Aysel Batı | 15.10.2022 | [#330](https://github.com/bounswe/bounswe2022group2/issues/330) |
 | 8 | Revisions on lecture structure (requirements & design) | Egemen Atik | 15.10.2022 ||
