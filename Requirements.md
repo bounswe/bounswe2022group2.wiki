@@ -5,15 +5,14 @@
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
 * **Authentication:** _The steps of establishing identity and verifying permission to access the platform._
 * **Avatar:** _A static image that acts as a visual representation for the user._
-* **Badge:** _Earnable success token that displays accomplishments within a course, created by the lecturer._
 * **Bio:** _A short text field edited by the user that is displayed on the user profile page._ 
-* **Channel:** _Communication platform provided within the course in order for the learners and the lecturer to interact._
 * **Comment:** _A text of feedback provided with the rating when evaluating a course._
 * **Course:** _A prescribed number of chapters, lectures and learning material in a particular field of study._
 * **Evaluation:** _Rating and feedback given about lectures by users who participated as learners._
 * **Event:** _In-person meetings organised by the lecturer of a course, displayed on the course page. Includes geolocation, date, duration and person capacity._
 * **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
 * **Follow:** _Establish contact with another user in order to get in touch more easily and view their activities._
+* **Forum:** _Communication platform provided within the course in order for the learners and the lecturer to interact._
 * **Highlight:** _To emphasize or make prominent._
 * **Inactivity:** _Lack of app use or interaction for a continuous amount of time._
 * **Incomplete:** _A temporary grade indicating that a learner has not fulfilled one or more of the essential requirements for a course._
@@ -22,16 +21,18 @@
 * **Learner:** _User enrolled in a course._
 * **Lecture:** _A single part of the course that contains learning materials that will be used together._
 * **Lecturer:** _The user that created the course, is responsible for uploading educative content and has admin privileges._
-* **Message:** _A piece of information that is sent through Channel which contains letters and emojis._
+* **Message:** _A piece of information that is sent through Forum which contains letters and emojis._
 * **Milestone:** _A significant point of progress that is reached in a course._
 * **Note:** _A text of comment or explanation created by the user._
 * **Poll:** _List of questions with options to choose from and no correct answer._
 * **Private:** _A piece of information that can only be seen by chosen users._
 * **Profile Page:** _Special page created for each user that contains their information._
+* **Progress:** _A state showing how many chapters in a lesson has been completed._
 * **Public:** _A piece of information that can be seen by all users._
 * **Quiz:** _A special type of poll containing questions with a determined correct answer._
 * **Reputation:** _Overall representation of how well a user's courses have been rated._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
+* **Strong password:** _A password that is made of at least 6 characters, and contains at least one letter and one number._
 * **Tag:** _Label used to categorize or identify content._
 * **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._
 * **User:** _A person utilizing the application._
