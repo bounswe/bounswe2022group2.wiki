@@ -49,14 +49,14 @@
 
 <details><summary>1.1.1.1. Signup</summary>
 
-* 1.1.1.1.1. Guests shall enter their username, email address and strong passwords to be able to signup. These are the required information that users have to provide to enter the app.
-* 1.1.1.1.2. Guests shall check the checkbox which indicates the agreement text of the privacy policy and terms&conditions to be able to signup. It is a required action.
+* 1.1.1.1.1. Guests shall enter an unused username, an unregistered email address, and a strong password to signup.
+* 1.1.1.1.2. Guests shall agree to the privacy policy and terms&conditions to signup.
 
 </details>
 
 <details><summary>1.1.1.2. Login</summary>
 
-* 1.1.1.2.1. Users shall provide their username and passwords to be able to login if they logged out or they are kicked out due to long inactivity.
+* 1.1.1.2.1. Users shall provide their usernames and passwords to log in.
 
 </details>
 
@@ -67,21 +67,19 @@
 
 <details><summary>1.1.1.4. Forgot Password</summary>
 
-* 1.1.1.4.1. Users shall firstly enter the email addresses they signed up and then the verification code they received.
+* 1.1.1.4.1. Users shall first enter the email addresses they signed up with and then the verification code they received.
 * 1.1.1.4.2. Users shall enter a new password if the verification code is matched so that the old password is replaced with the new one.
 </details>
 
 <details><summary>1.1.1.5. Logout</summary>
 
-* 1.1.1.5.1. Users shall be able to log out whenever they want from the settings screen.
+* 1.1.1.5.1. Users shall be able to log out.
 
 </details>
 
 <details><summary>1.1.1.6. Change Password</summary>
 
-* 1.1.1.6.1. Users shall be able to request a password change in their profile screens.
-* 1.1.1.6.2. Users shall enter the verification codes they received to verify their password change requests.
-* 1.1.1.6.3. Users shall be able to replace their old passwords by writing their newly determined passwords after the verification.
+* 1.1.1.6.1. Users shall be able to change their passwords by verifying their emails.
 
 </details>
 
@@ -334,7 +332,7 @@
 
 <details><summary>1.2.7. 🗑️ Delete Account </summary><blockquote>
 
-* 1.2.7.1. System shall allow users to delete their accounts whenever they want from the settings screen.
+* 1.2.7.1. System shall allow users to delete their accounts.
 * 1.2.7.2. All personalized information about the deleted users have to be anonymized or completely deleted according to the privacy policy that will be determined later on.
 
 </blockquote>
