@@ -32,7 +32,7 @@
 * **Quiz:** _A special type of poll containing questions with a determined correct answer._
 * **Reputation:** _Overall representation of how well a user's courses have been rated._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
-* **Strong password:** _A password that is made of at least 6 characters, and contains at least one letter and one number._
+* **Strong password:** _ A password whose length is at least 8 and which contains at least one number, one upper and one lower case letter._
 * **Tag:** _Label used to categorize or identify content._
 * **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._
 * **User:** _A person utilizing the application._
