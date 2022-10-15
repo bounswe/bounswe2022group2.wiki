@@ -316,14 +316,13 @@
 </blockquote>
 </details>
 
-<details><summary>1.2.5. 💬 Chat </summary><blockquote>
+<details><summary>1.2.5. 💬 Forum/Discussion </summary><blockquote>
 
-* 1.2.5.1. The chat features should be unique to the lecture. There is no common channel for the entire community.
-* 1.2.5.2. Learners can be in contact with lecturers through chat. 
-* 1.2.5.3. The chat should include the feature of creating events.
-* 1.2.5.4. The chat should include a timestamp for each message and the senders' name should be at top of the each message.
-* 1.2.5.5. The sender's name should direct the user to his/her profile page.
-* 1.2.5.6. The chat messages should be stored.
+* 1.2.5.1. The forum features should be unique to the lecture or to a specific chapter of any lecture. There is no common discussion channel for the entire community without topic specification.
+* 1.2.5.2. Learners can be in contact with lecturers through discussions either by asking questions or giving feedback. 
+* 1.2.5.3. The discussion contents should be stored.
+* 1.2.5.4. The forum should include a timestamp for each entry and the sender's name should be at top of the each entry.
+* 1.2.5.5. The discussion entry creator's name should direct any user to his/her profile page.
 
 </blockquote>
 </details>
