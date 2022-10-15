@@ -76,9 +76,10 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Attended the second meeting with the team|2h 15m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))|
 |Attended the class and lab|3 hours|Lecture & Lab||
 |Updated issue templates, did research on possible auto-assignee/condition features in the form issue type of GitHub|2 hours|Issue Templates|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/338)|
-|Reviewed authentication-related requirements and made the necessary revisions|1h 40m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/331)|
-|Reviewed revision of diagrams based on user-user interaction requirement updates|30m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/336)|
-|Revised the class, use-case, and sequence diagrams acc. to the updates in the authentication requirements|40m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/337)|
+|Reviewed authentication-related requirements and made the necessary revisions|1h 50m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/331)|
+|Reviewed revision of diagrams based on user-user interaction requirement updates|40m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/336)|
+|Revised the class, use-case, and sequence diagrams acc. to the updates in the authentication requirements|45m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/337)|
+|Created the base setup for mobile (folders, files, etc.)|1h 10m|Mobile|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/332)|
 </details>
 
 
