@@ -79,7 +79,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Reviewed authentication-related requirements and made the necessary revisions|1h 50m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/331)|
 |Reviewed revision of diagrams based on user-user interaction requirement updates|40m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/336)|
 |Revised the class, use-case, and sequence diagrams acc. to the updates in the authentication requirements|45m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/337)|
-|Created the base setup for mobile (folders, files, etc.)|1h 10m|Mobile|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/332)|
+|Created the base setup for mobile (folders, files, etc.)|1h 15m|Mobile|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/332)|
 </details>
 
 
