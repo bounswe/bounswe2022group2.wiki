@@ -42,6 +42,7 @@ Github Username: Koraytkn
 * <a href="https://github.com/Koraytkn" target="_blank" rel="nofollow"><img alt="Koray's GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
 * <a href="https://www.linkedin.com/in/koray-tekin-b4b77b1b8/" target="_blank" rel="nofollow"><img alt="Koray's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 * <a href="mailto:koraytekin2005@gmail.com" target="_blank" rel="nofollow"><img alt="Koray's Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+* <a href="https://www.instagram.com/koraytkn/" target="_blank" rel="nofollow"><img alt="My Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
 ## CMPE 451 Weekly Work
 <details><summary>Week 1</summary>
