@@ -46,7 +46,6 @@ Github Username: Koraytkn
 ## CMPE 451 Weekly Work
 <details><summary>Week 1</summary>
 
-<!---Note the **double enter** or else Markdown won't work--->
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -54,7 +53,22 @@ Github Username: Koraytkn
 |Created the personal wiki page|3 hours|Documentation|[Personal Wiki Page](https://github.com/bounswe/bounswe2022group2/wiki/Koray-Tekin)|
 |Created an issue to understand the project structure as a newcomer (onboarding)|1h|Discovery|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/320)|
 |Updated the group issue template (added new members to label fields)|20 m|Fix|[Corresponding Branch](https://github.com/bounswe/bounswe2022group2/pull/318)|
+
+
 </details>
+
+<details><summary>Week 2</summary>
+
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the second meeting with the team|2h 15m|Meeting||
+|Updated requirements and diagrams related to chat-discussion conversion|5 hours|Documentation|[Related Issue for explanation](https://github.com/bounswe/bounswe2022group2/issues/344)|
+
+
+</details>
+
+
 
 
 
