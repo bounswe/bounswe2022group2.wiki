@@ -181,8 +181,9 @@
 
 <details><summary>1.1.3.2.1. Creating Lectures</summary>
 
-* 1.1.3.2.1.1. Lectures shall be given a unique title during creation.
-* 1.1.3.2.1.2. Lecturer shall state the lectures topic in a specified field for sake of categorization.
+* 1.1.3.2.1.1. Users shall enter a title and topic to create a lecture.
+* 1.1.3.2.1.2 Lecturer shall be able to add polls and notes as lecture material.
+* 1.1.3.2.1.3 Lecturer shall organize lecture material in chapters.
 
 </details>
 
@@ -190,16 +191,16 @@
 
 * 1.1.3.2.2.1. Lecturer shall be able to edit lecture material.
 * 1.1.3.2.2.2. Lecturer shall be able to delete lectures.
-* 1.1.3.2.2.3. Lecturer should be able to set a part of the lecture as hidden to be able to edit in different times.
+* 1.1.3.2.2.3. Lecturer should be able to set a part of the lecture as hidden to be able to edit at different times.
 
 </details>
 
 <details><summary>1.1.3.2.3. Taking Lectures</summary>
 
-* 1.1.3.2.3.1. Users shall see the content within sections as lecturer intended.
-* 1.1.3.2.3.2. Users shall navigate in lecture material.
+* 1.1.3.2.3.1. Users shall see the content within sections as the lecturer intended.
+* 1.1.3.2.3.2. Users shall be able to navigate lecture material.
 * 1.1.3.2.3.3. Users shall see which parts of the lecture they completed.
-* 1.1.3.2.3.4. Users shall know type of the poll they are participating in beforehand.
+* 1.1.3.2.3.4. Users shall know the type of poll they are participating in beforehand.
 * 1.1.3.2.3.5. Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
 * 1.1.3.2.3.6. Users shall be able to review lectures by giving stars and optionally providing feedback.
 * 1.1.3.2.3.7. Users may need to complete some polls for unlocking some sections of the lecture. 
@@ -209,8 +210,8 @@
 <details><summary>1.1.3.2.4. Notes and Annotation</summary>
 
 * 1.1.3.2.4.1. Each user shall have his/her notes section under each lecture.
-* 1.1.3.2.4.2. User shall create and edit notes under notes section via typing.
-* 1.1.3.2.4.3. User shall be able to  mention other notes from other lectures or/and other users in his/her.
+* 1.1.3.2.4.2. Users shall create and edit notes under the notes section via typing.
+* 1.1.3.2.4.3. Users shall be able to mention other notes from other lectures or/and other users in his/her.
 * 1.1.3.2.4.4. Users shall annotate lecture content by matching lecture content to notes.
 * 1.1.3.2.4.5. Users shall connect, annotate and tag notes.
 
@@ -220,13 +221,17 @@
 
 * 1.1.3.2.5.1. Users who are qualified as lecturers shall create community events.
 * 1.1.3.2.5.2. Created events shall only be available to currently enrolled learners.
-* 1.1.3.2.5.3. Created events are only specified for various courses, which means some courses may not have an event-creating ability.
-* 1.1.3.2.5.4. Created events have a specific date, duration, and limit for the number of participants.
-* 1.1.3.2.5.5. Lecturers can give a brief description of the topics of discussion for the event.
-* 1.1.3.2.5.6. Lecturers are able to cancel events that they have created.
-* 1.1.3.2.5.7. Created events will be visible on the course info page along with the date, duration, and the number of participants.
-* 1.1.3.2.5.8. Enrolled students will be able to notify that they will be joining community events with a button click.
-* 1.1.3.2.5.9. The number of students who will join the event will be visible to both lecturers and students. 
+* 1.1.3.2.5.3. Created events should have a specific date, duration, location and limit for the number of participants.
+* 1.1.3.2.5.4. Lecturers can give a brief description of the topics of discussion for the event.
+* 1.1.3.2.5.5. Lecturers shall be able to cancel events that they have created.
+* 1.1.3.2.5.6. Created events should be visible on the course info page along with the date, duration, location and number of participants.
+* 1.1.3.2.5.7. The number of students who will join the event will be visible to both the lecturer and the students. 
+
+</details>
+
+<details><summary>1.1.3.2.6. Creating Polls</summary>
+
+* 1.1.3.2.6.1 Lecturers shall be able to create anonymous polls, multiple answer polls, and quiz polls as part of lecture material.
 
 </details>
 
