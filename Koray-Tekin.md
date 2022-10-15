@@ -27,7 +27,7 @@ Github Username: Koraytkn
 
 </details>
 
-<details><summary>Interests</summary>
+<details open><summary>Interests</summary>
 
 <!---Note the **double enter** or else Markdown won't work--->
 * Cooking
