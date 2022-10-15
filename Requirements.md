@@ -236,6 +236,13 @@
 
 </details>
 
+<details><summary>1.1.3.2.7. Lecture Discussions</summary>
+
+* 1.1.3.2.7.1. Users who are registered to a course or user who is the lecturer of a specific course should be able to create a discussion
+* 1.1.3.2.7.2. The discussion's theme should be detectable during the creation of a discussion also chapter-specific and lecture-specific options for context should be available.
+
+</details>
+
 </details>
 
 </blockquote></details>
