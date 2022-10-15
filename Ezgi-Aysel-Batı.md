@@ -36,12 +36,40 @@ Feel free to contact me for any help you need or even just to chat!
 * [Linkedin](https://www.linkedin.com/in/ezgi-aysel-bati/)
 
 ## Contributions
+### CMPE 451
+
+<details><summary>Week 1 (04.10- 10.10)</summary>
+
+|Task|Duration|Type| 
+|-----|:--------:|:------:| 
+|Attended weekly meeting |1  hr 30 min | Communication | 
+|Attended lecture & lab |3 hours | Learning | 
+|Update README| 20 min| Documentation | 
+|Edited personal wiki page | 10 min | Documentation |   
+|Revise Requirements and 352 work | 1 hr | Revision| 
+
+</details>
+
+<details><summary>Week 2 (11.10- 17.10)</summary>
+
+|Task|Duration|Type|
+|-----|:--------:|:------:|
+|Attended weekly meeting |2  hr 15 min | Communication |
+|Attended lecture & lab |3 hours | Learning |
+|Revise User-Lecture interaction requirements| 2 hr| Documentation |
+|Edited personal wiki page | 10 min | Documentation |  
+|Review other issues, check changes| 20 min | Feedback |
+|Revise diagrams based on requirement changes | 35 min | Revision |
+
+</details>
+
+</details>
 
 <details><summary>CMPE 352 </summary>
 <details><summary>Week 1 (04.03- 10.03)</summary>
 
-|Task|Duration|Type|
-|-----|:--------:|:------:|
+|Task|Duration|Type|  
+|-----|:--------:|:------:|  
 |Attended weekly meeting |1  hr 15 min | Communication |
 |Designed meeting notes template | 1 hr | Documentation |
 |Created personal wiki page | 1 hrs | Documentation |  
@@ -180,18 +208,5 @@ _Note_: I couldn't be too attentive this week due to health reasons, but I tried
 |Add sections 4.1 and subsections of 3.2 to Milestone Report 2 |1 hour |Documentation |
 
 </details>
-</details>
 
-<details><summary>CMPE 451 </summary>
-<details><summary>Week 1 (04.11- 10.11)</summary>
 
-|Task|Duration|Type|
-|-----|:--------:|:------:|
-|Attended weekly meeting |1  hr 30 min | Communication |
-|Update README| 20 min| Documentation |
-|Edited personal wiki page | 10 min | Documentation |  
-|Revise Requirements and 352 work | 1 hr | Revision|
-
-</details>
-
-</details>
