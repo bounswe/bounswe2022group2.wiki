@@ -99,8 +99,9 @@
 
 <details><summary>1.1.2.10. Interests and Knowledge</summary>
 
-* 1.1.2.10.1. Users shall identify their interest areas and display them in their profile pages.
-* 1.1.2.10.2. Users shall view the knowledge base, consisting the courses, they have successfully completed.
+* 1.1.2.10.1 Users shall identify their interest areas
+* 1.1.2.10.2 Users shall display their interest areas in their profile pages
+* 1.1.2.10.3. Users shall view the knowledge base, consisting the courses, they have successfully completed.
 
 </details>
 
