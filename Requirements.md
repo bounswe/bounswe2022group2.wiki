@@ -101,16 +101,13 @@
 
 * 1.1.2.10.1. Users shall identify their interest areas and display them in their profile pages.
 * 1.1.2.10.2. Users shall view the knowledge base, consisting the courses, they have successfully completed.
-* 1.1.2.10.3. Users shall view the total number of badges they have earned for each course in their knowledge base.
-* 1.1.2.10.4. Users shall view the total number of completed courses and earned badges in their knowledge base.
 
 </details>
 
 <details><summary>1.1.2.11. Achievements</summary>
 
-* 1.1.2.11.1. Users shall view the achievements they earned from the courses they have studied in the achievements section of their profile pages.
-* 1.1.2.11.2. Users shall be able to change the achievements, which are displayed in the achievements section of their profile pages.
-* 1.1.2.11.3. Users shall be able to view the most rare achievement they have earned based on the earning rate of this achievement across the whole platform, from the achievements section.
+* 1.1.2.11.1. Users shall be able to earn achievements via completion of specific amount of courses with related topic.
+* 1.1.2.11.2. Users shall view their achievements from the achievements section of their profile pages.
 
 </details>
 
