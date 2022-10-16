@@ -280,18 +280,17 @@
 <details><summary>1.2.2. 🔔 Notifications</summary><blockquote>
 
   * 1.2.2.1 Users shall get notifications from the system.
-  * 1.2.2.2 The system shall notify users regarding incoming messages from their communication channels.
-  * 1.2.2.3 The system shall notify users when other users share notes with them.
-  * 1.2.2.4 The system shall notify learners when they achieve a milestone regarding their progress with respect to a course.
-  * 1.2.2.5 The system shall notify learners that they should give feedback about their lecturers whose course they have completed recently.
-  * 1.2.2.6 The system shall notify users when other users invite them to an organized in-person meeting.
-  * 1.2.2.7 The system shall notify learners when lecturers create polls to help them contribute to some decisions taken during the lecture.
-  * 1.2.2.8 The mobile app system shall notify mobile users in such a way that they are kept engaged.
-     * 1.2.2.8.1 The system shall send a notification to the users who do not open the app for at least 1 day.
-  * 1.2.2.9 Users shall be able to switch their notifications on or off.
-  * 1.2.2.10 The system shall notify users when other users follow them.
-  * 1.2.2.11 The system should notify users about other users they follow.
-     * 1.2.2.11.1 These notifications should be on the activities or accomplishments of the people they follow.
+  * 1.2.2.2 The system shall notify users who did not complete almost done section of the registration.
+  * 1.2.2.3 The system shall notify users regarding any posts on the discussion forum of the lectures they take or give.
+  * 1.2.2.4 The system shall notify users when other users share notes with them.
+  * 1.2.2.5 The system shall notify users when they earn an achievement.
+  * 1.2.2.6 The system shall notify users to give feedback after each completed lecture.
+  * 1.2.2.7 The system shall notify lecturers when a user provides feedback on one of their courses.
+  * 1.2.2.8 The system shall notify users when an event is created for a lecture they are taking or giving.
+  * 1.2.2.9 The system shall notify users when a poll is created in a lecture they are taking.
+  * 1.2.2.10 The system shall notify users when they do not use the application for more than one day.
+  * 1.2.2.11 Users shall be able to turn their notifications on or off.
+  * 1.2.2.12 The system shall notify users when other users follow them.
 
 </blockquote></details>
 
