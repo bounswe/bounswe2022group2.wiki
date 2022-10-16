@@ -51,7 +51,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 
 ***
 ## Weekly Work/Contribution - CMPE 451
-<details open><summary>Week 1</summary>
+<details><summary>Week 1</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -71,6 +71,19 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |-----|:--------:|------:|--------:|
 |Attended the second meeting with the team|2h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))|
 |Attended the class and lab|3 hours|Lecture & Lab||
+|Revised the achievements and badges requirements|2 hours|Requirements|[Issue #333](https://github.com/bounswe/bounswe2022group2/issues/333)|
+|Revised the all diagrams according to the revision of <br /> achievements and badges requirements|1h 45m|Diagrams|[Issue #346](https://github.com/bounswe/bounswe2022group2/issues/346)|
+|Reviewed updated issue templates|20 minutes|Review|[Issue #338](https://github.com/bounswe/bounswe2022group2/issues/338)|
+|Reviewed the revision of authentication requirements|30 minutes|Review|[Issue #331](https://github.com/bounswe/bounswe2022group2/issues/331)|
+
+</details>
+
+<details><summary>Week 3</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|||||
+
 </details>
 
 ***
