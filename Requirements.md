@@ -1,7 +1,7 @@
 # Glossary
 * **Achievement:** _Earnable success token that displays the completion of a course or other general accomplishments._
 * **Activity:** _User behaviour including creating on enrolling in courses, earning badges and achievements. Displayed on user profile for public users._
-* **Administrator:** _User with additional priveleges in a course, determined by the course creator._
+* **Administrator:** _User with additional privileges in a course, the course admin is the course creator by default. Additional admins can be determined by the course creator optionally._
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
 * **Authentication:** _The steps of establishing identity and verifying permission to access the platform._
 * **Avatar:** _A static image that acts as a visual representation for the user._
