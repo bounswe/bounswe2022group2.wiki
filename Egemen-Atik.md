@@ -40,7 +40,7 @@
 
 <details open><summary>Weekly Contributions for CMPE451</summary><blockquote>
 
-<details open><summary>Week 1</summary>
+<details><summary>Week 1</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -49,6 +49,22 @@
 |Read all the requirements from last semester and came up with a list of suggestions|2h|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/323)|
 |Researched about mobile development languages and frameworks|1h|Mobile Team - Research|[No link]()|
 |Reviewed issue named Report and Resource Research on Flutter(Mobile Team)|1h|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/314)|
+
+</details>
+
+<details open><summary>Week 2</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the second team meeting|2h 15m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))|
+|Attended lecture and lab in class|3h|Lecture & Lab| |
+|Reviewed and updated Lecture Structure requirements|1h 15m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/341)|
+|Reviewed and updated Lecture Structure part of diagrams|45m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/347)|
+|Reviewed issue named Revising the Diagrams based on User - Lecture Interaction|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/343)|
+|Reviewed issue named Revising the Requirements Specification: Notifications|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/329)|
+|Reviewed issue named Revising the Requirements: User-Lecture Interaction|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/330)|
+|Reviewed PR #342|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/342)|
+|Reviewed issue named Revising the Requirements : Glossary|15m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/335)|
 
 </details>
 
