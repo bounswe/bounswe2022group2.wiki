@@ -43,7 +43,7 @@
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
 | 1 | Revisions on glossary | Ecenur Sezer | 15.10.2022 ||
-| 2 | Revisions on chat/forum update (requirements & design) | Koray Tekin | 15.10.2022 ||
+| 2 | Revisions on chat/forum update (requirements & design) | Koray Tekin | 15.10.2022 |[#344](https://github.com/bounswe/bounswe2022group2/issues/344)|
 | 3 | Revisions on profile page| Gökay Yıldız & Hasan Can Erol | 15.10.2022 ||
 | 4 | Revisions on authentication (requirements & design) | Bahrican Yeşil | 15.10.2022 | [#331](https://github.com/bounswe/bounswe2022group2/issues/331) |
 | 5 | Revisions on achievements/badges (requirements & design) | Onur Kömürcü | 15.10.2022 | [#333](https://github.com/bounswe/bounswe2022group2/issues/333) |
