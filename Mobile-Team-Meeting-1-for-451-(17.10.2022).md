@@ -47,5 +47,4 @@
 | 5 | Implement the language and theme provider and multi-theme support base setup | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
 | 6 | Implement the verify email screen | Egemen Atik | 26.10.2022@ [23:59] |Link will be given|
 | 7 | Implement the signup screen | Bahrican Yeşil | 24.10.2022@ [23:59] |Link will be given|
-~~| 8 | Implement the change password screen | Onur Kömürcü | 26.10.2022@ [23:59] |Link will be given|~~
-| 9 | Implement helper extensions for responsive design | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
+| 8 | Implement helper extensions for responsive design | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
