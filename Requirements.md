@@ -367,9 +367,10 @@
 <details><summary>2.1. 🔓 Availability and Accessibility</summary><blockquote>
 
 
-* 2.1.1. 2.1.1. System should have both a Web interface and an Android application, both interfaces shall contain same features while providing a user experience specific to their devices.
-* 2.1.2. System should support [UTF-8](https://developer.mozilla.org/en-US/docs/Glossary/UTF-8) character encoding.
-* 2.1.3. System should support English language.
+* 2.1.1. System should have a Website interface that provides an web specific user experience.
+* 2.1.2. System should have a Android application interface that provides an mobile specific user experience.
+* 2.1.3. System should support [UTF-8](https://developer.mozilla.org/en-US/docs/Glossary/UTF-8) character encoding.
+* 2.1.4. System should support English language.
 
 </details>
 
@@ -402,8 +403,8 @@
 
  
 * 2.5.1 The system should provide a user-friendly interface. It should contain a basic site map and should not contain a confusing linking system.
-* 2.5.2 The system should provide a direct feedback mechanism. The moment people interact with the system, we should offer an indication of the success or failure of their actions. 
-* 2.5.3 The system should have a well-chosen typeface that should be readable and clean without diverting too much attention from the rest of the design.
+* 2.5.2 The system should provide a direct feedback mechanism. Upon interaction, user shall be informed about success or failure of their action. 
+* 2.5.3 The system should have a well-chosen typeface that should be readable and clean.
 </details>
 
 <details><summary>2.6. 🌋 Disaster Recovery </summary><blockquote>
