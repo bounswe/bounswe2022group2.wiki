@@ -48,3 +48,4 @@
 | 6 | Implement the verify email screen | Egemen Atik | 26.10.2022@ [23:59] |Link will be given|
 | 7 | Implement the signup screen | Bahrican Yeşil | 24.10.2022@ [23:59] |Link will be given|
 | 8 | Implement helper extensions for responsive design | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
+| 9 | Analyze the manager, providers, extensions, and other code sections to learn and adapt | Egemen Atik, Ezgi Aysel Batı, Onur Kömürcü | 24.10.2022@ [23:59] |Link will be given|
