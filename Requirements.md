@@ -247,10 +247,14 @@
 
 <details><summary>1.1.4 📝 Lecture Structure</summary><blockquote>
 
-* 1.1.4.1. Lectures shall deliver lecture material in text, images, and embedded videos.
+* 1.1.4.1. Lectures shall deliver lecture material in text, images.
 * 1.1.4.2. Lectures shall have an Introduction where the lecturer presents the lecture in a text.
 * 1.1.4.3. Lecturers shall be able to place quiz polls before a section of lecture.
 * 1.1.4.4. Lectures shall have a main page where users can see introduction, events, sections, notes, annotations, and polls.
+* 1.1.4.5. Lecturer of a lecture shall be able to add additional admins to the lecture.
+* 1.1.4.6. Every lecture shall have a general discussion forum.
+* 1.1.4.7. Every lecture shall have a discussion forum per chapter.
+
 
 </details>
 
