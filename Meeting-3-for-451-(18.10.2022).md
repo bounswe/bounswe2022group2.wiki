@@ -140,6 +140,6 @@ Develop page design + network connection + test
 | 32 | Implement the navigation manager | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
 | 33 | Implement the language and theme provider and multi-theme support base setup | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
 | 34 | Implement the main function, base mvvm setup, helper extensions and the first app widget | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
-| 35 | Document the meeting notes - Week 3 | Bahrican Yeşil | 20.10.2022@ [23:59] |[Issue Link](https://github.com/bounswe/bounswe2022group2/issues/348)|
+| 35 | Document the meeting notes - Week 3 | Bahrican Yeşil | 20.10.2022@ [23:59] |[#348](https://github.com/bounswe/bounswe2022group2/issues/348)|
 
 The mobile team has organized a separate meeting on 17.10.2022 and dicussed the development process of mobile side, took some decisions. You can read the meeting notes of this mobile team meeting [here](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-1-for-451-(17.10.2022)).
