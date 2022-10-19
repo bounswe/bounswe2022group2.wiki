@@ -107,7 +107,7 @@ Develop page design + network connection + test
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
 | 1 | Update the project plan to give priority to the home screen | Batuhan Çelik | 22.10.2022@ [23:59] |Link will be given|
-| 2 | Design the determined logo, create and share the output files with the team | Altay Acar | 22.10.2022@ [23:59] |Link will be given|
+| 2 | Design the determined logo, create and share the output files with the team | Altay Acar | 22.10.2022@ [23:59] |[#353](https://github.com/bounswe/bounswe2022group2/issues/353)|
 | 3 | Run the dockerized back and front apps on your local | All Team Members | 24.10.2022@ [23:59] |Link will be given|
 | 4 | Set the base project and setup for Flutter | Mobile Team | 22.10.2022@ [23:59] |Link will be given|
 | 5 | Set the base project and setup for React | Front Team | 22.10.2022@ [23:59] |Link will be given|
