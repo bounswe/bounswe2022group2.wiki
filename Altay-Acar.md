@@ -72,6 +72,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Attended our weekly meeting #2|2h 15m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))|
 |Documented the meeting notes for the meeting #2|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/328)|
 |Revised the notifications section of our requirements specification|45m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/329)|
+|Reviewed the lecture structure requirements update|45m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/347)|
 </details>
 
 </details>
