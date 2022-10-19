@@ -33,6 +33,7 @@
 
 * [Meeting #1 of 451 (08.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))
 * [Meeting #2 of 451 (12.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))
+* [Meeting #3 of 451 (18.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-3-for-451-(18.10.2022))
 </details>
 
 <details open><summary>Mobile Team Meeting Notes</summary>
