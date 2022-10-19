@@ -137,3 +137,8 @@ Develop page design + network connection + test
 | 29 | Web Forgot Password screen tests | Gökay Yıldız | 25.10.2022@ [23:59] |Link will be given|
 | 30 | Web - Verify Email screen design and functionality (without back connection) | Enes Sürmeli | 24.10.2022@ [23:59] |Link will be given|
 | 31 | Web Verify Email screen tests | Enes Sürmeli | 25.10.2022@ [23:59] |Link will be given|
+| 32 | Implement the navigation manager | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
+| 33 | Implement the language and theme provider and multi-theme support base setup | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
+| 34 | Implement the main function, base mvvm setup, helper extensions and the first app widget | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
+
+The mobile team has organized a separate meeting on 17.10.2022 and dicussed the development process of mobile side, took some decisions. You can read the meeting notes of this mobile team meeting [here](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-1-for-451-(17.10.2022)).
