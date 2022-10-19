@@ -65,7 +65,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Conducted research on possible frontend technologies that we can use throughout this semester|1h 30m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/327)|
 </details>
 
-<details open><summary>Week 2</summary>
+<details><summary>Week 2</summary>
 
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
@@ -73,6 +73,13 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Documented the meeting notes for the meeting #2|30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/328)|
 |Revised the notifications section of our requirements specification|45m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/329)|
 |Reviewed the lecture structure requirements update|45m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/347)|
+</details>
+
+<details open><summary>Week 3</summary>
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Attended general weekly meeting #3|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-3-for-451-(18.10.2022))|
+|Attended frontend team meeting #1|2h|Meeting|Meeting Notes will be provided|
 </details>
 
 </details>
