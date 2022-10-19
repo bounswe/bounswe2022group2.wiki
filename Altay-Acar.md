@@ -76,6 +76,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 </details>
 
 <details open><summary>Week 3</summary>
+
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
 |Attended general weekly meeting #3|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-3-for-451-(18.10.2022))|
