@@ -69,7 +69,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Analyzed the mockups/use-case/sequence diagrams one by one and proposed a general suggestion for all, pointed out some specific points.|1h|Use-case/Sequence Diagrams & Mockups|[Corresponding Issue](Link will be given)|
 </details>
 
-<details open><summary>Week 2</summary>
+<details><summary>Week 2</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -81,6 +81,21 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Revised the class, use-case, and sequence diagrams acc. to the updates in the authentication requirements|45m|Diagrams|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/337)|
 |Created the base setup for mobile (folders, files, etc.)|1h 15m|Mobile|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/332)|
 |Reviewed the revision of profile page requirements|45m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/345)|
+</details>
+
+<details open><summary>Week 3</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the third meeting with the team|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-3-for-451-(18.10.2022))|
+|Attended the class and lab|1h 30m|Lecture & Lab||
+|Attended the first meeting with the "mobile" team|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-1-for-451-(17.10.2022))|
+|Took and documented the meeting notes of the third weekly meeting|1h 45m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/348)|
+|Took and documented the meeting notes of the first mobile team meeting|1h 10m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/349)|
+|Implementation of MVVM setup, extensions and the initial app widget|2h 10m|Mobile Setup|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/350)|
+|Implementation of the navigation manager|1h 30m|Mobile Setup|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/356)|
+|Base setup for Multi-Language and Multi-theme supports|2h 15m|Mobile Setup|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/357)|
+
 </details>
 
 
