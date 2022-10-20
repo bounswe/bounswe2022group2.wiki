@@ -121,8 +121,8 @@ Develop page design + network connection + test
 | 13 | Verify email endpoint test & documentation | Ecenur Sezer | 24.10.2022@ [23:59] |Link will be given|
 | 14 | Send verification code endpoint implementation | Batuhan Çelik | 24.10.2022@ [23:59] |Link will be given|
 | 15 | Send verification code endpoint test & documentation | Batuhan Çelik | 25.10.2022@ [23:59] |Link will be given|
-| 16 | Mobile - Signup screen design and functionality (without back connection) | Bahrican Yeşil | 24.10.2022@ [23:59] |Link will be given|
-| 17 | Mobile Signup screen tests | Bahrican Yeşil | 25.10.2022@ [23:59] |Link will be given|
+| 16 | Mobile - Signup screen design and functionality (without back connection) | Bahrican Yeşil | 24.10.2022@ [23:59] |[#358](https://github.com/bounswe/bounswe2022group2/issues/358)|
+| 17 | Mobile Signup screen tests | Bahrican Yeşil | 25.10.2022@ [23:59] |[#359](https://github.com/bounswe/bounswe2022group2/issues/359)|
 | 18 | Mobile - Login screen design and functionality (without back connection) | Onur Kömürcü | 24.10.2022@ [23:59] |Link will be given|
 | 19 | Mobile Login screen tests | Onur Kömürcü | 25.10.2022@ [23:59] |Link will be given|
 | 20 | Mobile - Forgot Password screen design and functionality (without back connection) | Ezgi Aysel Batı | 24.10.2022@ [23:59] |Link will be given|
@@ -137,9 +137,9 @@ Develop page design + network connection + test
 | 29 | Web Forgot Password screen tests | Gökay Yıldız | 25.10.2022@ [23:59] |Link will be given|
 | 30 | Web - Verify Email screen design and functionality (without back connection) | Enes Sürmeli | 24.10.2022@ [23:59] |Link will be given|
 | 31 | Web Verify Email screen tests | Enes Sürmeli | 25.10.2022@ [23:59] |Link will be given|
-| 32 | Implement the navigation manager | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
-| 33 | Implement the language and theme provider and multi-theme support base setup | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
-| 34 | Implement the main function, base mvvm setup, helper extensions and the first app widget | Bahrican Yeşil | 22.10.2022@ [23:59] |Link will be given|
+| 32 | Implement the navigation manager | Bahrican Yeşil | 22.10.2022@ [23:59] |[#356](https://github.com/bounswe/bounswe2022group2/issues/356)|
+| 33 | Implement the language and theme provider and multi-theme support base setup | Bahrican Yeşil | 22.10.2022@ [23:59] |[#357](https://github.com/bounswe/bounswe2022group2/issues/357)|
+| 34 | Implement the main function, base mvvm setup, helper extensions and the first app widget | Bahrican Yeşil | 22.10.2022@ [23:59] |[#350](https://github.com/bounswe/bounswe2022group2/issues/350)|
 | 35 | Document the meeting notes - Week 3 | Bahrican Yeşil | 20.10.2022@ [23:59] |[#348](https://github.com/bounswe/bounswe2022group2/issues/348)|
 
 The mobile team has organized a separate meeting on 17.10.2022 and dicussed the development process of mobile side, took some decisions. You can read the meeting notes of this mobile team meeting [here](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-1-for-451-(17.10.2022)).
