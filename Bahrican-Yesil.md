@@ -95,6 +95,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Implementation of MVVM setup, extensions and the initial app widget|2h 10m|Mobile Setup|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/350)|
 |Implementation of the navigation manager|1h 30m|Mobile Setup|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/356)|
 |Base setup for Multi-Language and Multi-theme supports|2h 15m|Mobile Setup|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/357)|
+|Implementation of the sign up screen and all sub-components|5 hours|Sign Up|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/358)|
 
 </details>
 
