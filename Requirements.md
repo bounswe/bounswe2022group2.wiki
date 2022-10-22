@@ -94,8 +94,8 @@
 * 1.1.2.5. Users shall be able to change their avatars.
 * 1.1.2.6. Users shall have a bio in their profile pages.
 * 1.1.2.7. Users shall have a "My Events" section on their profile pages.
-* 1.1.2.8. Users who are qualified as "Lecturer" will see the events they have organized on their "My Events" section with the headline: "You are the organizer!".
-* 1.1.2.9. Users who are qualified as "Learners" will see the events they are participating in on their "My Events" section with the headline: "You are participating!".
+* 1.1.2.8. Users shall be able to determine their profile page visibility as public or private.
+* 1.1.2.9. Followers, Follows, My Events, Interest Areas, Achievements, Progress, Notes, and Annotations sections have to be hidden on private profiles.
 
 <details><summary>1.1.2.10. Interests and Knowledge</summary>
 
@@ -112,48 +112,35 @@
 
 </details>
 
-<details><summary>1.1.2.12. Learner Profile</summary><blockquote>
 
-<details><summary>1.1.2.12.1. Progress Tracking</summary>
+<details><summary>1.1.2.12. Progress Tracking</summary>
 
-* 1.1.2.12.1.1. Users shall keep track of their progress in each course from their profile page.
-* 1.1.2.12.1.2. Users shall view both the completed and incomplete courses with their completeness status in the progress tracking section.
+* 1.1.2.12.1. Users shall be able to track their progress.
 
 </details>
 
-<details><summary>1.1.2.12.2. Lecture Notes</summary>
+<details><summary>1.1.2.13. Lecture Notes</summary>
 
-* 1.1.2.12.2.1. Users shall view their notes taken from the courses in the lecture notes section of their profile pages.
-* 1.1.2.12.2.2. Users shall view the most recent time of edit for each lecture note.
-
-</details>
-
-<details><summary>1.1.2.12.3. Annotations</summary>
-
-* 1.1.2.12.3.1. Users shall access the annotations they have added for course material from the annotations section of their profile pages.
-* 1.1.2.12.3.2. Users shall be able to browse their annotations by category, by course, by history, and by upvotes they have received.
-* 1.1.2.12.3.3. Users shall be able to see how many annotations they have and from how many categories, from how many courses and the total number of upvotes they have received.
+* 1.1.2.13.1. Users shall view their notes taken from the courses in the lecture notes section of their profile pages.
 
 </details>
 
-</blockquote></details>
+<details><summary>1.1.2.14. Annotations</summary>
 
-<details><summary>1.1.2.13. Lecturer Profile</summary><blockquote>
+* 1.1.2.14.1. Users shall access the annotations they have added for course material from the annotations section of their profile pages.
+* 1.1.2.14.2. Users shall be able to browse their annotations by category, by course, by history, and by upvotes they have received.
+</details>
 
-<details><summary>1.1.2.13.1. Courses and Reputation</summary>
 
-* 1.1.2.13.1.1. Users shall be able to see the courses they have provided teaching material as a lecturer and their reputation in their profile pages.
-* 1.1.2.13.1.2. Users shall view the cover photo, a basic bar chart that shows the rate of stars and the average rating they have received for each course in the lecturer profile section.
-* 1.1.2.13.1.3. Users should be able to enroll a course, which is provided by the owner of the profile page from the lecturer profile section.
+<details><summary>1.1.2.15. Courses and Reputation</summary>
+
+* 1.1.2.15.1. Users shall be able to see the all courses they took and gave.
 
 </details>
 
-<details><summary>1.1.2.13.2. Recommendation</summary>
+<details><summary>1.1.2.16. Recommendation</summary>
 
-* 1.1.2.13.2.1. Users shall be able to see the feedback they have received for the courses they provide teaching material in the recommendations section.
-* 1.1.2.13.2.2. Users shall be able to view comment and star rating for each feedback, alongside the commentator’s name and first letter of their surname, a basic profile picture with their initials, and the name of the course.
-
-</details>
+* 1.1.2.16.1. Users shall be able to see the feedback they have received for the courses they provide teaching material in the recommendations section.
 
 </details>
 
@@ -172,6 +159,7 @@
 
 
 </details>
+
 
 <details><summary>1.1.3.2. User-Lecture Interaction</summary>
 
