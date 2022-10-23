@@ -63,6 +63,19 @@ Feel free to contact me for any help you need or even just to chat!
 
 </details>
 
+<details><summary>Week 3 (18.10- 24.10)</summary>
+
+|Task|Duration|Type|
+|-----|:--------:|:------:|
+|Attended weekly meeting |2  hr | Communication |
+|Attended mobile meeting |1  hr | Communication |
+|Attended lecture & lab |2 hours | Learning |
+|Set up mobile development environment| 45 min| Preparation |
+|Watched flutter tutorials & read documentation | 2 hours | learning |
+|Review pull requests | 40 minutes | code review |
+|research annotation development | 1 hr | Research | 
+
+</details>
 </details>
 
 <details><summary>CMPE 352 </summary>
