@@ -41,6 +41,8 @@ Hi there! We are junior software developers and computer engineering students at
 
 ## 🌐 Front-End Team Meeting Notes
 
+* [Meeting #1 of the Front-End Team (19.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Front-end-Team-Meeting-1-for-451-(19.10.2022))
+
 
 ## ✍️ Meeting Notes of 352
 
