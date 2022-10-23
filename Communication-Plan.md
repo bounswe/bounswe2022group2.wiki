@@ -1,8 +1,11 @@
 | Platform | Purpose(s) | Time | Participants |
 |:--------:|:-----------:|:---:|:---:| 
-| Discord | Discussing new tasks, sharing tasks between group members, taking notes during meeting | Every Wednesday between 19.00 - 21.00 | All group members
+| Face to face | Discussing new tasks, sharing tasks, taking notes during meeting | Every Tuesday <br>between 15.00 - 17.00 <br>(Lab hours)| All group members
+| Face to face | Discussing tasks that are related mobile, sharing tasks, taking notes during meeting | Every Monday <br>between 15.00 - 16.00 |Mobile team <br>(Bahrican, Ezgi, Egemen, Onur)
+| Discord | Discussing tasks that are related backend, sharing tasks, taking notes during meeting | Every Wednesday <br>between 17.30 - 18.30|Backend team <br>(Batuhan, Ecenur, Hasan)
+| Discord | Discussing tasks that are related frontend, sharing tasks, taking notes during meeting| Every Wednesday <br>between 19.00 - 20.00 |Frontend team <br>(Altay, Enes, Gökay, Koray) 
 | Discord | Discussing about researches | Anytime | All group members
-| Slack | Communicating with instructor/TA's, informing about announcements | Anytime | All group members, instructor, TA's
+| Discord | Communicating with instructor/TA's, informing about announcements | Anytime | All group members, instructor, TA's
 | GitHub | Updating progress, checking others progress for linked tasks | Anytime | All group members, instructor, TA's
 
 
