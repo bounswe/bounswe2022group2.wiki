@@ -46,7 +46,9 @@
 
 </details>
 
-<details><summary>Front-End Team Meeting Notes</summary>
+<details open><summary>Front-End Team Meeting Notes</summary>
+
+* [Meeting #1 of the Front-end Team](https://github.com/bounswe/bounswe2022group2/wiki/Front-end-Team-Meeting-1-for-451-(19.10.2022))
 
 </details>
 
