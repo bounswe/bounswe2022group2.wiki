@@ -135,7 +135,7 @@ Develop page design + network connection + test
 | 27 | Web Login screen tests | Koray Tekin | 25.10.2022@ [23:59] |Link will be given|
 | 28 | Web - Forgot Password screen design and functionality (without back connection) | Gökay Yıldız | 24.10.2022@ [23:59] |Link will be given|
 | 29 | Web Forgot Password screen tests | Gökay Yıldız | 25.10.2022@ [23:59] |Link will be given|
-| 30 | Web - Verify Email screen design and functionality (without back connection) | Enes Sürmeli | 24.10.2022@ [23:59] |Link will be given|
+| 30 | Web - Verify Email screen design and functionality (without back connection) | Enes Sürmeli | 24.10.2022@ [23:59] |[#385](https://github.com/bounswe/bounswe2022group2/issues/385)|
 | 31 | Web Verify Email screen tests | Enes Sürmeli | 25.10.2022@ [23:59] |Link will be given|
 | 32 | Implement the navigation manager | Bahrican Yeşil | 22.10.2022@ [23:59] |[#356](https://github.com/bounswe/bounswe2022group2/issues/356)|
 | 33 | Implement the language and theme provider and multi-theme support base setup | Bahrican Yeşil | 22.10.2022@ [23:59] |[#357](https://github.com/bounswe/bounswe2022group2/issues/357)|
