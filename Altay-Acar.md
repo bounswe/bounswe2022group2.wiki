@@ -81,6 +81,8 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |:-----:|:--------:|:------:|:--------:|
 |Attended general weekly meeting #3|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-3-for-451-(18.10.2022))|
 |Attended frontend team meeting #1|2h|Meeting|Meeting Notes will be provided|
+|Designed the logo of the application and provided typeface options|2h|Design|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/353)|
+|Implemented sign up page|6h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/376)|
 </details>
 
 </details>
