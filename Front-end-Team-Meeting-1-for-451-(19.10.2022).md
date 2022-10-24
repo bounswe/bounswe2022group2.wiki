@@ -31,7 +31,7 @@
 |:-:|:--------|:-----------:|:---:|-- |
 | 1 | Implement the login screen | Koray Tekin | Date will be given |Link will be given|
 | 2 | Implement the forgot password screen | Mehmet Gökay Yıldız | Date will be given|Link will be given|
-| 3 | Document the mobile team meeting notes - Week 1 | Koray Tekin | Date will be given |Link will be given|
+| 3 | Document the Front-End team meeting notes - Week 1 | Koray Tekin | Date will be given |Link will be given|
 | 4 | Implement the verify email screen | Muhammed Enes Sürmeli | Date will be given|[#385](https://github.com/bounswe/bounswe2022group2/issues/385)|
 | 5 | Implement the signup screen | Altay Acar | Date will be given|Link will be given|
 | 6 | Project initialization | Mehmet Gökay Yıldız | Date will be given|Link will be given|
