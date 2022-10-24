@@ -47,9 +47,6 @@ Feel free to contact me for any help you need or even just to chat!
 |Update README| 20 min| Documentation | 
 |Edited personal wiki page | 10 min | Documentation |   
 |Revise Requirements and 352 work | 1 hr | Revision| 
-|Code review with mobile team| 1 hr 30 min | Code Review |
-|Bug fixing with mobile team| 40 min | Bug fixing |
-|Implement Forget Password Mobile screen | 5 hr | Coding |   
 
 </details>
 
@@ -58,6 +55,7 @@ Feel free to contact me for any help you need or even just to chat!
 |Task|Duration|Type|
 |-----|:--------:|:------:|
 |Attended weekly meeting |2  hr 15 min | Communication |
+|Attended mobile meeting |1  hr | Communication |
 |Attended lecture & lab |3 hours | Learning |
 |Revise User-Lecture interaction requirements| 2 hr| Documentation |
 |Edited personal wiki page | 10 min | Documentation |  
@@ -71,12 +69,15 @@ Feel free to contact me for any help you need or even just to chat!
 |Task|Duration|Type|
 |-----|:--------:|:------:|
 |Attended weekly meeting |2  hr | Communication |
-|Attended mobile meeting |1  hr | Communication |
 |Attended lecture & lab |2 hours | Learning |
 |Set up mobile development environment| 45 min| Preparation |
 |Watched flutter tutorials & read documentation | 2 hours | learning |
 |Review pull requests | 40 minutes | code review |
 |research annotation development | 1 hr | Research | 
+|Code review with mobile team| 1 hr 30 min | Code Review |
+|Bug fixing with mobile team| 40 min | Bug fixing |
+|Implement Forget Password Mobile screen | 5 hr | Coding |   
+
 
 </details>
 </details>
