@@ -47,6 +47,9 @@ Feel free to contact me for any help you need or even just to chat!
 |Update README| 20 min| Documentation | 
 |Edited personal wiki page | 10 min | Documentation |   
 |Revise Requirements and 352 work | 1 hr | Revision| 
+|Code review with mobile team| 1 hr 30 min | Code Review |
+|Bug fixing with mobile team| 40 min | Bug fixing |
+|Implement Forget Password Mobile screen | 5 hr | Coding |   
 
 </details>
 
