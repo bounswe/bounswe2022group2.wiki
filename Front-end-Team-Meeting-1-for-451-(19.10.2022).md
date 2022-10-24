@@ -35,5 +35,5 @@
 | 4 | Implement the verify email screen | Muhammed Enes Sürmeli | Date will be given|[#385](https://github.com/bounswe/bounswe2022group2/issues/385)|
 | 5 | Implement the signup screen | Altay Acar | Date will be given|Link will be given|
 | 6 | Project initialization | Mehmet Gökay Yıldız | Date will be given|Link will be given|
-| 7 | React router research | Muhammed Enes Sürmeli | Date will be given|Link will be given|
+| 7 | React router research | Muhammed Enes Sürmeli | Date will be given|[#386](https://github.com/bounswe/bounswe2022group2/issues/386)|
 | 8 | Fill App.css with color palette of the project| Altay Acar | Date will be given|Link will be given|
