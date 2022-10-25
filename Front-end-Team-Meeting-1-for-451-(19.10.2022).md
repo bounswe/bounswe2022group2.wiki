@@ -29,7 +29,7 @@
 
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
-| 1 | Implement the login screen | Koray Tekin | Date will be given |Link will be given|
+| 1 | Implement the login screen | Koray Tekin | Date will be given |[#390](https://github.com/bounswe/bounswe2022group2/issues/390)|
 | 2 | Implement the forgot password screen | Mehmet Gökay Yıldız | Date will be given|Link will be given|
 | 3 | Document the Front-End team meeting notes - Week 1 | Koray Tekin | Date will be given |Link will be given|
 | 4 | Implement the verify email screen | Muhammed Enes Sürmeli | Date will be given|[#385](https://github.com/bounswe/bounswe2022group2/issues/385)|
