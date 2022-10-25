@@ -110,7 +110,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Researched on mocking network requests with Dio on Flutter|1h 50m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
 |Writing tests for network requests in the sign-up screen by mocking the API requests|1h 45m|Mobile: Sign Up Tests|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
 |Implementation of the bottom navigation and app bar widgets and integration with our app screens|3h 25m|Mobile: Bottom-App Bars|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/393)|
-
+|Reviewed the forget password screen PR from Ezgi|40m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/382)|
 </details>
 
 
