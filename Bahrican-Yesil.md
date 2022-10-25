@@ -95,8 +95,22 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Implementation of MVVM setup, extensions and the initial app widget|2h 10m|Mobile Setup|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/350)|
 |Implementation of the navigation manager|1h 30m|Mobile Setup|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/356)|
 |Base setup for Multi-Language and Multi-theme supports|2h 15m|Mobile Setup|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/357)|
-|Implementation of the sign up screen and all sub-components|6 hours 30m|Sign Up|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/358)|
-|Research on testing with Flutter and implementation of the tests of the sign up screen|4 hours 30m|Sign Up|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/359)|
+|Implementation of the sign up screen and all sub-components|6 hours 30m|Mobile: Sign Up|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/358)|
+|Research on testing with Flutter and implementation of the tests of the sign up screen|4 hours 30m|Mobile: Sign Up|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/359)|
+</details>
+
+<details open><summary>Week 4</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the fourth meeting with the team|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-4-for-451-(25.10.2022))|
+|Attended the class and lab|1h 30m|Lecture & Lab||
+|Attended the second meeting with the "mobile" team|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-2-for-451-(25.10.2022))|
+|Created network manager and implemented the back-end connection of the sign-up screen|4h 30m|Mobile: Sign Up|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
+|Researched on mocking network requests with Dio on Flutter|1h 50m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
+|Writing tests for network requests in the sign-up screen by mocking the API requests|1h 45m|Mobile: Sign Up Tests|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
+|Implementation of the bottom navigation and app bar widgets and integration with our app screens|3h 25m|Mobile: Bottom-App Bars|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/393)|
+
 </details>
 
 
