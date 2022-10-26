@@ -7,6 +7,11 @@ Hi there! We are junior software developers and computer engineering students at
 <img src="https://user-images.githubusercontent.com/64018144/194706872-8b4e83cc-503b-4165-a7be-003430276dc9.jpg" width="80%">
 </p>
 
+## 🌐 About Our Project
+Our project Learnify is an online learning platform, where learning is achieved through collaboration. Every user can contribute with their knowledge to our platform's learning space by providing any material, comment, notes, or even annotations on the existing learning material.
+
+![logo-orange](https://user-images.githubusercontent.com/68481602/198124375-260ed87f-31f4-403a-9f56-c801510a01e0.png)
+
 ## [📭 Communication Plan](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
 ## [:bookmark_tabs: Project Plan](https://github.com/bounswe/bounswe2022group2/wiki/Project-Plan)
 
