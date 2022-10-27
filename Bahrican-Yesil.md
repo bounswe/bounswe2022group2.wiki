@@ -116,6 +116,8 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Implemented a static profile screen with various components (like graphs, image pickers, and so on)|3h 15m|Mobile: Profile Screen|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/397)|
 |Wrote the tests of the profile screen, researched and implemented descendant finder in tests|2h 30m|Mobile: Profile Tests|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/403)|
 |Implement, integrate and test the app icon by generating it with our logo|30m|Mobile: App Icon|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/401)|
+|Linked deliverable documents, created an issue, and opened a pull request|1h 10m|Milestone 1 - Deliverables|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/410)|
+|Filled individual contributions report for milestone 1|50m|Milestone 1 - Deliverables|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/410)|
 
 </details>
 
