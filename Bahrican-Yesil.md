@@ -106,11 +106,17 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Attended the fourth meeting with the team|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-4-for-451-(25.10.2022))|
 |Attended the class and lab|1h 30m|Lecture & Lab||
 |Attended the second meeting with the "mobile" team|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-2-for-451-(25.10.2022))|
-|Created network manager and implemented the back-end connection of the sign-up screen|4h 30m|Mobile: Sign Up|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
+|Created network manager to use across the app|2h 50m|Mobile: Network Manager|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
+|Implemented the back-end connection of the sign-up screen|1h 15m|Mobile: Sign Up|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
 |Researched on mocking network requests with Dio on Flutter|1h 50m|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
-|Writing tests for network requests in the sign-up screen by mocking the API requests|1h 45m|Mobile: Sign Up Tests|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
-|Implementation of the bottom navigation and app bar widgets and integration with our app screens|3h 25m|Mobile: Bottom-App Bars|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/393)|
-|Reviewed the forget password screen PR from Ezgi|40m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/382)|
+|Writing tests for network requests in the sign-up screen by mocking the API requests|1h 45m|Mobile: Sign-Up Tests|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/369)|
+|Implementation of the bottom navigation and app bar widgets and integration with our app screens|2h 45m|Mobile: Bottom-App Bars|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/393)|
+|Reviewed the forget password screen PR from Ezgi|50m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/382)|
+|Reviewed the login screen PR from Onur|30m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/398)|
+|Implemented a static profile screen with various components (like graphs, image pickers, and so on)|3h 15m|Mobile: Profile Screen|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/397)|
+|Wrote the tests of the profile screen, researched and implemented descendant finder in tests|2h 30m|Mobile: Profile Tests|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/403)|
+|Implement, integrate and test the app icon by generating it with our logo|30m|Mobile: App Icon|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/401)|
+
 </details>
 
 
