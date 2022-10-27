@@ -83,7 +83,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Reviewed the revision of profile page requirements|45m|Requirements|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/345)|
 </details>
 
-<details open><summary>Week 3</summary>
+<details><summary>Week 3</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
