@@ -69,6 +69,20 @@ Github Username: Koraytkn
 
 </details>
 
+<details><summary>Week 3</summary>
+
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the third meeting with the team(General Team meeting)|2h 15m|Meeting||
+|Attended to the first in group meeting with the Front-end Team|2h|Meeting||
+|Attended to the second in group meeting with the Front-end Team(Discovered the features of React together)|2h|Meeting||
+|Created the corresponding wiki page for Front-end teams meeting notes and added to general wiki page|2h|Documentation|[Page](https://github.com/bounswe/bounswe2022group2/wiki/Front-end-Team-Meeting-1-for-451-(19.10.2022)), [Corresponding issue](https://github.com/bounswe/bounswe2022group2/issues/388)|
+
+
+
+</details>
+
 
 
 
