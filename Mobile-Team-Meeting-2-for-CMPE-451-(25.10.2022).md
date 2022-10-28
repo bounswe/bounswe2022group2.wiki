@@ -38,8 +38,8 @@
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
 | 1 | Implement the app bar | Bahrican Yeşil | 28.10.2022@ [23:59] ||
-| 2 | Implement the bottom navigation bar | Bahrican Yeşil | 30.10.2022@ [23:59] ||
-| 3 | Implement single course widget to display in the list for the home screen | Ezgi Aysel Batı | 21.10.2022@ [23:59] ||
+| 2 | Implement the bottom navigation bar | Bahrican Yeşil | 28.10.2022@ [23:59] ||
+| 3 | Implement single course widget to display in the list for the home screen | Ezgi Aysel Batı | 30.10.2022@ [23:59] ||
 | 4 | Implement the horizontal scrollable list of courses in the home screen | Egemen Atik | 31.10.2022@ [23:59] ||
 | 5 | Implement the view all courses screen | Onur Kömürcü | 31.10.2022@ [23:59] ||
 | 6 | Implement the static profile page | Bahrican Yeşil | 28.10.2022@ [23:59] ||
