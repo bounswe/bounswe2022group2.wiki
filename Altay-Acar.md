@@ -89,9 +89,11 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
-|Attended general weekly meeting #4|2h|Meeting|Meeting Notes will be provided|
+|Attended general weekly meeting #4|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-for-CMPE-451-(25.10.2022))|
 |Implemented the dockerization of the frontend of the application|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/412)|
 |Reviewed the Log In page implementetation|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/399)|
+|Researched on possible validation methods for the sign up form and came up with the most optimal one|1h|Research|None|
+|Implemented validation feature for the sign up form|5h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/424) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/426)|
 </details>
 
 </details>
