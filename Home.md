@@ -40,7 +40,7 @@ Our project Learnify is an online learning platform, where learning is achieved 
 ## 📱 Mobile Team Meeting Notes
 
 * [Meeting #1 of the Mobile Team (17.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-1-for-451-(17.10.2022))
-
+* [Meeting #2 of the Mobile Team (25.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-2-for-CMPE-451-(25.10.2022))
 
 ## 🤖 Back-End Team Meeting Notes
 
