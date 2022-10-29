@@ -95,6 +95,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Researched on possible validation methods for the sign up form and came up with the most optimal one|1h|Research|None|
 |Implemented validation feature for the sign up form|5h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/424) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/426)|
 |Reviewed the Forgot Password page implementation|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/419#pullrequestreview-1160702483)|
+|Reviewed the validation feature for verification code page|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/431)|
 </details>
 
 </details>
