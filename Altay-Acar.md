@@ -97,6 +97,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Reviewed the Forgot Password page implementation|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/419#pullrequestreview-1160702483)|
 |Reviewed the validation feature for verification code page|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/431)|
 |Reviewed the AWS deployment of backend|1h|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/423)|
+|Implemented the backend connection for sign up page|3h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/405) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/438)|
 </details>
 
 </details>
