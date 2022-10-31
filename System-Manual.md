@@ -1,12 +1,20 @@
 # Mobile
 
-## Requirements
+
+## Installing with a Pre-made APK
+1. Click the shared APK link on the device of your choice.
+2. Download the file to your device.
+3. Once the download is complete, click open file. The device will navigate you to installation.
+4. If you get a "potentially harmful" warning, kindly ignore. We promise we are not hackers :)
+5. Complete installation and the app will be installed just like all other apps.
+
+## Requirements for Creating APK
 
 - Latest Stable version of Flutter
 - Android Studio
 - Android Device OR Android Emulator
 
-## Installing with an APK
+## Creating APK
 ### 0. Check Requirements
 Run 
 ```    flutter doctor ``` to ensure requirements are installed without a problem.
