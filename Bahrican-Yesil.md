@@ -113,6 +113,10 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Implementation of the bottom navigation and app bar widgets and integration with our app screens|2h 45m|Mobile: Bottom-App Bars|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/393)|
 |Reviewed the forget password screen PR from Ezgi|50m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/382)|
 |Reviewed the login screen PR from Onur|30m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/398)|
+|Reviewed the verification screen PR from Egemen|30m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/416)|
+|Reviewed the course preview widget PR from Ezgi|15m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/430)|
+|Reviewed and contributed to the verification screen back-end connection PR from Egemen|1h 30m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/435)|
+|Reviewed verification screen test PR from Egemen|10m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/432)|
 |Implemented a static profile screen with various components (like graphs, image pickers, and so on)|3h 15m|Mobile: Profile Screen|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/397)|
 |Wrote the tests of the profile screen, researched and implemented descendant finder in tests|2h 30m|Mobile: Profile Tests|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/403)|
 |Implement, integrate and test the app icon by generating it with our logo|30m|Mobile: App Icon|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/401)|
