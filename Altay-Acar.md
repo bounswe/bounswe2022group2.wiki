@@ -100,6 +100,8 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Implemented the backend connection for sign up page|3h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/405) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/438)|
 |Reviewed the backend connection of email verification screen|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/450)|
 |Documented my individual contribution report for the Milestone 1|40m|Milestone|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/409)|
+|Researched on possible unit testing methods for React|2h|Research|None|
+|Implemented unit tests for the sign up page|4h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/451) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/456)|
 </details>
 
 </details>
