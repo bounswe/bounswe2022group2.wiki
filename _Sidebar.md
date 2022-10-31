@@ -74,6 +74,8 @@
 
 ## [📅  Project Plan](https://github.com/bounswe/bounswe2022group2/wiki/Project-Plan)
 
+## 📚 Learnify
+* [System Manual](https://github.com/bounswe/bounswe2022group2/wiki/System-Manual)  
 
 ## 📱 Practice App
 * [Practice App Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-Requirements)
