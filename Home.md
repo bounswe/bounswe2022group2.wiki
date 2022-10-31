@@ -10,6 +10,8 @@ Hi there! We are junior software developers and computer engineering students at
 ## 🌐 About Our Project
 Our project Learnify is an online learning platform, where learning is achieved through collaboration. Every user can contribute with their knowledge to our platform's learning space by providing any material, comment, notes, or even annotations on the existing learning material.
 
+[Click me to access the website!](http://3.75.151.200)
+
 ![logo-orange](https://user-images.githubusercontent.com/68481602/198124375-260ed87f-31f4-403a-9f56-c801510a01e0.png)
 
 ## [📭 Communication Plan](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
