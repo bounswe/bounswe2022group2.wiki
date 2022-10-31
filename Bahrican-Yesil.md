@@ -122,6 +122,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Implement, integrate and test the app icon by generating it with our logo|30m|Mobile: App Icon|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/401)|
 |Linked deliverable documents, created an issue, and opened a pull request|1h 10m|Milestone 1 - Deliverables|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/410)|
 |Filled individual contributions report for milestone 1|50m|Milestone 1 - Deliverables|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/410)|
+|Fixed profile info update bug|1h 40m|Mobile: Profile Screen|[Commit Link](https://github.com/bounswe/bounswe2022group2/commit/cc1383b410f0b2f810e78feecb8c48c8fca3567e)|
 
 </details>
 
