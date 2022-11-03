@@ -55,7 +55,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
-|Attended the first meeting with the team|1h 30m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))|
+|Attended the first meeting with the team|1h 30m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%231-of-451-(08.10.2022))|
 |Attended the class and lab|3 hours|Lecture & Lab||
 |Take role on deciding project plan|2 hour|Project Plan|[Wiki page](https://github.com/bounswe/bounswe2022group2/wiki/Project-Plan)|
 |Reviewed requirements|1 hour|Requirements|[Issue #323](https://github.com/bounswe/bounswe2022group2/issues/323)|
@@ -65,11 +65,11 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Reviewed updated sidebar|15 minutes|Review|[Issue #313](https://github.com/bounswe/bounswe2022group2/issues/313)|
 </details>
 
-<details open><summary>Week 2</summary>
+<details><summary>Week 2</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
-|Attended the second meeting with the team|2h 15m|Meeting|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))|
+|Attended the second meeting with the team|2h 15m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))|
 |Attended the class and lab|3 hours|Lecture & Lab||
 |Revised the achievements and badges requirements|2 hours|Requirements|[Issue #333](https://github.com/bounswe/bounswe2022group2/issues/333)|
 |Revised the all diagrams according to the revision of <br /> achievements and badges requirements|1h 45m|Diagrams|[Issue #346](https://github.com/bounswe/bounswe2022group2/issues/346)|
@@ -82,7 +82,38 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
-|||||
+|Attended the third meeting with the team|2 hours|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-3-for-451-(18.10.2022))|
+|Attended the class and lab|3 hours|Lecture & Lab||
+|Attended the first meeting with the "mobile" team|1 hour|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-1-for-451-(17.10.2022))|
+|Reviewed the whole code to start coding login page|2 hours|Review||
+|Implemented login page including backend connection|5h 30m|Mobile:Login|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/pull/398)|
+
+</details>
+
+</details>
+
+<details><summary>Week 4</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the fourth meeting with the team|2 hours|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-for-CMPE-451-(25.10.2022))
+|Attended the class and lab|3 hours|Lecture & Lab||
+|Attended the second meeting with the "mobile" team|1 hour|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-2-for-451-(25.10.2022))|
+|Implemented test for login page|1h 30m|Mobile:Login|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/447)
+|Updated project plan and transferred to the ProjectLibre app|3 hours|Project Plan|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/448)
+
+</details>
+
+<details open><summary>Week 5</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the class and lab|3 hours|Lecture & Lab||
+|Attended the third meeting with the "mobile" team|2h 30m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-3-for-CMPE-451-(31.10.2022))
+|Documented my individual contribution report for the Milestone 1|45 minutes|Milestone 1|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/494)
+|Documented the four parts of the evaluation of the status of deliverables|2 hours|Milestone 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/491)|
+<!-- |Implemented view all screen|6 hours|Mobile: View All|[Corresponding PR]() -->
+<!-- |Implemented test for view all screen|2 hours|Mobile: View All|[Corresponding PR]() -->
 
 </details>
 
