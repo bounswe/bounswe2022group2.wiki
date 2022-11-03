@@ -111,7 +111,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 |Attended the class and lab|3 hours|Lecture & Lab||
 |Attended the third meeting with the "mobile" team|2h 30m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-3-for-CMPE-451-(31.10.2022))
 |Documented my individual contribution report for the Milestone 1|45 minutes|Milestone 1|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/494)
-|Documented the four parts of the evaluation of the status of deliverables|2 hours|Milestone 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/491)|
+|Documented the four parts of the evaluation of the status of deliverables|4 hours|Milestone 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/491)|
 <!-- |Implemented view all screen|6 hours|Mobile: View All|[Corresponding PR]() -->
 <!-- |Implemented test for view all screen|2 hours|Mobile: View All|[Corresponding PR]() -->
 
