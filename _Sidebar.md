@@ -42,7 +42,8 @@
 
 * [Meeting #1 of the Mobile Team](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-1-for-451-(17.10.2022))
 * [Meeting #2 of the Mobile Team](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-2-for-CMPE-451-(25.10.2022))
-* [Meeting #3 of the Mobile Team](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-3-for-CMPE-451-(31.10.2022))
+* [Meeting #3 of the Mobile Team](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-3-for-CMPE-451-(31.10.2022)) 
+* [Meeting #4 of the Mobile Team](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-4-for-CMPE-451-(02.11.2022))
 
 </details>
 
