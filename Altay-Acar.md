@@ -85,7 +85,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Implemented sign up page|6h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/376)|
 </details>
 
-<details open><summary>Week 4</summary>
+<details><summary>Week 4</summary>
 
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
@@ -103,6 +103,16 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Researched on possible unit testing methods for React|2h|Research|None|
 |Implemented unit tests for the sign up page|4h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/451) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/456)|
 |Reviewed the implementation of unit tests of email verification page|20m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/pull/458)|
+</details>
+
+<details open><summary>Week 5</summary>
+
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Attended general weekly meeting #5|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-of-451-(2.11.2022))|
+|Documented the progress review of the milestone report 1|1h|Milestone|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/489)|
+|Reviewed the evaluation of status of variables part of the milestone report 1|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/489)|
+
 </details>
 
 </details>
