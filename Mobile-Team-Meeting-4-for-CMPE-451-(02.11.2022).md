@@ -68,9 +68,9 @@
 | # | Details | Assignee(s) | Due | Issue |
 |:-:|:--------|:-----------:|:---:|-- |
 | 1 | Documenting the meeting notes | Bahrican Yeşil | 03.11.2022@ [23:59] | [#479](https://github.com/bounswe/bounswe2022group2/issues/479)|
-| 2 | Milestone 1: Mobile - Evaluation of Tools and Processes | Bahrican Yeşil | 03.11.2022@ [23:59] | [#475](https://github.com/bounswe/bounswe2022group2/issues/479)|
-| 3 | Implementing learning space Detail Chapter Section | Bahrican Yeşil | 05.11.2022@ [23:59] | [#477](https://github.com/bounswe/bounswe2022group2/issues/479)|
-| 4 | Writing Tests of the learning space Detail Chapter Section | Bahrican Yeşil | 08.11.2022@ [23:59] | [#478](https://github.com/bounswe/bounswe2022group2/issues/479)|
+| 2 | Milestone 1: Mobile - Evaluation of Tools and Processes | Bahrican Yeşil | 03.11.2022@ [23:59] | [#475](https://github.com/bounswe/bounswe2022group2/issues/475)|
+| 3 | Implementing learning space Detail Chapter Section | Bahrican Yeşil | 05.11.2022@ [23:59] | [#477](https://github.com/bounswe/bounswe2022group2/issues/477)|
+| 4 | Writing Tests of the learning space Detail Chapter Section | Bahrican Yeşil | 08.11.2022@ [23:59] | [#478](https://github.com/bounswe/bounswe2022group2/issues/478)|
 | 5 | Enhancements on the learning space preview widget | Ezgi Aysel Batı | 07.11.2022@ [23:59] ||
 | 6 | Enhancements on the learning space lists in the home screen | Egemen Atik | 07.11.2022@ [23:59] ||
 | 7 | View all screen implementation | Onur Kömürcü | 07.11.2022@ [23:59] ||
