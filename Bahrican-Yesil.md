@@ -126,6 +126,21 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details>
 
+<details open><summary>Week 5</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the fifth meeting with the team|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-of-451-(2.11.2022))|
+|Attended the class and lab|1h 30m|Lecture & Lab||
+|Attended the third meeting with the "mobile" team|2h 30m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-3-for-CMPE-451-(31.10.2022))|
+|Attended the forth meeting with the "mobile" team|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-4-for-CMPE-451-(02.11.2022))|
+|Milestone 1: Mobile - Evaluation of Tools and Processes|1h 30m|Milestone 1|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/475)|
+|Creating a Pull Request Template|45m|Pull Request Template|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/476)|
+|Documenting Meeting notes for Mobile Meeting #4|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/issues/479)|
+|Mobile: Implementing Course Detail Chapter Section|5h 30m|Mobile: Chapters Section|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/477)|
+|Mobile: Writing Tests of the Course Detail Chapter Section|1h 15m|Mobile: Chapters Section|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/478)|
+
+</details>
 
 ***
 
