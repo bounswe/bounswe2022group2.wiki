@@ -52,7 +52,7 @@
 
 </details>
 
-<details open><summary>Week 2</summary>
+<details><summary>Week 2</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -65,6 +65,37 @@
 |Reviewed issue named Revising the Requirements: User-Lecture Interaction|30m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/330)|
 |Reviewed PR #342|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/342)|
 |Reviewed issue named Revising the Requirements : Glossary|15m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/335)|
+
+</details>
+
+<details><summary>Week 3</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the third team meeting|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-3-for-451-(18.10.2022))|
+|Attended lecture and lab hours|2h 30m|Lecture & Lab| |
+|Attended to first mobile team meeting|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-1-for-451-(17.10.2022))|
+|Set up mobile development environment|45m|Mobile|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/372)|
+|Watched Flutter learning tutorials & read official docs|3h|Research| |
+|Code review and bug fixing with mobile team|1h 30m|Review & Bug Fix| |
+|Reviewed a number of issues and pull requests|1h|Review| |
+
+</details>
+
+<details open><summary>Week 4</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended to the fourth team meeting|2h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-4-for-451-(25.10.2022))|
+|Attended lecture and lab hours|2h 30m|Lecture & Lab| |
+|Attended to second mobile team meeting|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-2-for-451-(25.10.2022))|
+|Documented notes of fourth general group meeting|1h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/425)|
+|Documented notes of second mobile team meeting|1h|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/427)|
+|Implemented verification screen for mobile application|5h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/395)<br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/416)|
+|Implemented widget tests for verification screen|1h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/417)<br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/432)|
+|Implemented network tests for verification screen|30m|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/454)<br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/455)|
+|Implemented back-end connection for verification screen|1h 30m|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/434)<br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/435)|
+|Implemented horizontal scrollable course preview list widget for home screen|1h 30m|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/457)<br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/462)|
 
 </details>
 
