@@ -15,7 +15,7 @@ Our project Learnify is an online learning platform, where learning is achieved 
 ![logo-orange](https://user-images.githubusercontent.com/68481602/198124375-260ed87f-31f4-403a-9f56-c801510a01e0.png)
 
 ## [📭 Communication Plan](https://github.com/bounswe/bounswe2022group2/wiki/Communication-Plan)
-## [Project Plan](https://github.com/bounswe/bounswe2022group2/wiki/Project-Plan)
+## [🗺 Project Plan](https://github.com/bounswe/bounswe2022group2/wiki/Project-Plan)
 
 ## 🎓 Group Members
 
