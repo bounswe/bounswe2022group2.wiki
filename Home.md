@@ -7,7 +7,7 @@ Hi there! We are junior software developers and computer engineering students at
 <img src="https://user-images.githubusercontent.com/64018144/194706872-8b4e83cc-503b-4165-a7be-003430276dc9.jpg" width="80%">
 </p>
 
-## 🌐 About Our Project
+## 🔭 About Our Project
 Our project Learnify is an online learning platform, where learning is achieved through collaboration. Every user can contribute with their knowledge to our platform's learning space by providing any material, comment, notes, or even annotations on the existing learning material.
 
 <a href="http://3.75.151.200" target="_blank">Click me to access the website!</a>
@@ -46,10 +46,10 @@ Our project Learnify is an online learning platform, where learning is achieved 
 * [Meeting #3 of the Mobile Team (31.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-3-for-CMPE-451-(31.10.2022))
 * [Meeting #4 of the Mobile Team (02.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-4-for-CMPE-451-(02.11.2022))
 
-## 🤖 Back-End Team Meeting Notes
+## 🤖 Backend Team Meeting Notes
 
 
-## 🌐 Front-End Team Meeting Notes
+## 🌐 Frontend Team Meeting Notes
 
 * [Meeting #1 of the Frontend Team (19.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Front-end-Team-Meeting-1-for-451-(19.10.2022))
 * [Meeting #2 of the Frontend Team (04.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-of-the-Frontend-Team)
