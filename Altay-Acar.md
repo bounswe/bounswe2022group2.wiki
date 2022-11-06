@@ -115,6 +115,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Documented my individual contribution report for the Milestone 1|40m|Milestone|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/495)|
 |Attended the frontend team meeting #2|1h|Meeting|[Meeting notes]([Home wiki page](https://github.com/bounswe/bounswe2022group2/wiki#-meeting-notes) and [Sidebar](https://github.com/bounswe/bounswe2022group2/wiki#-meeting-notes))|
 |Documented the meeting #2 of the frontend team|45m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/518)|
+|Reviewed the implementation of private routes|40m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/523)|
 
 </details>
 
