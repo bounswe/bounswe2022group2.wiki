@@ -66,6 +66,6 @@
 | 2 | Implement the change password page | Gökay Yıldız | 07.11.2022 - 23.59 |#link|
 | 3 | Implement the static navigation bar and the header | Koray Tekin | 07.11.2022 - 23.59 |#link|
 | 4 | Implement the home page | Altay Acar | 07.11.2022 - 23.59 |[#519](https://github.com/bounswe/bounswe2022group2/issues/519)|
-| 5 | Signed in user's data, session, and token related implementations | Muhammed Enes Sürmeli | 07.11.2022 - 23.59 |#link|
+| 5 | Signed in user's data, session, and token-related implementations | Muhammed Enes Sürmeli | 07.11.2022 - 23.59 |#link|
 | 6 | Implement the error page | Muhammed Enes Sürmeli | 07.11.2022 - 23.59 |[#520](https://github.com/bounswe/bounswe2022group2/issues/520)|
-| 7 | Research on annotation implementation issue | Koray Tekin | 07.11.2022 - 23.59 |#link|
+| 7 | Research on annotation implementation issue | Koray Tekin | 07.11.2022 - 23.59 |[#526](https://github.com/bounswe/bounswe2022group2/issues/526)|
