@@ -43,10 +43,11 @@ CMPE Lounge
 | # | Details | Assignee(s) | Due 
 |:-:|:--------|:-----------:|:---:|
 |1|Create and edit chapter screen (includes test and backend* connection)|Egemen Atik|14.11.2022
-|2|Annotatable text and highlighted(annotated) text (includes test and backend* connection)|Bahrican Yeşil|14.11.2022
-|3|Annotation screen (includes test and backend* connection)|Ezgi Aysel Batı|14.11.2022
-|4|View all for the home page (includes test)|Onur Kömürcü|10.11.2022
-|5|Search screen (includes test and backend* connection)|Onur Kömürcü|10.11.2022
-|6|User widget (includes test)|Onur Kömürcü|10.11.2022
+|2|Annotatable text|Bahrican Yeşil|14.11.2022
+|3|Highlighted(annotated) text|Bahrican Yeşil|14.11.2022
+|4|Annotation screen (includes test)|Ezgi Aysel Batı|14.11.2022
+|5|View all for the home page (includes test)|Onur Kömürcü|10.11.2022
+|6|Search screen (includes test and backend* connection)|Onur Kömürcü|10.11.2022
+|7|User widget (includes test)|Onur Kömürcü|10.11.2022
 
 *(if it is done by backend team)
