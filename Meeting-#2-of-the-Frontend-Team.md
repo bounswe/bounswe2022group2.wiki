@@ -64,7 +64,7 @@
 |:-:|:--------|:-----------:|:---:|-- |
 | 1 | Open an env file and keep our private variables in there and adjust our code accordingly | Gökay Yıldız | 07.11.2022 - 23.59 |#link|
 | 2 | Implement the change password page | Gökay Yıldız | 07.11.2022 - 23.59 |#link|
-| 3 | Implement the static navigation bar and the header | Koray Tekin | 07.11.2022 - 23.59 |#link|
+| 3 | Implement the static navigation bar and the header | Koray Tekin | 07.11.2022 - 23.59 |[#533](https://github.com/bounswe/bounswe2022group2/issues/533)|
 | 4 | Implement the home page | Altay Acar | 07.11.2022 - 23.59 |[#519](https://github.com/bounswe/bounswe2022group2/issues/519)|
 | 5 | Signed in user's data, session, and token-related implementations | Muhammed Enes Sürmeli | 07.11.2022 - 23.59 |[#521](https://github.com/bounswe/bounswe2022group2/issues/521)|
 | 6 | Implement the error page | Muhammed Enes Sürmeli | 07.11.2022 - 23.59 |[#520](https://github.com/bounswe/bounswe2022group2/issues/520)|
