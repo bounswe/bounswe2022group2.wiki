@@ -105,7 +105,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Reviewed the implementation of unit tests of email verification page|20m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/pull/458)|
 </details>
 
-<details open><summary>Week 5</summary>
+<details><summary>Week 5</summary>
 
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
@@ -117,7 +117,16 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Documented the meeting #2 of the frontend team|45m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/518)|
 |Reviewed the implementation of private routes|40m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/523)|
 |Reviewed the implementation of the NavBar|1h|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/534)|
+|Implemented the home page|8h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/519) [Corresponding PR]()|
+</details>
 
+<details open><summary>Week 6</summary>
+
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Attended general weekly meeting #6|Meeting|2h|Meeting Notes will be provided|
+|Reviewed the implementation of env files for frontend|Review|20m|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pulls)|
+|Attended the frontend team meeting #3|1h|Meeting|Meeting Notes will be provided|
 </details>
 
 </details>
