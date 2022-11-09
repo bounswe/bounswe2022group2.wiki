@@ -117,7 +117,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Documented the meeting #2 of the frontend team|45m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/518)|
 |Reviewed the implementation of private routes|40m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/523)|
 |Reviewed the implementation of the NavBar|1h|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/534)|
-|Implemented the home page|8h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/519) [Corresponding PR]()|
+|Implemented the home page|9h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/519) [Corresponding PR]()|
 </details>
 
 <details open><summary>Week 6</summary>
