@@ -99,7 +99,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Research on testing with Flutter and implementation of the tests of the sign up screen|4 hours 30m|Mobile: Sign Up|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/359)|
 </details>
 
-<details open><summary>Week 4</summary>
+<details><summary>Week 4</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -140,10 +140,21 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Mobile: Implementing Course Detail Chapter Section|5h 30m|Mobile: Chapters Section|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/477)|
 |Mobile: Writing Tests of the Course Detail Chapter Section|1h 15m|Mobile: Chapters Section|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/478)|
 
+</details> 
+
+<details open><summary>Week 6</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the sixth meeting with the team|2h|Meeting|[Meeting Notes Issue](https://github.com/bounswe/bounswe2022group2/issues/535)|
+|Attended the class and lab|1h 30m|Lecture & Lab||
+|Attended the fifth meeting with the "mobile" team|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-5-for-CMPE-451-(07.11.2022))|
+|Mobile: Implementing Annotatable Text Widget|5h 15m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/505)|
+|Mobile: Implementing Highlighted (Annotated) Text Widget|4h 15m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/517)|
+
 </details>
 
 ***
-
 
 
 <details><summary>Weekly Work/Contribution - CMPE 352</summary><blockquote>
