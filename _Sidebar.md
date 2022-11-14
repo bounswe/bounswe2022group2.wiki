@@ -56,6 +56,7 @@
 
 * [Meeting #1 of the Frontend Team](https://github.com/bounswe/bounswe2022group2/wiki/Front-end-Team-Meeting-1-for-451-(19.10.2022))
 * [Meeting #2 of the Frontend Team](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-of-the-Frontend-Team)
+* [Meeting #3 of the Frontend Team](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-of-the-Frontend-Team)
 
 </details>
 
