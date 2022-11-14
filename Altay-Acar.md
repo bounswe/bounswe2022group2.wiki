@@ -129,6 +129,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Attended the frontend team meeting #3|1h|Meeting|Meeting Notes will be provided|
 |Supported the implementation of the not found page|20m|Development: Frontend|-|
 |Updated home page implementation according the NavBar implementation|45m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/519) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/536)|
+|Reviewed the change password page implementation|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/537)|
 </details>
 
 </details>
