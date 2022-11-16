@@ -138,6 +138,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |:-----:|:--------:|:------:|:--------:|
 |Attended general weekly meeting #7|Meeting|2h|Meeting Notes will be provided|
 |Attended the frontend team meeting #4|1h|Meeting|Meeting Notes will be provided|
+|Researched on implementation techniques for annotation component|1h|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/526)|
 </details>
 
 </details>
