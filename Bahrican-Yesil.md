@@ -126,7 +126,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details>
 
-<details open><summary>Week 5</summary>
+<details><summary>Week 5</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -142,7 +142,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details> 
 
-<details open><summary>Week 6</summary>
+<details><summary>Week 6</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -151,6 +151,19 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Attended the fifth meeting with the "mobile" team|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-5-for-CMPE-451-(07.11.2022))|
 |Mobile: Implementing Annotatable Text Widget|5h 15m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/505)|
 |Mobile: Implementing Highlighted (Annotated) Text Widget|4h 15m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/517)|
+
+</details> 
+
+<details><summary>Week 7</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the seventh weekly meeting with the team|2h|Meeting|Meeting Notes will be provided|
+|Attended the class and lab|1h 30m|Lecture & Lab||
+|Mobile: Implementing Overlapped Annotation Support|4h 15m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/545)|
+|Mobile: Implementing Multiple Annotation Selection Dialog|3h 15m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/546)| 
+|Mobile: Native Splash Screen|30 mins|Mobile: Native Splash Screen|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/552)| 
+|Mobile: Research and Create GitHub Actions for Flutter|1h 15m|Mobile: GitHub Actions|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/554)|
 
 </details>
 
