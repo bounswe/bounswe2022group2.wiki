@@ -154,7 +154,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details> 
 
-<details><summary>Week 7</summary>
+<details open><summary>Week 7</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
