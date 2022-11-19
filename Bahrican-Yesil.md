@@ -164,7 +164,8 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Mobile: Implementing Multiple Annotation Selection Dialog|3h 15m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/546)| 
 |Mobile: Native Splash Screen|30 mins|Mobile: Native Splash Screen|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/552)| 
 |Mobile: Research and Create GitHub Actions for Flutter|1h 15m|Mobile: GitHub Actions|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/554)|
-|Mobile: Implementation and integration of the page transition animations into navigation manager|1h 15m|Mobile: Page-Transition Animation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/558)|
+|Mobile: Implementation and integration of the page transition animations into navigation manager|1h 15m|Mobile: Page-Transition Animation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/558)| 
+|Mobile: Fix of listener value in the selected categories in the Ezgi's branch and give info about view model logic|45m|Mobile: Bug Fix|No Issue, WP Group|
 
 </details>
 
