@@ -55,7 +55,7 @@ Our project Learnify is an online learning platform, where learning is achieved 
 * [Meeting #1 of the Frontend Team (19.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Front-end-Team-Meeting-1-for-451-(19.10.2022))
 * [Meeting #2 of the Frontend Team (04.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%232-of-the-Frontend-Team)
 * [Meeting #3 of the Frontend Team (09.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%233-of-the-Frontend-Team)
-
+* [Meeting #4 of the Frontend Team (16.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-of-the-Frontend-Team)
 
 
 ## ✍️ Meeting Notes of 352
