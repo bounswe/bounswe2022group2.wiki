@@ -82,7 +82,7 @@
 
 </details>
 
-<details open><summary>Week 4</summary>
+<details><summary>Week 4</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -96,6 +96,30 @@
 |Implemented network tests for verification screen|30m|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/454)<br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/455)|
 |Implemented back-end connection for verification screen|1h 30m|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/434)<br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/435)|
 |Implemented horizontal scrollable course preview list widget for home screen|1h 30m|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/457)<br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/462)|
+
+</details>
+
+<details><summary>Week 5</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the fifth meeting with the team|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-of-451-(2.11.2022))|
+|Attended lecture and lab hours|1h 30m|Lecture & Lab| |
+|Attended the third mobile team meeting|2h 30m|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-3-for-CMPE-451-(31.10.2022))|
+|Attended the forth mobile team meeting|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-4-for-CMPE-451-(02.11.2022))|
+|Filled individual contributions report for milestone 1|1h|Milestone 1 - Deliverables|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/490)|
+|Milestone 1: Reviewing Our First Milestone: Against Objectives|1h|Milestone 1 - Deliverables|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/481)|
+|Milestone 1: Reviewing Our First Milestone: Customer Presentation|1h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/481)|
+</details>
+
+<details open><summary>Week 6</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the sixth meeting with the team|2h|Meeting|[Meeting Notes Issue](https://github.com/bounswe/bounswe2022group2/issues/535)|
+|Attended lecture and lab hours|1h 30m|Lecture & Lab| |
+|Attended the fifth mobile team meeting|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-5-for-CMPE-451-(07.11.2022))|
+|Mobile: Implementing Information Section of Learning Space Detail Screen|3h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/524)<br>[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/528)|
 
 </details>
 
