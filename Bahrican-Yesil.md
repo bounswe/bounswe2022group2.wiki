@@ -169,6 +169,38 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details>
 
+
+<details open><summary>Week 8</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the eighth weekly meeting with the team|2h|Meeting|Meeting Notes will be provided|
+|Attended the class and lab|1h 30m|Lecture & Lab||
+|Mobile: Implementation of the Image Annotation|5h 30m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/578)|
+|Mobile: Implementation of the Annotated Image Logic|2h 30m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/579)|
+|Mobile: Bug Fix for Page Transition Issue|1h|Mobile: Bug Fix|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/580)|
+|Mobile: Bug Fix for Selected Catgories Issue|40m|Mobile: Bug Fix|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/565/commits/65ce60803de33bae31a13d6ad900cc12bfbbe663)|
+|Mobile: Review & Bug Fix for Selected Catgories Issue|40m|Mobile: Bug Fix|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/565/commits/65ce60803de33bae31a13d6ad900cc12bfbbe663)|
+|Mobile: Review & Bug Fix of Learnifies Page|30m|Mobile: Bug Fix|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/569)
+
+</details>
+
+
+<details open><summary>Week 9</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the ninth weekly meeting with the team|2h|Meeting|Meeting Notes will be provided|
+|Attended the class and lab|1h 30m|Lecture & Lab||
+|Mobile: Implementation of the Events Section|6h 30m|Mobile: Events|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/583)|
+|Mobile: Back-end Connection of Create Annotation functionality|2h 30m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/594)|  
+|Mobile: Answering Questions of Teammates in WP group|1h 30m|Mobile: Q&A|No Issue, WP Group|
+|Mobile: Conversation with Back-end team members for annotation functionality&endpoints|1h|Mobile: Annotation|No Issue, WP Group|
+
+</details>
+
+
+
 ***
 
 
