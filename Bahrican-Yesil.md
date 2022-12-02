@@ -196,7 +196,9 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Mobile: Back-end Connection of Create Annotation functionality|2h 30m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/594)|  
 |Mobile: Answering Questions of Teammates in WP group|1h|Mobile: Q&A|No Issue, WP Group|
 |Mobile: Conversation with Back-end team members for annotation functionality&endpoints|1h|Mobile: Annotation|No Issue, WP Group| 
-|Mobile: Bug fix of chapter (post) unit tests|1h 15m|Mobile: Unit Tests|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/599)|
+|Mobile: Bug fix of chapter (post) unit tests|1h 15m|Mobile: Unit Tests|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/599)| 
+|Mobile: Writing tests for text annotation feature|1h 15m|Mobile: Tests|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/607)|
+|Mobile: Writing tests for image annotation feature|1h 45m|Mobile: Tests|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/612)|
 
 </details>
 
