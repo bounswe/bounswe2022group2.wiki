@@ -154,7 +154,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details> 
 
-<details open><summary>Week 7</summary>
+<details><summary>Week 7</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -194,7 +194,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Attended the class and lab|1h 30m|Lecture & Lab||
 |Mobile: Implementation of the Events Section|6h 30m|Mobile: Events|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/583)|
 |Mobile: Back-end Connection of Create Annotation functionality|2h 30m|Mobile: Annotation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/594)|  
-|Mobile: Answering Questions of Teammates in WP group|1h 30m|Mobile: Q&A|No Issue, WP Group|
+|Mobile: Answering Questions of Teammates in WP group|1h|Mobile: Q&A|No Issue, WP Group|
 |Mobile: Conversation with Back-end team members for annotation functionality&endpoints|1h|Mobile: Annotation|No Issue, WP Group|
 
 </details>
