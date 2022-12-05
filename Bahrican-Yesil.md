@@ -200,7 +200,9 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Mobile: Writing tests for text annotation feature|1h 15m|Mobile: Tests|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/607)|
 |Mobile: Writing tests for image annotation feature|1h 45m|Mobile: Tests|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/612)| 
 |Mobile: Reviewing and fixing bugs in the "mobile/learning-space-detail-enhancement" branch created by Egemen|45m|Mobile: Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/587)| 
-|Mobile: Cropped annotate image preview, review/bug fixes/improvements on annotations page PR|2h 30m|Mobile: Annotations|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/613)|
+|Mobile: Cropped annotate image preview, review/bug fixes/improvements on annotations page PR|2h 30m|Mobile: Annotations|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/613)| 
+|Mobile: Bug fixes, functionality tests and fixes on add/edit post flows|2h|Mobile: Posts|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/649)|
+|Mobile: Fixes and adaptation of the annotation model to w3c standards|45m|Mobile: Annotations|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/653)|
 
 </details>
 
