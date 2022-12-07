@@ -1,15 +1,14 @@
 # Glossary
 * **Achievement:** _Earnable success token that displays the completion of a course or other general accomplishments._
-* **Activity:** _User behaviour including creating on enrolling in courses, earning badges and achievements. Displayed on user profile for public users._
+* **Activity:** _User behavior including creating on enrolling in learning spaces. Displayed on user profile for the other users._
 * **Administrator:** _User with additional privileges in a course, the course admin is the course creator by default. Additional admins can be determined by the course creator optionally._
 * **Annotate:** _To supply with critical or explanatory notes; comment upon in notes._
 * **Authentication:** _The steps of establishing identity and verifying permission to access the platform._
 * **Avatar:** _A static image that acts as a visual representation for the user._
 * **Bio:** _A short text field edited by the user that is displayed on the user profile page._ 
-* **Comment:** _A text of feedback provided with the rating when evaluating a course._
-* **Course:** _A prescribed number of chapters, lectures and learning material in a particular field of study._
-* **Evaluation:** _Rating and feedback given about lectures by users who participated as learners._
-* **Event:** _In-person meetings organised by the lecturer of a course, displayed on the course page. Includes geolocation, date, duration and person capacity._
+* **Comment:** _A text of feedback provided with the rating when responding to an entry in the learning space._
+* **Learning-Space:** _A co-learning platform instance where users can share various materials, on a specified subject._
+* **Event:** _In-person meetings organized by the lecturer of a course, displayed on the course page. Includes geolocation, date, duration and person capacity._
 * **Filter:** _An algorithm that categorizes, sorts, prioritizes, or blocks data through rule-based protocols._
 * **Follow:** _Establish contact with another user in order to get in touch more easily and view their activities._
 * **Forum:** _Communication platform provided within the course in order for the learners and the lecturer to interact._
@@ -18,23 +17,20 @@
 * **Incomplete:** _A temporary grade indicating that a learner has not fulfilled one or more of the essential requirements for a course._
 * **Interface:** _Graphic display of the application that makes it easier for use._
 * **Knowledge base:** _A store of information or data that is available to draw on._
-* **Learner:** _User enrolled in a course._
-* **Lecture:** _A single part of the course that contains learning materials that will be used together._
-* **Lecturer:** _The user that created the course, is responsible for uploading educative content and has admin privileges._
+* **Co-learner:** _User enrolled in a learning space._
 * **Message:** _A piece of information that is sent through Forum which contains letters and emojis._
 * **Milestone:** _A significant point of progress that is reached in a course._
 * **Note:** _A text of comment or explanation created by the user._
 * **Poll:** _List of questions with options to choose from and no correct answer._
 * **Private:** _A piece of information that can only be seen by chosen users._
 * **Profile Page:** _Special page created for each user that contains their information._
-* **Progress:** _A state showing how many chapters in a lesson has been completed._
 * **Public:** _A piece of information that can be seen by all users._
 * **Quiz:** _A special type of poll containing questions with a determined correct answer._
-* **Reputation:** _Overall representation of how well a user's courses have been rated._
+* **Reputation:** _Overall representation of how well a user's learning spaces have been rated._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
 * **Strong password:** _ A password whose length is at least 8 and which contains at least one number, one upper and one lower case letter._
 * **Tag:** _Label used to categorize or identify content._
-* **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width etc._
+* **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width, etc._
 * **User:** _A person utilizing the application._
 
 ***
