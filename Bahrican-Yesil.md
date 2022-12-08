@@ -170,7 +170,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 </details>
 
 
-<details open><summary>Week 8</summary>
+<details><summary>Week 8</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -204,6 +204,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Mobile: Bug fixes, functionality tests and fixes on add/edit post flows|2h|Mobile: Posts|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/649)|
 |Mobile: Fixes and adaptation of the annotation model to w3c standards|1h 15m|Mobile: Annotations|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/653)| 
 |Mobile: Lots of bug fixes before the demo day|2h 15m|Mobile: Bug Fixes|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/662)|
+|Mobile: General development and back-end connection-related bugs, errors, and hot fixes&support|4h|Mobile: Development&Demo Day||
 
 </details>
 
