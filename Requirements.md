@@ -28,7 +28,7 @@
 * **Quiz:** _A special type of poll containing questions with a determined correct answer._
 * **Reputation:** _Overall representation of how well a user's learning spaces have been rated._
 * **Semantic Search:** _Semantic search is an alternative to the lexical search where contextual meaning is used to improve the accuracy of the results._
-* **Strong password:** _ A password whose length is at least 8 and which contains at least one number, one upper and one lower case letter._
+* **Strong password:** _A password whose length is at least 8 and which contains at least one number, one upper and one lower case letter._
 * **Tag:** _Label used to categorize or identify content._
 * **Typeface:** _Design of the lettering that can include variation in size, weight, slope, width, etc._
 * **User:** _A person utilizing the application._
@@ -64,7 +64,7 @@
 <details><summary>1.1.1.4. Forgot Password</summary>
 
 * 1.1.1.4.1. Users shall first enter the email addresses they signed up with and then the verification code they received.
-* 1.1.1.4.2. Users shall enter a new password if the verification code is matched so that the old password is replaced with the new one.
+* 1.1.1.4.2. Users shall be authenticated after verification and be logged in.
 </details>
 
 <details><summary>1.1.1.5. Logout</summary>
@@ -75,7 +75,7 @@
 
 <details><summary>1.1.1.6. Change Password</summary>
 
-* 1.1.1.6.1. Users shall be able to change their passwords by verifying their emails.
+* 1.1.1.6.1. Users shall be able to change their passwords from the settings screen.
 
 </details>
 
@@ -85,25 +85,24 @@
 
 * 1.1.2.1. Users shall have a profile page.
 * 1.1.2.2. Users shall be able to edit their profile page.
-* 1.1.2.3. Full name of the users shall be able to seen on their profile pages.
+* 1.1.2.3. Users shall be abke to display their full name on their profile pages.
 * 1.1.2.4. Users shall have an avatar.
 * 1.1.2.5. Users shall be able to change their avatars.
 * 1.1.2.6. Users shall have a bio in their profile pages.
 * 1.1.2.7. Users shall have a "My Events" section on their profile pages.
 * 1.1.2.8. Users shall be able to determine their profile page visibility as public or private.
-* 1.1.2.9. Followers, Follows, My Events, Interest Areas, Achievements, Progress, Notes, and Annotations sections have to be hidden on private profiles.
+* 1.1.2.9. Followers, Follows, My Events, Interest Areas, Achievements, Progress, Notes, and Annotations sections shall be hidden on private profiles.
 
 <details><summary>1.1.2.10. Interests and Knowledge</summary>
 
 * 1.1.2.10.1 Users shall identify their interest areas
 * 1.1.2.10.2 Users shall display their interest areas in their profile pages
-* 1.1.2.10.3. Users shall view the knowledge base, consisting the courses, they have successfully completed.
 
 </details>
 
 <details><summary>1.1.2.11. Achievements</summary>
 
-* 1.1.2.11.1. Users shall be able to earn achievements via completion of specific amount of courses with related topic.
+* 1.1.2.11.1. Users shall be able to earn achievements via the completion of a specific amount of Learning Spaces with related topics.
 * 1.1.2.11.2. Users shall view their achievements from the achievements section of their profile pages.
 
 </details>
@@ -115,28 +114,30 @@
 
 </details>
 
-<details><summary>1.1.2.13. Lecture Notes</summary>
+<details><summary>1.1.2.13. Notes</summary>
 
-* 1.1.2.13.1. Users shall view their notes taken from the courses in the lecture notes section of their profile pages.
+* 1.1.2.13.1. Users shall view their notes taken on a learning space in the notes section of their profile pages.
 
 </details>
 
 <details><summary>1.1.2.14. Annotations</summary>
 
-* 1.1.2.14.1. Users shall access the annotations they have added for course material from the annotations section of their profile pages.
-* 1.1.2.14.2. Users shall be able to browse their annotations by category, by course, by history, and by upvotes they have received.
+* 1.1.2.14.1. Users shall be able to annotate post images and texts in learning spaces.
+* 1.1.2.14.2. Users shall be able to view annotations made by other users.
+* 1.1.2.14.3. Users shall be able to browse annotations by category, by course, by history, and by upvotes they have received.
+* 1.1.2.14.4. Users shall access the annotations they have added for course material from the annotations section of their profile pages.
 </details>
 
 
-<details><summary>1.1.2.15. Courses and Reputation</summary>
+<details><summary>1.1.2.15. Learning Spaces and Reputation</summary>
 
-* 1.1.2.15.1. Users shall be able to see the all courses they took and gave.
+* 1.1.2.15.1. Users shall be able to see all learning spaces they created or enrolled in.
 
 </details>
 
 <details><summary>1.1.2.16. Recommendation</summary>
 
-* 1.1.2.16.1. Users shall be able to see the feedback they have received for the courses they provide teaching material in the recommendations section.
+* 1.1.2.16.1. Users shall be able to see the feedback they have received for their learning content contributions in the recommendations section.
 
 </details>
 
@@ -146,9 +147,9 @@
 
 <details><summary>1.1.3.1. User-User Interaction</summary>
 
-* 1.1.3.1.1. Users shall see each others profiles. 
+* 1.1.3.1.1. Users shall see each other's profiles. 
 * 1.1.3.1.2. Users shall be able to follow each other.
-* 1.1.3.1.3. Users shall see the information of people they follow; achievements and activities.
+* 1.1.3.1.3. Users shall see the information of people they follow; their achievements and activities.
 * 1.1.3.1.4. Users shall be able to share notes with each other.
 * 1.1.3.1.5. Users shall be able to block other users.
 * 1.1.3.1.6. Users could prevent other users to see their profile by blocking them.
@@ -157,36 +158,33 @@
 </details>
 
 
-<details><summary>1.1.3.2. User-Lecture Interaction</summary>
+<details><summary>1.1.3.2. User-Learning Space Interaction</summary>
 
 <blockquote>
 
-<details><summary>1.1.3.2.1. Creating Lectures</summary>
+<details><summary>1.1.3.2.1. Creating Learning Space & Content</summary>
 
-* 1.1.3.2.1.1. Users shall enter a title and topic to create a lecture.
-* 1.1.3.2.1.2 Lecturer shall be able to add polls and notes as lecture material.
-* 1.1.3.2.1.3 Lecturer shall organize lecture material in chapters.
-
-</details>
-
-<details><summary>1.1.3.2.2. Editing Lectures</summary>
-
-* 1.1.3.2.2.1. Lecturer shall be able to edit lecture material.
-* 1.1.3.2.2.2. Lecturer shall be able to delete lectures.
-* 1.1.3.2.2.3. Lecturer should be able to set a part of the lecture as hidden to be able to edit at different times.
+* 1.1.3.2.1.1. Users shall enter a title and description and choose an icon and categories to create a lecture.
+* 1.1.3.2.1.2 Participants shall be able to add polls and notes as learning material.
+* 1.1.3.2.1.3 Participants shall organize learning material in chapters.
 
 </details>
 
-<details><summary>1.1.3.2.3. Taking Lectures</summary>
+<details><summary>1.1.3.2.2. Editing Learning Spaces</summary>
 
-* 1.1.3.2.3.1. Users shall see the content within sections as the lecturer intended.
-* 1.1.3.2.3.2. Users shall be able to navigate lecture material.
-* 1.1.3.2.3.3. Users shall see which parts of the lecture they completed.
-* 1.1.3.2.3.4. Users shall know the type of poll they are participating in beforehand.
-* 1.1.3.2.3.5. Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
-* 1.1.3.2.3.6. Users shall be able to review lectures by giving stars and optionally providing feedback.
-* 1.1.3.2.3.7. Users may need to complete some polls for unlocking some sections of the lecture. 
-* 1.1.3.2.3.8. Users shall be able to report inappropriate comments in the discussion forum of the lecture.
+* 1.1.3.2.2.1. Users shall be able to edit all material they provided.
+* 1.1.3.2.2.2. Users shall be able to delete learning spaces they created.
+
+</details>
+
+<details><summary>1.1.3.2.3. Enrolling to Learning Spaces </summary>
+
+* 1.1.3.2.3.1. Users shall see the content within sections.
+* 1.1.3.2.3.2. Users shall be able to navigate learning material in the order they desire.
+* 1.1.3.2.3.3. Users shall know the type of poll they are participating in beforehand.
+* 1.1.3.2.3.4. Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
+* 1.1.3.2.3.5. Users shall be able to review other users in terms of providing learning material by giving stars and optionally providing feedback.
+* 1.1.3.2.3.6. Users shall be able to report inappropriate comments in the discussion forum of the lecture.
 
 </details>
 
@@ -194,33 +192,32 @@
 
 * 1.1.3.2.4.1. Each user shall have his/her notes section under each lecture.
 * 1.1.3.2.4.2. Users shall create and edit notes under the notes section via typing.
-* 1.1.3.2.4.3. Users shall be able to mention other notes from other lectures or/and other users in his/her.
-* 1.1.3.2.4.4. Users shall annotate lecture content by matching lecture content to notes.
-* 1.1.3.2.4.5. Users shall connect, annotate and tag notes.
+* 1.1.3.2.4.3. Users shall be able to mention other notes from other learning spaces or/and other users in his/her.
+* 1.1.3.2.4.4. Users shall connect, annotate and tag notes.
 
 </details>
 
 <details><summary>1.1.3.2.5. Community Events</summary>
 
-* 1.1.3.2.5.1. Users who are qualified as lecturers shall create community events.
+* 1.1.3.2.5.1. Participants shall be able to create community events for that learning space.
 * 1.1.3.2.5.2. Created events shall only be available to currently enrolled learners.
 * 1.1.3.2.5.3. Created events should have a specific date, duration, location and limit for the number of participants.
-* 1.1.3.2.5.4. Lecturers can give a brief description of the topics of discussion for the event.
-* 1.1.3.2.5.5. Lecturers shall be able to cancel events that they have created.
-* 1.1.3.2.5.6. Created events should be visible on the course info page along with the date, duration, location and number of participants.
-* 1.1.3.2.5.7. The number of students who will join the event will be visible to both the lecturer and the students. 
+* 1.1.3.2.5.4. The event creator can give a brief description of the topics of discussion for the event.
+* 1.1.3.2.5.5. Event creators shall be able to cancel events that they have created.
+* 1.1.3.2.5.6. Created events should be visible on the learning space info page along with the date, duration, location and number of participants.
+* 1.1.3.2.5.7. The number of learners who will join the event will be visible on the event information. 
 
 </details>
 
 <details><summary>1.1.3.2.6. Creating Polls</summary>
 
-* 1.1.3.2.6.1 Lecturers shall be able to create anonymous polls, multiple answer polls, and quiz polls as part of lecture material.
+* 1.1.3.2.6.1 Users shall be able to create anonymous polls, multiple answer polls, and quiz polls as part of learning space material.
 
 </details>
 
-<details><summary>1.1.3.2.7. Lecture Discussions</summary>
+<details><summary>1.1.3.2.7. Discussions Forum</summary>
 
-* 1.1.3.2.7.1. Users who are registered to a course or user who is the lecturer of a specific course should be able to create a discussion
+* 1.1.3.2.7.1. Participants of a learning space shall be able to create discussion posts.
 * 1.1.3.2.7.2. The discussion's theme should be detectable during the creation of a discussion also chapter-specific and lecture-specific options for context should be available.
 
 </details>
@@ -229,15 +226,13 @@
 
 </blockquote></details>
 
-<details><summary>1.1.4 📝 Lecture Structure</summary><blockquote>
+<details><summary>1.1.4 📝 Learning Space Structure</summary><blockquote>
 
-* 1.1.4.1. Lectures shall deliver lecture material in text, images.
-* 1.1.4.2. Lectures shall have an Introduction where the lecturer presents the lecture in a text.
-* 1.1.4.3. Lecturers shall be able to place quiz polls before a section of lecture.
-* 1.1.4.4. Lectures shall have a main page where users can see introduction, events, sections, notes, annotations, and polls.
-* 1.1.4.5. Lecturer of a lecture shall be able to add additional admins to the lecture.
-* 1.1.4.6. Every lecture shall have a general discussion forum.
-* 1.1.4.7. Every lecture shall have a discussion forum per chapter.
+* 1.1.4.1. Participants shall deliver learning material in form of posts which contain text and images.
+* 1.1.4.4. Learning Space shall have the main page where users can see introduction, events, sections, notes, annotations, and polls.
+* 1.1.4.5. The creator of a learning space shall be able to add additional admins to the learning space.
+* 1.1.4.6. Every learning space shall have a general discussion forum.
+* 1.1.4.7. Every learning space shall have a discussion forum per chapter.
 
 
 </details>
@@ -259,9 +254,9 @@
 
 <details><summary>1.2.1. 💡 Recommendations </summary><blockquote>
 
-* 1.2.1.1. Users will get various courses as recommendations.
-* 1.2.1.2. These recommendations will be based on users' preferences about the topics of courses. Courses that have similar topics will be chosen to recommend.
-* 1.2.1.3. The recommendations will be displayed on the courses' page.
+* 1.2.1.1. Users will get various learning spaces as recommendations.
+* 1.2.1.2. These recommendations will be based on users' preferences about the topics of learning space. Learning spaces that have similar topics will be chosen to recommend.
+* 1.2.1.3. The recommendations will be displayed on the home page.
 
 </blockquote></details>
 
@@ -298,7 +293,7 @@
   * 1.2.3.9 The system shall allow users to browse the activities and achievements of users they follow on the user's profile page.
 </blockquote></details>
 
-<details><summary>1.2.4. 📝 Lectures </summary><blockquote>
+<details><summary>1.2.4. 📝 Learning Spaces </summary><blockquote>
 
 
 * 1.2.4.1. The system shall set the user created the lecture as the lecture’s lecturer.
