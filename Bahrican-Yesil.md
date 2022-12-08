@@ -208,6 +208,15 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details>
 
+<details open><summary>Week 10</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the customer demo #2|30m|Customer Demo|-|
+|Participated and reviewed other customer demo representations #2|1h 15m|Customer Demo|-|
+
+</details>
+
 
 
 ***
