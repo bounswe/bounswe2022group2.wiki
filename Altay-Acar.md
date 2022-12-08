@@ -132,13 +132,60 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Reviewed the change password page implementation|20m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/537)|
 </details>
 
-<details open><summary>Week 7</summary>
+<details><summary>Week 7</summary>
 
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
-|Attended general weekly meeting #7|Meeting|2h|Meeting Notes will be provided|
+|Attended general weekly meeting #7|2h|Meeting|Meeting Notes will be provided|
 |Attended the frontend team meeting #4|1h|Meeting|Meeting Notes will be provided|
 |Researched on implementation techniques for annotation component|1h|Research|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/526)|
+|Researched on dynamic routing and URL practices in React|2h|Research|-|
+|Implemented the general layout of the categories page|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/544) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/571)|
+|Provided general layout design for the learning space page|30m|Design|-|
+</details>
+
+<details><summary>Week 8</summary>
+
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Attended general weekly meeting #8|2h|Meeting|Meeting Notes will be provided|
+|Attended the frontend team meeting #5|1h|Meeting|Meeting Notes will be provided|
+|Implemented the category button component for categories page|3h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/544) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/571)|
+|Implemented the categories component for categories page|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/544) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/571)|
+|Implemented categories page by combining all the sub-components|30m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/544) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/571)|
+|Provided dynamic routing solution that is used for redirecting the learning spaces by category page|1h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/544) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/571)|
+|Supported the implementation of create learning space page|30m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/543) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/572)|
+</details>
+
+<details><summary>Week 9</summary>
+
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Attended general weekly meeting #9|2h|Meeting|Meeting Notes will be provided|
+|Attended the frontend team meeting #6|1h|Meeting|Meeting Notes will be provided|
+|Implemented learning spaces by category page's general layout|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/605) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/633)|
+|Implemented learning space detail box component for learning spaces by category page|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/605) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/633)|
+|Implemented learning spaces by category page by combining all the sub-components|20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/605) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/633)|
+|Established backend connection and dynamic routing for learning spaces by category page|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/605) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/633)|
+|Fixed overflow error in the learning space page|20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/636) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/637)|
+|Implemented the semantic search bar component|2h|Frontend: Development|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/652) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/655)|
+|Reviewed and supported the implementation of post component of a learning space|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/641) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/643)|
+|Reviewed and supported the implementation of participants component of a learning space|1h 30m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/648) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/654)|
+|Reviewed and supported the implementation of text and image annotation component of a learning space|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/650) [Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/651) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/658)|
+|Reviewed and supported the implementation of edit post feature|1h 30m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/659) [Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/660) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/661)|
+|General development and deployment related bug, error, and hot fixes and support|4h|Development: Frontend|-|
+</details>
+
+<details open><summary>Week 10</summary>
+
+|Task|Duration|Type|Link (optional)|
+|:-----:|:--------:|:------:|:--------:|
+|Attended the customer demo #2|30m|Customer Demo|-|
+|Implemented unit tests for categories page|1h 20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/673) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/676)|
+|Implemented unit tests for learning spaces by category page|1h 20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/679) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/680)|
+|Implemented unit tests for navbar and semantic search component|1h 20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/682) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/684)|
+|Documented my individual milestone report for milestone 2|2h|Milestone|[Link to the milestone report 2](https://github.com/bounswe/bounswe2022group2/tree/master/deliverables/CMPE451_Customer_Presentation_Milestone_2)|
+|Reviewed the unit tests for not found page|20m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/681) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/683)|
 </details>
 
 </details>
