@@ -371,8 +371,7 @@
 
  
 * 2.3.1 All sensitive data shall be encrypted before storing.
-* 2.3.2 HTTPS protocol is required in order to access web application.
-* 2.3.3 The system shall block the account if any security issue is observed. 
+* 2.3.2 The system shall block the account if any security issue is observed. 
 </details>
 
 <details><summary>2.4.  🔧 Performance and Reliability</summary><blockquote>
@@ -392,7 +391,6 @@
 
 <details><summary>2.6. 🌋 Disaster Recovery </summary><blockquote>
 
- 
 * 2.6.1 The system should get backups and send them off-site at regular intervals for the possibility of disasters.
 * 2.6.2 System shall be able to reinitialize itself and continue functioning in case of an unexpected shutdown.
 * 2.6.3 System shall keep logs regarding the unexpected shutdown. 
