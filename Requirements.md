@@ -293,16 +293,6 @@
   * 1.2.3.9 The system shall allow users to browse the activities and achievements of users they follow on the user's profile page.
 </blockquote></details>
 
-<details><summary>1.2.4. 📝 Learning Spaces </summary><blockquote>
-
-
-* 1.2.4.1. The system shall set the user created the lecture as the lecture’s lecturer.
-* 1.2.4.2. Newly created lectures, chapters, and sections shall set as private initially as long as the lecturer states otherwise.
-
-
-</blockquote>
-</details>
-
 <details><summary>1.2.5. 💬 Forum/Discussion </summary><blockquote>
 
 * 1.2.5.1. The forum features should be unique to the lecture or to a specific chapter of any lecture. There is no common discussion channel for the entire community without topic specification.
