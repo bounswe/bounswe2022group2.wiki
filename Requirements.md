@@ -328,7 +328,7 @@
 * 1.2.8.4. Created annotations shall be reachable from both profile page and relevant target resource(s).
 * 1.2.8.5. Annotations may have a body attribute.
 * 1.2.8.6. Annotations shall have a target attribute.
-* 1.2.8.7. Annotations may have more than one body attribute and may have more than one target attribute.
+* 1.2.8.7. Annotations may have more than one body attribute and one target attribute.
 * 1.2.8.8. Annotations with public visibility should be listed on that annotation's creator's profile page.
 
 </blockquote>
