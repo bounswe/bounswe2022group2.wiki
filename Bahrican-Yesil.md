@@ -214,6 +214,9 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |-----|:--------:|------:|--------:|
 |Attended the customer demo #2|30m|Customer Demo|-|
 |Participated and reviewed other customer demo representations #2|1h 15m|Customer Demo|-|
+|Milestone 2: Filled individual contributions report|3h 15m|Milestone 2|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/707)|
+|Milestone 2: Filled summary of work table|1h 30m|Milestone 2|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/708)|
+|Milestone 2: Filled UI/UX part of the mobile for the screens/designs I developed|2h 15m|Milestone 2|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/710)|
 
 </details>
 
