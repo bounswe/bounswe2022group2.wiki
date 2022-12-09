@@ -129,13 +129,13 @@
 </details>
 
 
-<details><summary>1.1.2.15. Learning Spaces and Reputation</summary>
+<details><summary>1.1.2.15. Learning Spaces</summary>
 
 * 1.1.2.15.1. Users shall be able to see all learning spaces they created or enrolled in.
 
 </details>
 
-<details><summary>1.1.2.16. Recommendation</summary>
+<details><summary>1.1.2.16. Reputation</summary>
 
 * 1.1.2.16.1. Users shall be able to see the feedback they have received for their learning content contributions in the recommendations section.
 
