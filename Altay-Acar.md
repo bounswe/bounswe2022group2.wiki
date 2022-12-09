@@ -186,6 +186,8 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Implemented unit tests for navbar and semantic search component|1h 20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/682) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/684)|
 |Documented my individual milestone report for milestone 2|2h|Milestone|[Link to the milestone report 2](https://github.com/bounswe/bounswe2022group2/tree/master/deliverables/CMPE451_Customer_Presentation_Milestone_2)|
 |Reviewed the unit tests for not found page|20m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/681) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/683)|
+|Filled my individual contribution and progress in milestone report 2|2h|Milestone|[Corresponding Folder](https://github.com/bounswe/bounswe2022group2/tree/master/deliverables/CMPE451_Customer_Presentation_Milestone_1)|
+|Reported the status of deliverables for Milestone 2|1h 30m|Milestone|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/718)|
 </details>
 
 </details>
