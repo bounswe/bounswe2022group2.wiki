@@ -157,6 +157,18 @@
 |Fixed remaining bugs we, as mobile team, found|1h|Implementation|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/667)|
 </details>
 
+<details open><summary>Week 10</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the demo meeting with the team|2h|Meeting||
+|Helped preparing our demo presentation|1h 30m|Demo Presentation||
+|Attended demo presentations|3h|Demo Presentations||
+|Filled progress according to requirements part of the second milestone report|1h 30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/705) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/733)|
+|Filled individual contribution part for second milestone report|1h 30m|Documentation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/706) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/721)|
+|Added mobile screens implemented by me to the second milestone report|1h|Documentation|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/738)|
+</details>
+
 </details>
 
 </summary>
