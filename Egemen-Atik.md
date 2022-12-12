@@ -112,7 +112,7 @@
 |Milestone 1: Reviewing Our First Milestone: Customer Presentation|1h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/481)|
 </details>
 
-<details open><summary>Week 6</summary>
+<details><summary>Week 6</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -121,6 +121,40 @@
 |Attended the fifth mobile team meeting|1h|Meeting|[Meeting Notes](https://github.com/bounswe/bounswe2022group2/wiki/Mobile-Team-Meeting-5-for-CMPE-451-(07.11.2022))|
 |Mobile: Implementing Information Section of Learning Space Detail Screen|3h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/524)<br>[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/528)|
 
+</details>
+
+<details><summary>Week 7</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the seventh meeting with the team|2h|Meeting||
+|Attended lecture and lab hours|1h 30m|Lecture & Lab||
+|Continued to work on learning space detail screen|1h 30m|Implementation||
+|Reviewed work done by mobile team members|1h 30m|Review||
+</details>
+
+<details><summary>Week 8</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the eighth meeting with the team|2h|Meeting||
+|Attended lecture and lab hours|1h 30m|Lecture & Lab| |
+|Reviewed work done by mobile team members|1h 30m|Review||
+</details>
+
+<details><summary>Week 9</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the ninth meeting with the team|2h|Meeting||
+|Attended lecture and lab hours|1h 30m|Lecture & Lab| |
+|Reviewed work done by mobile team members|2h 30m|Review||
+|Fixed bugs, made enhancements and finalized dynamic sizing in learning space detail screen|2h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/616) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/587)|
+|Implemented add post and edit post screens|3h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/618) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/623)|
+|Implemented backend connection for getting taken learning spaces and all learning spaces|2h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/634) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/642)|
+|Implemented backend connection for add post and edit post|2h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/645) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/649)|
+|Attended bug fixing session with the mobile team|2h 30m|Meeting & Bug Fixing||
+|Fixed remaining bugs we, as mobile team, found|1h|Implementation|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/667)|
 </details>
 
 </details>
