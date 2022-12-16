@@ -186,7 +186,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 </details>
 
 
-<details open><summary>Week 9</summary>
+<details><summary>Week 9</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -218,6 +218,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Milestone 2: Filled summary of work table|1h 15m|Milestone 2|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/708)|
 |Milestone 2: Filled UI/UX part of the mobile for the screens/designs I developed|2h 30m|Milestone 2|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/715)|
 |Milestone 2: Mobile Related Additions to the Annotations Part|1h 10m|Milestone 2|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/734)|
+|Milestone 2: Re-Writing and Sending the Executive Summary|1h 40m|Milestone 2|Sent via Email & Slack|
 
 </details>
 
