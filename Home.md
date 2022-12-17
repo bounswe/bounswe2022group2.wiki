@@ -38,6 +38,8 @@ Our project Learnify is an online learning platform, where learning is achieved 
 * [Meeting #2 of 451 (12.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-2-for-451-(12.10.2022))
 * [Meeting #3 of 451 (18.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-3-for-451-(18.10.2022))
 * [Meeting #4 of 451 (25.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-for-CMPE-451-(25.10.2022))
+* [Meeting #5 of 451 (02.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-of-451-(02.11.2022))
+* [Meeting #6 of 451 (08.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-of-451-(08.11.2022))
 
 ## 📱 Mobile Team Meeting Notes
 
