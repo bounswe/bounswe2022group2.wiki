@@ -3,9 +3,12 @@
 ## Details
  
 📅 *Date:*
-16.11.2022
+08.11.2022
 
-🕐 *Duration:* 19.15 - 20.50
+📍 *Location:* 
+ CMPE BM5 Classroom
+
+🕐 *Duration:* 15.10 - 17.00
 
 📝 *Note Taker:* Enes Sürmeli
 
