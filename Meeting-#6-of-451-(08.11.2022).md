@@ -6,7 +6,7 @@
 08.11.2022
 
 📍 *Location:* 
- CMPE BM5 Classroom
+ CMPE BM3 Classroom
 
 🕐 *Duration:* 15.10 - 17.00
 
