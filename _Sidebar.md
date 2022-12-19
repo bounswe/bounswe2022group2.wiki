@@ -37,6 +37,7 @@
 * [Meeting #4 of 451 (25.10.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%234-for-CMPE-451-(25.10.2022))
 * [Meeting #5 of 451 (02.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%235-of-451-(2.11.2022))
 * [Meeting #6 of 451 (08.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-of-451-(08.11.2022))
+* [Meeting #7 of 451 (05.12.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%237)
 * [Meeting #8 of 451 (17.12.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%238-of-451-(17.12.2022))
 </details>
 
