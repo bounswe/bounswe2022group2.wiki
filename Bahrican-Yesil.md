@@ -239,6 +239,16 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details>
 
+<details open><summary>Week 12</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the eleventh meeting with the team (9th meeting note)|2h|Meeting|Meeting Notes Will be Provided|
+|Attended the class and lab|2h 30m|Lecture & Lab||
+|Mobile: Tests - Settings Screen|1h 30m|Mobile: Settings|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/769)|
+|Mobile: Fix Annotation Model|2h|Mobile: Annotations|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/770)|
+
+</details>
 
 
 ***
