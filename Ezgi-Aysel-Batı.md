@@ -77,9 +77,16 @@ Feel free to contact me for any help you need or even just to chat!
 |Code review with mobile team| 1 hr 30 min | Code Review |
 |Bug fixing with mobile team| 40 min | Bug fixing |
 |Implement Forget Password Mobile screen | 5 hr | Coding |   
-
-
 </details>
+
+<details><summary>Milestone 2 - Final Milestone</summary>  
+
+| Task | Duration | Type |    
+|-----|:--------:|:------:|   
+|Attended team meeting |1.5 hr | Communication |  
+|Attended mobile meeting |1 hr | Communication |  
+|Attended lecture & lab |2 hours | Learning |  
+|Implement add comment button and dialog | 3 hours | Coding|  
 </details>
 
 <details><summary>CMPE 352 </summary>
