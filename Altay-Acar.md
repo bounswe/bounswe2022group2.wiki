@@ -204,7 +204,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
 |Attended general weekly meeting #10|2h|Meeting|Meeting Notes will be provided|
-|Implemented unit tests for the learning space prev component and then tested it|1h 20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/788) [Corresponding PR]()|
+|Implemented unit tests for the learning space prev component and then tested it|1h 20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/788) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/790)|
 </details>
 
 </details>
