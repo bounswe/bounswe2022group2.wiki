@@ -209,6 +209,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Reviewed comment component implementation|40m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/799)|
 |Established the backend connection for popular learning spaces|1h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/792) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/801)|
 |Implemented my learning spaces page and its backend connection|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/802) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/805)|
+|Implemented unit tests for the my learning spaces page and then tested it|1h 20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/806) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/807)|
 </details>
 
 </details>
