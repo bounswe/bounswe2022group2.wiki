@@ -176,7 +176,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |General development and deployment related bug, error, and hot fixes and support|4h|Development: Frontend|-|
 </details>
 
-<details open><summary>Week 10</summary>
+<details><summary>Week 10</summary>
 
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
@@ -188,6 +188,12 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Reviewed the unit tests for not found page|20m|Review|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/681) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/683)|
 |Filled my individual contribution and progress in milestone report 2|2h|Milestone|[Corresponding Folder](https://github.com/bounswe/bounswe2022group2/tree/master/deliverables/CMPE451_Customer_Presentation_Milestone_1)|
 |Reported the status of deliverables for Milestone 2|1h 30m|Milestone|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/718)|
+</details>
+
+<details><summary>Week 11</summary>
+|Attended general weekly meeting #9|2h|Meeting|Meeting Notes will be provided|
+|Attended the frontend team meeting #6|2h|Meeting|Meeting Notes will be provided|
+|Implemented the backend compatibility for the learning space prev component|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/766) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/767)|
 </details>
 
 </details>
