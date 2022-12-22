@@ -191,6 +191,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 </details>
 
 <details><summary>Week 11</summary>
+
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
 |Attended general weekly meeting #9|2h|Meeting|Meeting Notes will be provided|
@@ -199,6 +200,7 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 </details>
 
 <details open><summary>Week 12</summary>
+
 |Task|Duration|Type|Link (optional)|
 |:-----:|:--------:|:------:|:--------:|
 |Attended general weekly meeting #10|2h|Meeting|Meeting Notes will be provided|
