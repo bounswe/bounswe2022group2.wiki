@@ -210,6 +210,8 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Established the backend connection for popular learning spaces|1h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/792) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/801)|
 |Implemented my learning spaces page and its backend connection|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/802) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/805)|
 |Implemented unit tests for the my learning spaces page and then tested it|1h 20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/806) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/807)|
+|Implemented popular learning spaces page and its backend connection|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/808) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/817)|
+|Reviewed the implementation of About page|30m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/815)|
 </details>
 
 </details>
