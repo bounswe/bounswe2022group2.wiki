@@ -1,4 +1,4 @@
-# CMPE 451 Group 2 - 2023 Fall
+# CMPE 451 Group 2 - 2022 Fall
 
 ## ℹ️ About Us
 Hi there! We are junior software developers and computer engineering students at Bogazici University. You can find the members of our team in the picture below, taken on 451 Lab Session.
