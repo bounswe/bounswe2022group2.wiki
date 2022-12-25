@@ -104,7 +104,7 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 
 </details>
 
-<details open><summary>Week 5</summary>
+<details><summary>Week 5</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -116,6 +116,8 @@ Hello! I am Onur Kömürcü, a computer engineering junior at Boğaziçi Univers
 <!-- |Implemented test for view all screen|2 hours|Mobile: View All|[Corresponding PR]() -->
 
 </details>
+
+**Important note:** Other weeks' contributions can be seen from milestone 2 and final milestone reports with time tracking.
 
 ***
 
