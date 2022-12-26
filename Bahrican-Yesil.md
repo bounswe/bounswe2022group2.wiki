@@ -250,6 +250,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 |Mobile: Mobile: Back Connection - Get Annotations|2h 30m|Mobile: Annotations|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/816)|
 |Mobile: Get Events Back-end Connection|3h|Mobile: Events|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/833)|
 |Mobile: Clickable Learning Space Participants|30m|Mobile: Learning Space|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/834)|
+|Review for profile screen update by Onur|30m|Mobile: Review PR|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/783)|
 
 </details>
 
