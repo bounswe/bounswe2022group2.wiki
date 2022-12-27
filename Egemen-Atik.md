@@ -169,13 +169,30 @@
 |Added mobile screens implemented by me to the second milestone report|1h|Documentation|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/738)|
 </details>
 
-<details open><summary>Week 11</summary>
+<details><summary>Week 11</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
 |Attended the weekly meeting with the team|2h|Meeting||
 |Attended lecture and lab hours|1h 30m|Lecture & Lab||
 |Reviewed work done by mobile team members|1h 30m|Review||
+</details>
+
+<details open><summary>Week 12</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the weekly meeting with the team|2h|Meeting||
+|Attended demo session, participated in demo presentation(showed mobile application while our narrator was leading the presentation)|2h|Demo Session||
+|Reviewed work done by mobile team members|2h|Review||
+|Implemented create event screen without geolocation selector map|5h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/842) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/869)|
+|Implemented backend connection for create event screen|2h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/873) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/880)|
+|Implemented geolocation selection widget|2h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/887) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/897)|
+|Implemented backend connection for attend event|1h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/911) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/914)|
+|Implemented revision in home screen|1h|Implementation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/916) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/917)|
+|Translated texts in our application to German, Spanish, Korean and Japanese|30m|Implementation & Translation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/919) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/920)|
+|Translated newly added and missing texts in our application to German, Spanish, Korean and Japanese|1h 30m|Implementation & Translation|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/926)|
+|Created a number of learning spaces and posts for our application to have some logical data|2h|Data Adding||
 </details>
 
 </details>
