@@ -39,7 +39,7 @@
 * [Meeting #6 of 451 (08.11.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%236-of-451-(08.11.2022))
 * [Meeting #7 of 451 (05.12.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%237)
 * [Meeting #8 of 451 (17.12.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%238-of-451-(17.12.2022))
-* [Meeting #9 of 451 (27.12.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%239-(27.12.2022))
+* [Meeting #9 of 451 (27.12.2022)](https://github.com/bounswe/bounswe2022group2/wiki/Meeting-%239)
 
 </details>
 
