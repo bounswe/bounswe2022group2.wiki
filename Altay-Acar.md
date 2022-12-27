@@ -214,6 +214,12 @@ I have work experience about autonomous driving modules for cars in [Eatron Tech
 |Reviewed the implementation of About page|30m|Review|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/815)|
 |Implemented unit tests for the popular learning spaces page and then tested it|1h 20m|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/819) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/839)|
 |Implemented create event component|8h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/772) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/860)|
+|Implemented user search component|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/870) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/881)|
+|Implemented custom map picker component|4h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/892) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/860)|
+|Established the backend connection for recommended learning spaces in home page|1h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/900) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/902)|
+|Implemented recommended learning spaces page and its backend connection|2h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/906) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/909)|
+|Established the backend connection for image and text annotation|5h|Development: Frontend|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/918) [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/922)|
+|Hotfixes, bugfixes, and presentation specific progress|5h|Development: Frontend|-|
 </details>
 
 </details>
