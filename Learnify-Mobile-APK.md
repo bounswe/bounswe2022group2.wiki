@@ -8,4 +8,4 @@
 
 
 Alternative link (will be expired on 06.01.2022, if you try to access with the alternative link later on, please contact us):
-https://we.tl/t-kYan4Yyy7P 
+https://we.tl/t-bNNLHZxQ3R 
