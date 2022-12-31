@@ -1,5 +1,5 @@
 ## You can try out the current version of our mobile app by installing this APK on your android device of choice:  
-## https://drive.google.com/file/d/1krnuiC1pulKryJv7IXXmddkEuUhmmp-a/view?usp=sharing 
+## https://drive.google.com/file/d/1krnuiC1pulKryJv7IXXmddkEuUhmmp-a/view?usp=sharing
 
 
 
