@@ -85,9 +85,9 @@
 
 * 1.1.2.1. Users shall have a profile page.
 * 1.1.2.2. Users shall be able to edit their profile page.
-* 1.1.2.3. Users shall be abke to display their full name on their profile pages.
-* 1.1.2.4. Users shall have an avatar.
-* 1.1.2.5. Users shall be able to change their avatars.
+* 1.1.2.3. Users shall be able to display their full name on their profile pages.
+* 1.1.2.4. Users shall have a profile picture.
+* 1.1.2.5. Users shall be able to change their profile picture.
 * 1.1.2.6. Users shall have a bio in their profile pages.
 * 1.1.2.7. Users shall have a "My Events" section on their profile pages.
 * 1.1.2.8. Users shall be able to determine their profile page visibility as public or private.
@@ -164,9 +164,8 @@
 
 <details><summary>1.1.3.2.1. Creating Learning Space & Content</summary>
 
-* 1.1.3.2.1.1. Users shall enter a title and description and choose an icon and categories to create a lecture.
-* 1.1.3.2.1.2 Participants shall be able to add polls and notes as learning material.
-* 1.1.3.2.1.3 Participants shall organize learning material in chapters.
+* 1.1.3.2.1.1. Users shall enter a title and description and choose an icon and categories to create a learning space.
+
 
 </details>
 
@@ -179,12 +178,10 @@
 
 <details><summary>1.1.3.2.3. Enrolling to Learning Spaces </summary>
 
-* 1.1.3.2.3.1. Users shall see the content within sections.
+* 1.1.3.2.3.1. Users shall see the contents in the learning space.
 * 1.1.3.2.3.2. Users shall be able to navigate learning material in the order they desire.
-* 1.1.3.2.3.3. Users shall know the type of poll they are participating in beforehand.
-* 1.1.3.2.3.4. Users shall receive confirmation of their expertise on the topic upon completion of a lecture. 
-* 1.1.3.2.3.5. Users shall be able to review other users in terms of providing learning material by giving stars and optionally providing feedback.
-* 1.1.3.2.3.6. Users shall be able to report inappropriate comments in the discussion forum of the lecture.
+* 1.1.3.2.3.3. Users shall be able to review other users in terms of providing learning material by giving stars and optionally providing feedback.
+* 1.1.3.2.3.4. Users shall be able to report inappropriate comments in the discussion forum of the learning space.
 
 </details>
 
@@ -209,16 +206,10 @@
 
 </details>
 
-<details><summary>1.1.3.2.6. Creating Polls</summary>
 
-* 1.1.3.2.6.1 Users shall be able to create anonymous polls, multiple answer polls, and quiz polls as part of learning space material.
-
-</details>
-
-<details><summary>1.1.3.2.7. Discussions Forum</summary>
+<details><summary>1.1.3.2.6. Discussions Forum</summary>
 
 * 1.1.3.2.7.1. Participants of a learning space shall be able to create discussion posts.
-* 1.1.3.2.7.2. The discussion's theme should be detectable during the creation of a discussion also chapter-specific and lecture-specific options for context should be available.
 
 </details>
 
@@ -226,13 +217,12 @@
 
 </blockquote></details>
 
-<details><summary>1.1.4 📝 Learning Space Structure</summary><blockquote>
+1.1.4 📝 Learning Space Structure</summary><blockquote>
 
 * 1.1.4.1. Participants shall deliver learning material in form of posts which contain text and images.
-* 1.1.4.4. Learning Space shall have the main page where users can see introduction, events, sections, notes, annotations, and polls.
-* 1.1.4.5. The creator of a learning space shall be able to add additional admins to the learning space.
-* 1.1.4.6. Every learning space shall have a general discussion forum.
-* 1.1.4.7. Every learning space shall have a discussion forum per chapter.
+* 1.1.4.2. Learning Space shall have the main page where users can see introduction, events, sections, notes, annotations.
+* 1.1.4.3. The creator of a learning space shall be able to add additional admins to the learning space.
+
 
 
 </details>
