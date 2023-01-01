@@ -282,12 +282,11 @@
   * 1.2.3.1 The system shall implement semantic searching.
   * 1.2.3.2 The system shall allow users to search for other users.
      * 1.2.3.2.1 The system shall allow searching for users by their username.
-     * 1.2.3.2.2 The system should suggest users based on full name when search query gives no result for usernames.
   * 1.2.3.3 The system shall allow users to search for courses.
   * 1.2.3.4 The system shall offer filters for search results.
      * 1.2.3.4.1 The system shall allow users to filter search results as only users or only courses.
   * 1.2.3.5 The system shall allow users to browse for recommended courses.
-  * 1.2.3.6 The system shall allow users to browse for courses offered by a lecturer on the lecturer user's profile page.
+  * 1.2.3.6 The system shall allow users to browse for learning spaces created or joined by a user's from his/her profile page.
   * 1.2.3.7 The system shall allow users to browse their notes.
   * 1.2.3.8 The system shall allow users to browse for notes filtered by their tags.
   * 1.2.3.9 The system shall allow users to browse the activities and achievements of users they follow on the user's profile page.
@@ -295,11 +294,10 @@
 
 <details><summary>1.2.5. 💬 Forum/Discussion </summary><blockquote>
 
-* 1.2.5.1. The forum features should be unique to the lecture or to a specific chapter of any lecture. There is no common discussion channel for the entire community without topic specification.
-* 1.2.5.2. Learners can be in contact with lecturers through discussions either by asking questions or giving feedback. 
-* 1.2.5.3. The discussion contents should be stored.
-* 1.2.5.4. The forum should include a timestamp for each entry and the sender's name should be at top of the each entry.
-* 1.2.5.5. The discussion entry creator's name should direct any user to his/her profile page.
+* 1.2.5.1. The forum features should be unique to the learning space. There is also a discussion section for the learning space.
+* 1.2.5.2. The discussion contents should be stored.
+* 1.2.5.3. The forum should include a timestamp for each entry and the sender's name should be at top of the each entry.
+* 1.2.5.4. The discussion entry creator's name should direct any user to his/her profile page.
 
 </blockquote>
 </details>
@@ -354,7 +352,7 @@
      * 2.2.1.1 A well-defined explanation about how users data will be used must be given to users.
      * 2.2.1.2 Users must agree to the Privacy Policy and User Agreement.
      * 2.2.1.3 If any change happens in the policy, users must be notified about it. 
-* 2.2.2. Lectures can be private or public. If a lecture is private, its content should not be visible to every user in the app.
+* 2.2.2. Learning Spaces can be private or public. If a LS is private, its content should not be visible to every user in the app.
 </details>
 
 <details><summary>2.3.  🛡️ Security</summary><blockquote>
