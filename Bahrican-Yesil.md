@@ -222,7 +222,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details>
 
-<details open><summary>Week 11</summary>
+<details><summary>Week 11</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -239,7 +239,7 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details>
 
-<details open><summary>Week 12</summary>
+<details><summary>Week 12</summary>
 
 |Task|Duration|Type|Link (optional)|
 |-----|:--------:|------:|--------:|
@@ -254,6 +254,21 @@ You can look at my [GitHub page](https://github.com/bahricanyesil) for details.
 
 </details>
 
+<details><summary>Week 13</summary>
+
+|Task|Duration|Type|Link (optional)|
+|-----|:--------:|------:|--------:|
+|Attended the 12th meeting with the team (10th meeting note)|2h|Meeting|Meeting Notes Will be Provided|
+|Attended the final presentation demos|2h 30m|Final Presentation|-|
+|Mobile: HOTFIX Remove Default Images|20m|Mobile: HOTFIX|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/905)|
+|Mobile: Hotfix annotation tests carousel slider|20m|Mobile: HOTFIX|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/910)|
+|Mobile: Hotfix annotation source base url|15m|Mobile: HOTFIX|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/925)|
+|Fix failing profile screen test due to a hotfix before the demo|15m|Mobile: HOTFIX|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/933)|
+|Final Milestone: Executive Summary|2h 15m|Mobile: Final Milestone Report|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/937)|
+|Final Milestone: Summary of Work - Bahrican Yeşil|1h 30m|Mobile: Review PR|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/940)|
+|Final Milestone: Individual Contributions Report - Bahrican Yeşil|2h 30m|Mobile: Review PR|[Pull Request Link](https://github.com/bounswe/bounswe2022group2/pull/943)|
+
+</details>
 
 ***
 
