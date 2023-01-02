@@ -89,6 +89,7 @@
 ## 📚 Learnify
 * [System Manual](https://github.com/bounswe/bounswe2022group2/wiki/System-Manual) 
 * [Mobile APK](https://github.com/bounswe/bounswe2022group2/wiki/Learnify-Mobile-APK) 
+* [User Manual](https://github.com/bounswe/bounswe2022group2/wiki/User-Manual)
 
 ## 📱 Practice App
 * [Practice App Requirements](https://github.com/bounswe/bounswe2022group2/wiki/Practice-App-Requirements)
