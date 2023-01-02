@@ -145,6 +145,17 @@ In our mobile application, there is a "view all" button for all three types of l
 
 ***
 
+# Add Comment
+![add_comment](https://user-images.githubusercontent.com/100771925/210255796-c4b0acc2-d579-4aed-b7ea-d780bfd6f729.jpeg)
+
+
+## Mobile
+
+
+## Web
+
+*** 
+
 # Text Annotation
 
 
