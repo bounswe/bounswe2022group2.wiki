@@ -142,9 +142,12 @@ In our mobile application, more than one category can be chosen and done button 
 
 # Learning Space Detail Screen
 
-
+This screen includes detailed information about a learning space. In both mobile and web applications, description of the learning space, name of it, posts, events, discussion forum take place.
 
 ## Mobile
+
+In our mobile application, enroll button takes place. Once user presses this button, they enroll the learning space and button text turns to "enrolled". Category takes place under description of learning space. Posts, create post button, forum, events and create event button takes place in this screen. When participants icon is clicked, participants of the learning space are shown. Pressing creator of the learning space navigates user to profile page of course creator.
+
 ![ls_detail_1](https://user-images.githubusercontent.com/100771925/210233382-e24aacbe-09ae-4a39-a0dc-e79abd7fde3c.jpg)
 ![ls_detail_participants](https://user-images.githubusercontent.com/100771925/210235336-a2a51a12-2854-4725-8fd4-d61d9f41d629.jpg)
 ![ls_detail_posts](https://user-images.githubusercontent.com/100771925/210235353-b71b6984-d883-43b0-b316-c5ce2380034a.jpg)
@@ -153,15 +156,20 @@ In our mobile application, more than one category can be chosen and done button 
 
 ## Web
 
+In our web application, contributors and events take place in the right side of the screen. Posts are shown one after another in the middle and add post button takes place above the posts.
+
 ![ls_detail_web](https://user-images.githubusercontent.com/74411541/206706633-19b029c7-032d-4088-9215-8e6bc9e2e484.png)
 
 ***
 
 # Enroll Learning Space
 
-
+This is not a screen but a functionality. Users can enroll learning spaces in our application by triggering enroll functionality.
 
 ## Mobile
+
+In our mobile application, there is a button with text "enroll" in learning space detail screen. Once this button is pressed, its text turns to "enrolled" and user who just enrolled is added to participants list. Also, the newly enrolled learning space is added to enrolled learning spaces list in both home screen and spaces screen.
+
 ![enroll_ls_1](https://user-images.githubusercontent.com/100771925/210233427-9a8128f9-d969-44a9-9e7f-debeefa8e026.jpg)
 ![enroll_ls_2](https://user-images.githubusercontent.com/100771925/210233423-0ceaf5b1-e3a8-4a1b-a4c0-e39cfb5c5e55.jpg)
 
@@ -242,7 +250,7 @@ In our mobile application, more than one category can be chosen and done button 
 
 # Other Users' Profile
 
-
+Other users' profile screen is just like user's own profile screen. Only difference is that biography cannot be changed in this screen.
 
 ## Mobile
 ![other_profile_1](https://user-images.githubusercontent.com/100771925/210235555-7cd578cc-f35c-422e-9114-51ac08fe39b7.jpg)
@@ -255,13 +263,11 @@ In our mobile application, more than one category can be chosen and done button 
 
 # Settings
 
+This screen is only available on our mobile application. Users can reach this screen by pressing the setting button at the right top in profile screen. From this screen, theme and language can be changed. Users can also reach our app info and social account info from this screen.
 
-## Mobile
 ![settings_1](https://user-images.githubusercontent.com/100771925/210235612-43e8146c-25ad-487d-99d0-67542c1e39c1.jpg)
 ![settings_2](https://user-images.githubusercontent.com/100771925/210235622-eb3eabc1-6b61-47e4-8a05-e9a22ade7ff2.jpg)
 ![settings_3](https://user-images.githubusercontent.com/100771925/210235630-29e53216-178a-45e4-a442-f87d6d59c776.jpg)
 ![settings_4](https://user-images.githubusercontent.com/100771925/210235640-c78a6c9b-60ca-4a0c-930d-5d2e4794c49a.jpg)
-
-## Web
 
 ***
