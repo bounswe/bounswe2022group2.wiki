@@ -86,6 +86,7 @@ Our project Learnify is an online learning platform, where learning is achieved 
 ## Learnify Mobile
 * [Mobile APK](https://github.com/bounswe/bounswe2022group2/wiki/Learnify-Mobile-APK)
 * [System Manual](https://github.com/bounswe/bounswe2022group2/wiki/System-Manual)
+* [User Manual](https://github.com/bounswe/bounswe2022group2/wiki/User-Manual)
 ## 🛣 Milestones
 * [Milestone 1](https://github.com/bounswe/bounswe2022group2/blob/master/deliverables/M1-Group-2-Milestone%20Report%201%20(3).pdf)
 * [Milestone 2](https://github.com/bounswe/bounswe2022group2/blob/master/deliverables/M2_Report_Group2.pdf)
