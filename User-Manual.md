@@ -11,11 +11,13 @@ After all those steps are completed, signup button becomes active in our mobile 
 
 ## Web
 
+![signup_web](https://user-images.githubusercontent.com/68481602/206698399-4fee4340-0b19-4942-9ee5-ec57332809e6.png)
+
 ***
 
 # Verification Screen
 
-After pressing signup button, our users receive an email that contains a verification code and our application navigates them to verification screen. If a user tries to log in before completing the verification step, they are navigated to this screen after logging in. After verification step is completed succesfully, our mobile application navigates user to homepage, and our web application navigates user to login page.
+After pressing signup button, our users receive an email that contains a verification code and our application navigates them to verification screen. If a user tries to log in before completing the verification step, they are navigated to this screen after logging in. After verification step is completed succesfully, our mobile application navigates user to home page, and our web application navigates user to login page.
 
 ## Mobile
 
@@ -25,6 +27,8 @@ In our mobile application, verify button is in deactivated mode by default. Afte
 ![verification_2](https://user-images.githubusercontent.com/100771925/210228639-6cff4864-f863-4359-bf72-c8950afaac4e.jpg)
 
 ## Web
+
+![verification_web_1](https://user-images.githubusercontent.com/74325266/206710871-d4251fd2-2b8d-43b2-8413-40efb89b2245.png)
 
 ***
 
@@ -40,6 +44,8 @@ In our mobile application, log in button is in deactivated mode by default. Afte
 
 ## Web
 
+![login_web](https://user-images.githubusercontent.com/74411541/206706012-fb7af1ca-ce30-472a-b88b-d759324f63ef.png)
+
 ***
 
 # Forget Password Screen
@@ -53,6 +59,8 @@ This screen also has a button which navigates users to login page in our mobile 
 ![forget_password](https://user-images.githubusercontent.com/100771925/210230015-3a8fd401-94f3-498e-9fc9-93f99963fce5.jpg)
 
 ## Web
+
+![forget_password_web](https://user-images.githubusercontent.com/42673110/206701007-f43b67cc-ff14-4b30-883d-43ff00b45853.png)
 
 ***
 
@@ -68,6 +76,8 @@ In our mobile application, there is a "view all" button for all three types of l
 ![home_1](https://user-images.githubusercontent.com/100771925/210233088-a0f025a7-24fb-404c-85c9-e12ee0cafce1.jpg)
 
 ## Web
+
+![home_web](https://user-images.githubusercontent.com/68481602/206697988-72dce30f-f5e5-4874-b808-3e454a638c8c.png)
 
 ***
 
@@ -98,6 +108,7 @@ In our mobile application, we also have two buttons named "Enrolled Learning Spa
 ![profile_1](https://user-images.githubusercontent.com/100771925/210233243-6c3034b1-3af3-4911-bd27-42b923f39ca3.jpg)
 
 ## Web
+![profile_web](https://user-images.githubusercontent.com/74411541/210258026-29710641-a51c-44d1-a0dd-b8381f86605f.png)
 
 ***
 
@@ -109,6 +120,7 @@ In this screen, only enrolled learning spaces are shown. Additionally, there is 
 ![spaces](https://user-images.githubusercontent.com/100771925/210261584-e8ac451d-c215-4576-8a16-a4067d5750a5.jpg)
 
 ## Web
+![my_ls_web](https://user-images.githubusercontent.com/74411541/210257450-8abdafcb-df90-4d78-bf5f-e8d567139d26.png)
 
 ***
 
@@ -124,6 +136,8 @@ In our mobile application, more than one category can be chosen and done button 
 
 ## Web
 
+![create_ls_web](https://user-images.githubusercontent.com/42673110/206700987-81ed6668-6267-483c-b766-f93849c763f8.png)
+
 ***
 
 # Learning Space Detail Screen
@@ -138,6 +152,8 @@ In our mobile application, more than one category can be chosen and done button 
 ![ls_detail_events](https://user-images.githubusercontent.com/100771925/210235426-715addea-8e00-440f-b379-db208fb91d5e.jpg)
 
 ## Web
+
+![ls_detail_web](https://user-images.githubusercontent.com/74411541/206706633-19b029c7-032d-4088-9215-8e6bc9e2e484.png)
 
 ***
 
