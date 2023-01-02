@@ -193,6 +193,8 @@
 |Translated texts in our application to German, Spanish, Korean and Japanese|30m|Implementation & Translation|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/919) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/920)|
 |Translated newly added and missing texts in our application to German, Spanish, Korean and Japanese|1h 30m|Implementation & Translation|[Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/926)|
 |Created a number of learning spaces and posts for our application to have some logical data|2h|Data Adding||
+|Added software requirements specification, UML diagrams, user scenarios and mockups to report|1h|Milestone|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/946) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/947)|
+|Prepared user manual wiki page and add user manual part of final milestone report|6h|Milestone|[Corresponding Issue](https://github.com/bounswe/bounswe2022group2/issues/951) <br /> [Corresponding PR](https://github.com/bounswe/bounswe2022group2/pull/984)|
 </details>
 
 </details>
