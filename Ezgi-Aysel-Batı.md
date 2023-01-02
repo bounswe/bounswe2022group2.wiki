@@ -89,6 +89,8 @@ Feel free to contact me for any help you need or even just to chat!
 |Implement add comment button and dialog | 3 hours | Coding|  
 </details>
 
+* after this time we have agreed as the team and TA to note our time spent on the milestone report. 
+
 <details><summary>CMPE 352 </summary>
 <details><summary>Week 1 (04.03- 10.03)</summary>
 
