@@ -55,7 +55,7 @@ What I really like to do to make better use of my limited free time is to try le
 <details><summary>Week 1</summary>
 <br />
 
-* **Important Note:** Please check the time consumption and efforts put into each issue and pull request from the milestone report 2 in order to avoid missing any parts while grading.
+* **Important Note:** Please check the time consumption and efforts put into each issue and pull request from the milestone report 2 and 3 in order to avoid missing any parts while grading.
 
 </details>
 
