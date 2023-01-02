@@ -101,12 +101,26 @@ In our mobile application, we also have two buttons named "Enrolled Learning Spa
 
 ***
 
-# Create Learning Space Screen
+# My Learning Spaces Screen
 
-
+In this screen, only enrolled learning spaces are shown. Additionally, there is a button for creating a learning space. Pressing that button navigates user to learning space creation screen.
 
 ## Mobile
-![create_ls_1](https://user-images.githubusercontent.com/100771925/210233333-72473fdf-12b2-4e7a-85b1-67f7cad3794e.jpg)
+![spaces](https://user-images.githubusercontent.com/100771925/210261584-e8ac451d-c215-4576-8a16-a4067d5750a5.jpg)
+
+## Web
+
+***
+
+# Create Learning Space Screen
+
+In this screen, users are asked to choose an image among predefined images, enter a title, a description, a participant limit and choose category related to the learning space. Pressing done button creates the learning space and navigates user to the previous page.
+
+## Mobile
+
+In our mobile application, more than one category can be chosen and done button is activated after necessary fields are filled.
+
+![create_ls](https://user-images.githubusercontent.com/100771925/210261615-ec585c90-b4ca-49b0-aa67-13c9a6fb15fe.jpg)
 
 ## Web
 
