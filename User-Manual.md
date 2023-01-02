@@ -73,9 +73,12 @@ In our mobile application, there is a "view all" button for all three types of l
 
 # Search Screen
 
-
+This is the screen where you can find learning spaces you wish by entering the correct, related keywords to search bar. We use semantic search to find the learning spaces users aim to find.
 
 ## Mobile
+
+In our mobile application, when a user enters the search screen for the first time, they see recommended learning spaces by default. After typing some keywords to search bar and pressing the search button, learning spaces found with related to entered keywords are shown to users. We also have user search in the mobile application. Clicking the found users navigates current user to that user's profile page.
+
 ![ls_search_1](https://user-images.githubusercontent.com/100771925/210233153-abf6bc23-3704-45a9-a7bc-d3a442ba05c2.jpg)
 ![ls_search_2](https://user-images.githubusercontent.com/100771925/210233176-c297b422-9675-4b6e-9f36-e5639c6adc79.jpg)
 ![user_search_1](https://user-images.githubusercontent.com/100771925/210233189-ae20bbb2-1ef2-4276-89de-be800354c2a2.jpg)
@@ -86,9 +89,12 @@ In our mobile application, there is a "view all" button for all three types of l
 
 # Profile Screen
 
-
+In profile screen, profile picture, username, email and biography of the user are present. Users can change their biography from this screen if they wish.
 
 ## Mobile
+
+In our mobile application, we also have two buttons named "Enrolled Learning Spaces" and "Created Learning Spaces". Clicking those buttons navigates user to a page where enrolled or created learning spaces are shown. We also have an indicator showing how many learning spaces the user created, enrolled in. There is also a setting button at the top, which will be detailed below. Finally, there is a log out button next to settings button, pressing that button logs the user out of our program.
+
 ![profile_1](https://user-images.githubusercontent.com/100771925/210233243-6c3034b1-3af3-4911-bd27-42b923f39ca3.jpg)
 
 ## Web
