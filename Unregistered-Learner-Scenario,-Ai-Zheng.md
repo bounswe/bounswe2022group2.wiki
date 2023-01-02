@@ -1,5 +1,5 @@
 ## Persona
-<img align="left" src="https://images.squarespace-cdn.com/content/v1/5c88336eda50d31190b37459/1558063208542-AHPVWCWOP1XVRZ1DPYX5/game%2Bdev%2Bsamantha%2Bho%2Bw%2Bcupcake.jpg" width="280" > 
+<img align="left" src="https://media.istockphoto.com/id/1344252956/tr/foto%C4%9Fraf/modern-young-woman-of-asian-ethnicity-e-learning-via-laptop-at-the-modern-and-cozy.jpg?s=612x612&w=0&k=20&c=SuExMG33lSq4nEuYjJeDT2rMaH6s9KzhMARiK5kltB4=" width="280" > 
 
 <pre>
 - Ai Zheng
