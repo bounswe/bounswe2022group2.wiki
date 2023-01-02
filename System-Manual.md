@@ -1,5 +1,50 @@
-# Mobile
+## Running Docker Compose Instructions
 
+#### Backend
+
+### 1. Clone the project  
+```    
+git clone https://github.com/bounswe/bounswe2022group2.git 
+```
+
+### 2. Navigate to the project  
+```
+    cd bounswe2022group2/learnify/
+```
+
+### 3. Create a .env file
+Your .env file shall include:
+
+JWT_KEY: key to be used for jwt tokens generation.
+MAIL: mailaddress the API uses, currently only gmail is supported.
+MAIL_PASS: application password of MAIL, please refer to : https://support.google.com/mail/answer/185833?hl=en
+
+You can contact us for getting MAIL and MAIL_PASS used for our Milestone 1 presentation.
+
+#### Semantic server
+
+You should add API key used for semantic analysis API, please contact us for the required .env file.
+
+# Frontend
+
+No environment files are required.
+
+### 1. Clone the project  
+```    
+git clone https://github.com/bounswe/bounswe2022group2.git 
+```
+
+### 2. Navigate to the project  
+```
+    cd bounswe2022group2/learnify/
+```
+
+### Getting the server up
+
+`docker compose up` command will get our frontend and backend clients up and running on your local.
+
+
+# Mobile
 
 ## Installing with a Pre-made APK
 1. Click the shared APK link on the device of your choice.
