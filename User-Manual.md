@@ -179,9 +179,12 @@ In our mobile application, there is a button with text "enroll" in learning spac
 
 # Add Post / Edit Post
 
-
+This components/screens are used to add or edit post/material to a learning space.
 
 ## Mobile
+
+In our mobile application, add post screen asks users to add a title and a content for the post to add. Done button is activated only when both input fields are filled. On the other hand, in edit post screen, title and content fields are filled with the texts to be edited by default. Making a change in those fields activates the done button.
+
 ![add_post](https://user-images.githubusercontent.com/100771925/210233535-18eaa8e6-2305-4613-aeab-af0c1e868c14.jpg)
 ![edit_post](https://user-images.githubusercontent.com/100771925/210233539-28e535a3-7dfb-452c-a8b2-200fee2ce558.jpg)
 
@@ -190,11 +193,14 @@ In our mobile application, there is a button with text "enroll" in learning spac
 ***
 
 # Add Comment
-![add_comment](https://user-images.githubusercontent.com/100771925/210255796-c4b0acc2-d579-4aed-b7ea-d780bfd6f729.jpeg)
 
+This component is used to add comment to a learning space post/material.
 
 ## Mobile
 
+In our mobile application, comment button takes place right to edit post button and under the post content. A dialog pops up by clicking the comment button. After inserting the comment in that dialog, done button is activated and comment is made.
+
+![add_comment](https://user-images.githubusercontent.com/100771925/210255796-c4b0acc2-d579-4aed-b7ea-d780bfd6f729.jpeg)
 
 ## Web
 
@@ -202,9 +208,12 @@ In our mobile application, there is a button with text "enroll" in learning spac
 
 # Text Annotation
 
-
+Text annotation is one of the most important features in our application in both mobile and web. We have a fully functioning text annotation in both our mobile application and web application.
 
 ## Mobile
+
+In our mobile application, posts/materials of a learning space can be annotated. After a long press on a text, text selection functionality becomes active. Then, users can choose the part of the text they want to annotate. After desired part is selected, annotate button can be selected. Then, a dialog for entering the annotation is opened. After entering a text to that dialog, done button is activated and annotation is made. Then, users can view the annotations they have made. Overlapping annotations are available in our application. By clicking on annotated text, users are navigated to annotation view screen. If an overlapping are is clicked, firstly a annotation selection dialog is opened.
+
 ![text_annotation1](https://user-images.githubusercontent.com/100771925/210260005-78695537-36c1-4d16-bd0d-75dacc301994.jpg)
 ![text_annotation2](https://user-images.githubusercontent.com/100771925/210260007-244a8970-34ee-4efc-91c1-a6e070473714.jpg)
 ![text_annotation3](https://user-images.githubusercontent.com/100771925/210260009-ef423158-4948-427e-a5f1-549afe684863.jpg)
@@ -212,22 +221,22 @@ In our mobile application, there is a button with text "enroll" in learning spac
 ![text_annotation5](https://user-images.githubusercontent.com/100771925/210260016-905346a9-4ef3-4824-8a41-f59cab1a34b8.jpg)
 ![text_annotation6](https://user-images.githubusercontent.com/100771925/210260019-9e50c26d-53af-4a6f-aec3-34c8c66f158a.jpg)
 
-
-
 ## Web
 
 ***
 
 # Image Annotation
 
-
+Image annotation is one of the most important features in our application in both mobile and web, as well. We have a fully functioning image annotation in both our mobile application and web application.
 
 ## Mobile
+
+In our mobile application, images in posts/materials of a learning space can be annotated. By clicking on an image, image view screen is opened. Then, by pressing on a region on the image, a selection rectangle is shown. Users can choose the part of the image they want to annotate with this selection rectangle. After that, a dialog opens again for users to enter the annotation text. After the text is entered, users can view the annotations they have made. Again, overlapping annotations are available in our mobile application. By clicking the annotated parts, users are navigated to annotation view screen. If an overlapping part is clicked both annotation text are shown in the annotation view screen.
+
 ![image_annotation_1](https://user-images.githubusercontent.com/100771925/210260051-99be5c7e-6210-4ec6-b63d-5cfd5be18564.jpg)
 ![image_annotation_2](https://user-images.githubusercontent.com/100771925/210260055-ef079cd6-8510-4b8b-b1cf-7bb0041743dd.jpg)
 ![image_annotation_3](https://user-images.githubusercontent.com/100771925/210260058-8464e94a-4c6f-4d14-a36a-349b08b1cc9f.jpg)
 ![image_annotation_4](https://user-images.githubusercontent.com/100771925/210260043-9226a3c8-726b-4c18-b875-b2a615364481.jpg)
-
 
 
 ## Web
@@ -236,9 +245,12 @@ In our mobile application, there is a button with text "enroll" in learning spac
 
 # Create Event
 
-
+Creating event by specifying geolocation is another important feature of our application. We have a fully functioning event creation feature both in our mobile app and web app.
 
 ## Mobile
+
+In our mobile application, create event screen can be reached by clicking "Create Event" button in events section of the learning space detail screen. In this screen, users are asked to enter title, description, participation limit and duration of event. Then, they are asked to enter a date for the event. By default, date selection starts from the current time, selecting a previous date is not allowed by the application(it is programmed that way). Next, there is a map, users can select the geolocation of the event from that map, below that latitude, longitude and accuracy of the selected geolocation is shown. By default, first geolocation is the current geolocation of the user. For using this feature location services of the phone must be open. After entering all fields, done button is activated. Pressing the done button creates the event. Attend event button takes place under information of event, pressing that button adds users to participants list. Creator of event is automatically added to that list.
+
 ![create_event](https://user-images.githubusercontent.com/100771925/210235492-299f9d34-54c4-4487-a9d0-26a0f7bcdbbc.jpg)
 ![create_event_2](https://user-images.githubusercontent.com/100771925/210235495-3c01351d-60ab-4724-90bd-8fe3156912f5.jpg)
 ![create_event_3](https://user-images.githubusercontent.com/100771925/210235502-de0d5a38-971f-412c-9d3f-1b137644dc63.jpg)
