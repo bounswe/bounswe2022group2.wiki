@@ -161,8 +161,13 @@ In our mobile application, there is a "view all" button for all three types of l
 
 
 ## Mobile
-![text_annotation_1](https://user-images.githubusercontent.com/100771925/210237187-eab2d379-3b2a-4532-8de4-cfffd33c04d6.jpg)
-![text_annotation_2](https://user-images.githubusercontent.com/100771925/210237196-28403d7b-0dc8-4895-adac-16728fee66d7.jpg)
+![text_annotation1](https://user-images.githubusercontent.com/100771925/210260005-78695537-36c1-4d16-bd0d-75dacc301994.jpg)
+![text_annotation2](https://user-images.githubusercontent.com/100771925/210260007-244a8970-34ee-4efc-91c1-a6e070473714.jpg)
+![text_annotation3](https://user-images.githubusercontent.com/100771925/210260009-ef423158-4948-427e-a5f1-549afe684863.jpg)
+![text_annotation4](https://user-images.githubusercontent.com/100771925/210260013-1d408039-3bce-4920-9a0a-4dca986faac9.jpg)
+![text_annotation5](https://user-images.githubusercontent.com/100771925/210260016-905346a9-4ef3-4824-8a41-f59cab1a34b8.jpg)
+![text_annotation6](https://user-images.githubusercontent.com/100771925/210260019-9e50c26d-53af-4a6f-aec3-34c8c66f158a.jpg)
+
 
 
 ## Web
@@ -174,8 +179,11 @@ In our mobile application, there is a "view all" button for all three types of l
 
 
 ## Mobile
-![image_annotation_1](https://user-images.githubusercontent.com/100771925/210237162-8443a910-d807-4c48-a371-317ebace7df2.jpg)
-![image_annotation_2](https://user-images.githubusercontent.com/100771925/210237167-4a6887d8-61ed-4acf-bf51-cbe2bdef3779.jpg)
+![image_annotation_1](https://user-images.githubusercontent.com/100771925/210260051-99be5c7e-6210-4ec6-b63d-5cfd5be18564.jpg)
+![image_annotation_2](https://user-images.githubusercontent.com/100771925/210260055-ef079cd6-8510-4b8b-b1cf-7bb0041743dd.jpg)
+![image_annotation_3](https://user-images.githubusercontent.com/100771925/210260058-8464e94a-4c6f-4d14-a36a-349b08b1cc9f.jpg)
+![image_annotation_4](https://user-images.githubusercontent.com/100771925/210260043-9226a3c8-726b-4c18-b875-b2a615364481.jpg)
+
 
 
 ## Web
