@@ -44,7 +44,7 @@ What I really like to do to make better use of my limited free time is to try le
 ## Contact Information
 
 * <a href="https://github.com/surmelienes1" target="_blank" rel="nofollow"><img alt="Enes's GitHub" src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
-* <a href="https://www.linkedin.com/in/muhammed-enes-surmeli/" target="_blank" rel="nofollow"><img alt="Enes's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+* <a href="https://www.linkedin.com/in/enes-surmeli/" target="_blank" rel="nofollow"><img alt="Enes's Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 * <a href="mailto:surmelienes1@gmail.com" target="_blank" rel="nofollow"><img alt="Enes's Mail Address" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 * <a href="mailto:muhammed.surmeli@boun.edu.tr" target="_blank" rel="nofollow"><img alt="Enes's Boun Mail Address" src="https://img.shields.io/badge/-muhammed.surmeli%40boun.edu.tr-brightgreen" /></a>
 
